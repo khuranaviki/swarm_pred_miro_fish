@@ -1,0 +1,2007 @@
+{
+  "trust_adjustments": {},
+  "trust_narrative": "",
+  "actuals_received": 0,
+  "batch_lessons": [
+    {
+      "batch_num": 7,
+      "regime": "volatile.mid.regression",
+      "n_rows": 5000,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_6",
+      "val_mae": 0.6114,
+      "val_r2": 0.495,
+      "lesson_text": "The swarm learned that agent_2 remains the most reliable performer in the volatile mid regression regime, achieving the best MAE and R\u00b2 by effectively utilizing key features like MedInc and AveRooms, while underutilizing features such as HouseAge and Population, indicating potential for improvement. This aligns with prior lessons emphasizing the importance of feature diversity and effective feature selection, contrasting with agent_4's poor performance despite a larger feature set."
+    },
+    {
+      "batch_num": 8,
+      "regime": "volatile.mid.regression",
+      "n_rows": 5000,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_6",
+      "val_mae": 0.613,
+      "val_r2": 0.492,
+      "lesson_text": "The swarm learned that agent_2 continues to be the most reliable performer in the volatile mid regression regime, achieving the best MAE and R\u00b2 by effectively leveraging key features like MedInc and AveRooms, while underutilizing features such as HouseAge and Population, indicating potential for improvement. This aligns with prior lessons emphasizing the importance of effective feature selection and diversity, contrasting with agent_4's poor performance despite a larger feature set."
+    },
+    {
+      "batch_num": 9,
+      "regime": "evolution.volatile.late.regression",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted mutations improved performance primarily by optimizing hyperparameters and adjusting the coordinator's thresholds. The agent-level mutation that succeeded involved a TEMPORAL feature set, which likely captured relevant time-dependent patterns in the volatile late regression regime, resulting in a significant increase in R\u00b2. At the coordinator level, the adjustments to the demote window and the restoration of the R\u00b2 threshold enhanced the ensemble's predictive capability, particularly in managing the contributions of individual agents effectively.\n\nDIRECTIVE: TEMPORAL:num_leaves, TEMPORAL:feature_fraction, COORDINATOR:demote_window, COORDINATOR:restore_r2_threshold"
+    },
+    {
+      "batch_num": 9,
+      "regime": "volatile.late.regression",
+      "n_rows": 4861,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_6",
+      "val_mae": 0.6105,
+      "val_r2": 0.4972,
+      "lesson_text": "The swarm learned that agent_2 remains the most reliable performer in the volatile late regression regime, achieving the best MAE and R\u00b2 by effectively utilizing key temporal features like MedInc and AveRooms, while underutilizing features such as HouseAge and Population, which presents an opportunity for improvement. This aligns with prior lessons emphasizing the importance of effective feature selection and the successful adaptation of hyperparameters and coordinator adjustments to enhance predictive capability."
+    },
+    {
+      "batch_num": 10,
+      "regime": "volatile.mid.regression",
+      "n_rows": 5000,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_6",
+      "val_mae": 0.6109,
+      "val_r2": 0.4955,
+      "lesson_text": "The swarm learned that agent_2 remains the most reliable performer in the volatile late regression regime, effectively leveraging key temporal features like MedInc and AveRooms, which aligns with prior lessons emphasizing the importance of effective feature selection. However, the underutilization of features such as HouseAge and Population presents an opportunity for improvement, indicating that further refinement in feature selection could enhance overall predictive performance."
+    },
+    {
+      "batch_num": 1,
+      "regime": "volatile.mid.regression",
+      "n_rows": 5000,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_5",
+      "val_mae": 0.694,
+      "val_r2": 0.37,
+      "lesson_text": "The swarm learned that agent_2 continues to be the most reliable performer in the volatile mid regression regime, achieving the best MAE and R\u00b2 by effectively utilizing key temporal features like MedInc and AveRooms, while underutilizing features such as HouseAge and Population, indicating a need for improved feature selection. This aligns with prior lessons emphasizing the importance of effective feature selection and the adaptation of hyperparameters to enhance predictive capability."
+    },
+    {
+      "batch_num": 2,
+      "regime": "volatile.mid.regression",
+      "n_rows": 5000,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_5",
+      "val_mae": 0.6861,
+      "val_r2": 0.3772,
+      "lesson_text": "The swarm learned that agent_2 remains the most reliable performer in the volatile mid regression regime, achieving the best MAE and R\u00b2 by effectively utilizing key temporal features like MedInc and AveRooms, while still underutilizing features such as HouseAge and Population. This aligns with prior lessons emphasizing the importance of effective feature selection, highlighting the need for further refinement in feature utilization to enhance predictive performance."
+    },
+    {
+      "batch_num": 3,
+      "regime": "evolution.volatile.late.regression",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted mutations primarily focused on adjusting the coordinator's demote window, which improved the ensemble R\u00b2 by allowing for better management of agent performance over time, particularly in the volatile mid-regression regime. The hyperparameter changes and algorithm switches for individual agents were largely rejected, indicating that the current configurations are already optimized for the volatile late regression context, where stability is crucial. No derived features or transformations were accepted, suggesting that the existing feature set is sufficient for the current data regime.\n\nDIRECTIVE: HYPERPARAM:num_leaves, ALGORITHM:algorithm, TRANSFORM:transform"
+    },
+    {
+      "batch_num": 3,
+      "regime": "volatile.late.regression",
+      "n_rows": 4861,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_5",
+      "val_mae": 0.6835,
+      "val_r2": 0.3812,
+      "lesson_text": "The swarm learned that agent_2 remains the most reliable performer in the volatile late regression regime, effectively utilizing key temporal features like MedInc and AveRooms, while underutilizing others such as HouseAge and Population. This aligns with prior lessons emphasizing the importance of effective feature selection, but highlights the need for further refinement in feature utilization to enhance predictive performance, as agents with external features performed poorly."
+    },
+    {
+      "batch_num": 4,
+      "regime": "volatile.mid.regression",
+      "n_rows": 5000,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_5",
+      "val_mae": 0.6171,
+      "val_r2": 0.4847,
+      "lesson_text": "The swarm learned that agent_2 remains the most reliable performer in the volatile mid-regression regime, effectively utilizing key temporal features like MedInc and AveRooms, while underutilizing others such as HouseAge and Population. This aligns with prior lessons emphasizing the importance of effective feature selection, but highlights the need for further refinement in feature utilization to enhance predictive performance, as agents relying on external features performed poorly."
+    },
+    {
+      "batch_num": 5,
+      "regime": "volatile.mid.regression",
+      "n_rows": 5000,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_5",
+      "val_mae": 0.616,
+      "val_r2": 0.4869,
+      "lesson_text": "The swarm learned that agent_2 continues to be the most reliable performer in the volatile mid-regression regime, effectively utilizing key temporal features like MedInc and AveRooms, while underutilizing others such as HouseAge and Population. This aligns with prior lessons emphasizing the importance of effective feature selection, but highlights the ongoing need for refinement in feature utilization, as agents relying on external features consistently performed poorly."
+    },
+    {
+      "batch_num": 6,
+      "regime": "evolution.volatile.late.regression",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted agent mutation for agent_4 involved a feature set that significantly improved the model's performance in the volatile late regression regime, resulting in a notable increase in R\u00b2 by +0.528. This suggests that the selected features were particularly relevant for capturing the underlying patterns in the data during this volatile phase. At the coordinator level, the changes to the demote_window parameter improved the ensemble's R\u00b2 by +0.091, indicating that adjusting the threshold for demotion helped stabilize the ensemble's predictions by better managing the contributions of individual agents. \n\nDIRECTIVE: TEMPORAL:feature_set, HYPERPARAM:num_leaves, ALGORITHM:algorithm, TRANSFORM:transform"
+    },
+    {
+      "batch_num": 6,
+      "regime": "volatile.late.regression",
+      "n_rows": 4861,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_4",
+      "val_mae": 0.6033,
+      "val_r2": 0.4819,
+      "lesson_text": "The swarm learned that agent_2 remains the most reliable performer in the volatile late regression regime, effectively utilizing key temporal features such as MedInc and AveRooms, while agent_4's performance declined significantly despite using a larger feature set. This aligns with prior lessons emphasizing the importance of effective feature selection, highlighting the need for agents to focus on relevant temporal features to enhance model performance."
+    },
+    {
+      "batch_num": 7,
+      "regime": "volatile.mid.regression",
+      "n_rows": 5000,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_6",
+      "val_mae": 0.5956,
+      "val_r2": 0.5177,
+      "lesson_text": "The swarm learned that agent_2 remains the most reliable performer in the volatile mid-regression regime by effectively utilizing key temporal features such as MedInc and AveRooms, achieving the highest R\u00b2 of 0.6149. This aligns with prior lessons emphasizing the importance of effective feature selection, as agent_4's performance declined despite a larger feature set, reinforcing the need to focus on relevant temporal features to enhance model performance."
+    },
+    {
+      "batch_num": 8,
+      "regime": "volatile.mid.regression",
+      "n_rows": 5000,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_6",
+      "val_mae": 0.5945,
+      "val_r2": 0.5191,
+      "lesson_text": "The swarm learned that agent_2 continues to be the most reliable performer in the volatile mid-regression regime, achieving the highest R\u00b2 of 0.6209 by effectively utilizing key temporal features such as MedInc and AveRooms. This reinforces prior lessons that emphasize the importance of effective feature selection, as agent_4's performance declined despite a larger feature set, and highlights the underutilization of significant features like HouseAge and Population, which could enhance model performance."
+    },
+    {
+      "batch_num": 9,
+      "regime": "evolution.volatile.late.regression",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted agent mutation, specifically agent_4's temporal feature set adjustment, significantly improved the R\u00b2 by optimizing the selection of five features that are likely more relevant in a volatile late regression context. This indicates that the chosen features captured the underlying patterns in the data more effectively than previous configurations. At the coordinator level, the adjustments to the demote_window and restore_r2_threshold parameters enhanced the ensemble's overall performance by refining how agents are weighted and selected based on their predictive accuracy, leading to a more robust model.\n\nDIRECTIVE: TEMPORAL:num_leaves, TEMPORAL:feature_fraction, ALGORITHM:algorithm, HYPERPARAM:bagging_fraction"
+    },
+    {
+      "batch_num": 9,
+      "regime": "volatile.late.regression",
+      "n_rows": 4861,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_6",
+      "val_mae": 0.594,
+      "val_r2": 0.5206,
+      "lesson_text": "The swarm learned that agent_2 remains the most reliable performer in the volatile late regression regime, achieving an R\u00b2 of 0.6213 by effectively utilizing key features such as MedInc and AveRooms. This aligns with prior lessons emphasizing the importance of feature selection, as underutilized features like HouseAge and Population could further enhance model performance, reinforcing the need for targeted feature optimization in this context."
+    },
+    {
+      "batch_num": 10,
+      "regime": "volatile.mid.regression",
+      "n_rows": 5000,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_6",
+      "val_mae": 0.594,
+      "val_r2": 0.5201,
+      "lesson_text": "The swarm learned that agent_2 remains the most reliable performer in the volatile late regression regime, achieving an R\u00b2 of 0.6219 by effectively utilizing key features like MedInc and AveRooms, which aligns with prior lessons emphasizing targeted feature optimization. Additionally, underutilized features such as HouseAge and Population, which have shown potential in previous batches, indicate that further exploration of these features could enhance model performance."
+    },
+    {
+      "batch_num": 11,
+      "regime": "volatile.mid.regression",
+      "n_rows": 5000,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_6",
+      "val_mae": 0.5709,
+      "val_r2": 0.5626,
+      "lesson_text": "The swarm learned that agent_2 continues to be the most reliable performer in the volatile mid regression regime, achieving an R\u00b2 of 0.7417 by effectively utilizing key features such as MedInc and AveRooms, which aligns with prior lessons emphasizing targeted feature optimization. The performance of agent_2 suggests that further exploration of underutilized features like HouseAge and Population could enhance model performance, reinforcing the importance of feature selection in this context."
+    },
+    {
+      "batch_num": 12,
+      "regime": "evolution.volatile.late.regression",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted mutations improved performance primarily through strategic adjustments in feature sets and algorithm selections. Agent 4's enhancement in the feature set effectively captured temporal patterns, leading to a significant increase in R\u00b2, while Agent 2's algorithm switch also contributed positively, albeit to a lesser extent. At the coordinator level, the adjustments to the demote window and the restoration of the R\u00b2 threshold optimized ensemble performance, particularly in the volatile late regression regime.\n\nDIRECTIVE: TEMPORAL:feature_fraction, EXTERNAL:algorithm, COORDINATOR:demote_window"
+    },
+    {
+      "batch_num": 12,
+      "regime": "volatile.late.regression",
+      "n_rows": 4861,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_6",
+      "val_mae": 0.513,
+      "val_r2": 0.6351,
+      "lesson_text": "The swarm learned that agent_2 remains the most reliable performer in the volatile late regression regime, achieving an R\u00b2 of 0.7323 by effectively utilizing key features like MedInc and AveRooms, consistent with prior lessons emphasizing targeted feature optimization. The performance decline of agent_6 highlights the importance of feature selection and algorithm choice, reinforcing the need to explore underutilized features such as HouseAge and Population to enhance model performance."
+    },
+    {
+      "batch_num": 13,
+      "regime": "volatile.mid.regression",
+      "n_rows": 5000,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_1",
+      "val_mae": 0.4847,
+      "val_r2": 0.6721,
+      "lesson_text": "The swarm learned that agent_2 remains the most reliable performer in the volatile mid regression regime, achieving an R\u00b2 of 0.7394 by effectively utilizing key features like MedInc and AveRooms, consistent with prior lessons emphasizing targeted feature optimization. The performance decline of agent_6 underscores the critical importance of feature selection, particularly highlighting underutilized features such as HouseAge and Population, which could enhance model performance if explored further."
+    },
+    {
+      "batch_num": 14,
+      "regime": "volatile.mid.regression",
+      "n_rows": 5000,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_1",
+      "val_mae": 0.4822,
+      "val_r2": 0.6736,
+      "lesson_text": "The swarm learned that agent_2 continues to be the most reliable performer in the volatile mid regression regime, achieving an R\u00b2 of 0.7395 by effectively utilizing key features like MedInc and AveRooms, consistent with prior lessons. The performance decline of agent_6 reinforces the critical importance of feature selection, particularly highlighting underutilized features such as HouseAge and Population, which could further enhance model performance if explored more extensively."
+    },
+    {
+      "batch_num": 15,
+      "regime": "evolution.volatile.late.regression",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted agent mutations primarily improved R\u00b2 by enhancing the feature sets and algorithms used in volatile late regression scenarios. Agent 4 and Agent 6 both benefited from optimized feature sets, indicating that the selected features were particularly relevant for the current data regime, while Agent 2's algorithm switch also contributed positively, albeit to a lesser extent. On the coordinator level, the adjustments to the restore_r2_threshold significantly boosted ensemble performance, suggesting that refining the criteria for agent retention based on R\u00b2 led to a more robust model.\n\nDIRECTIVE: TEMPORAL:feature_fraction, EXTERNAL:algorithm, TEMPORAL:transform"
+    },
+    {
+      "batch_num": 15,
+      "regime": "volatile.late.regression",
+      "n_rows": 4861,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_1",
+      "val_mae": 0.4182,
+      "val_r2": 0.743,
+      "lesson_text": "The swarm learned that agent_2 remains the most reliable performer in the volatile late regression regime, achieving an R\u00b2 of 0.7323 by effectively utilizing key features like MedInc and AveRooms, consistent with prior lessons. The performance of agent_6 declined, highlighting the importance of feature selection, particularly for underutilized features like HouseAge and Population, which could enhance model performance if explored further."
+    },
+    {
+      "batch_num": 1,
+      "regime": "volatile.early.balanced",
+      "n_rows": 5000,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_4",
+      "val_mae": 0.3738,
+      "val_r2": 0.081,
+      "lesson_text": "The swarm learned that agent_1 emerged as the most reliable performer in the volatile early balanced regime, achieving a notable R\u00b2 of 0.1459 with a focus on a limited feature set, while agent_4 underperformed significantly. This aligns with prior lessons emphasizing the importance of optimized feature selection, as the top features identified (age, education, workclass) were consistent with those previously recognized, although the overall performance remains lower than in late regression scenarios."
+    },
+    {
+      "batch_num": 2,
+      "regime": "volatile.early.balanced",
+      "n_rows": 5000,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_4",
+      "val_mae": 0.3733,
+      "val_r2": 0.0759,
+      "lesson_text": "In this batch, the swarm learned that agent_1 remains the most reliable performer in the volatile early balanced regime, achieving an R\u00b2 of 0.1440 by effectively utilizing a limited feature set, while agent_4 significantly underperformed. This aligns with prior lessons emphasizing the importance of optimized feature selection, as key features like age, education, and workclass were consistently identified, although overall performance remains lower than in late regression scenarios."
+    },
+    {
+      "batch_num": 3,
+      "regime": "evolution.volatile.mid.balanced",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted mutation for agent_4, which involved switching the algorithm from type 0 to type 3, resulted in a slight improvement in R\u00b2, indicating that the new algorithm better captured the underlying patterns in the volatile data regime. This suggests that the algorithm change provided a more suitable framework for the current data dynamics. No hyperparameter changes, feature transforms, or derived features were accepted, indicating that the existing configurations were already optimized or that the proposed adjustments did not yield significant improvements.\n\nDIRECTIVE: ALGORITHM:algorithm, HYPERPARAM:num_leaves, HYPERPARAM:feature_fraction, HYPERPARAM:bagging_fraction"
+    },
+    {
+      "batch_num": 3,
+      "regime": "volatile.mid.balanced",
+      "n_rows": 5000,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_4",
+      "val_mae": 0.3756,
+      "val_r2": 0.076,
+      "lesson_text": "In Batch 3, the swarm learned that agent_1 continues to be the most reliable performer in the volatile mid-balanced regime, achieving an R\u00b2 of 0.1410 by effectively utilizing a limited feature set, particularly emphasizing key features like age, education, and workclass. The slight improvement in agent_4's performance after switching algorithms indicates that adapting to the data dynamics is crucial, aligning with prior lessons that highlight the importance of optimized feature selection and algorithm suitability in volatile conditions."
+    },
+    {
+      "batch_num": 4,
+      "regime": "volatile.mid.balanced",
+      "n_rows": 5000,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_4",
+      "val_mae": 0.3899,
+      "val_r2": 0.0564,
+      "lesson_text": "The swarm learned that agent_1 remains the most reliable performer in the volatile mid-balanced regime, achieving an R\u00b2 of 0.1381 by effectively utilizing a limited feature set, particularly emphasizing age, education, and workclass. This aligns with prior lessons highlighting the importance of optimized feature selection and algorithm suitability in volatile conditions, while agent_4's poor performance underscores the risks of algorithm mismatches in such data dynamics."
+    },
+    {
+      "batch_num": 5,
+      "regime": "volatile.mid.balanced",
+      "n_rows": 5000,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_4",
+      "val_mae": 0.3926,
+      "val_r2": 0.051,
+      "lesson_text": "In Batch 5, the swarm reinforced that agent_1 remains the most reliable performer in the volatile mid-balanced regime, achieving an R\u00b2 of 0.1347 by effectively utilizing a limited feature set, particularly emphasizing age, education, and workclass. This aligns with prior lessons that highlight the importance of optimized feature selection and algorithm suitability, while agent_4's continued poor performance underscores the risks of algorithm mismatches in volatile conditions."
+    },
+    {
+      "batch_num": 6,
+      "regime": "evolution.volatile.late.balanced",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted mutations primarily involved algorithm switches that improved the agents' performance in the volatile regime, with agent_3 showing a notable increase in R\u00b2 by transitioning to a more effective algorithm. The changes were successful likely due to the adaptability of the agents to the current data volatility, allowing them to leverage the strengths of the new algorithm. No hyperparameter changes or derived features were accepted, indicating that the current configurations may already be optimized for this regime, and further tuning may not yield significant improvements.\n\nDIRECTIVE: ALGORITHM:algorithm, HYPERPARAM:num_leaves, HYPERPARAM:feature_fraction"
+    },
+    {
+      "batch_num": 6,
+      "regime": "volatile.late.balanced",
+      "n_rows": 5000,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_4",
+      "val_mae": 0.3935,
+      "val_r2": 0.0504,
+      "lesson_text": "In Batch 6, the swarm learned that agent_1 remains the most reliable performer in the volatile late-balanced regime, achieving an R\u00b2 of 0.1310 by effectively utilizing a limited feature set, particularly age, education, and workclass. This reinforces prior lessons emphasizing the importance of optimized feature selection and algorithm suitability in volatile conditions, while agent_4's continued poor performance highlights the risks of algorithm mismatches."
+    },
+    {
+      "batch_num": 7,
+      "regime": "volatile.late.balanced",
+      "n_rows": 5000,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_4",
+      "val_mae": 0.3936,
+      "val_r2": 0.0524,
+      "lesson_text": "The swarm learned that agent_1 remains the most reliable performer in the volatile late-balanced regime, achieving an R\u00b2 of 0.1266 by effectively utilizing a limited feature set, particularly age, education, and workclass. This aligns with prior lessons emphasizing the importance of optimized feature selection and algorithm suitability in volatile conditions, while agent_4's poor performance underscores the risks of algorithm mismatches."
+    },
+    {
+      "batch_num": 8,
+      "regime": "volatile.late.balanced",
+      "n_rows": 167,
+      "best_agent": "agent_6",
+      "worst_agent": "agent_4",
+      "val_mae": 0.4081,
+      "val_r2": -0.019,
+      "lesson_text": "In Batch 8, the swarm learned that agent_1's performance declined significantly, achieving an R\u00b2 of -0.3116 despite previously being the most reliable performer, indicating potential instability in the volatile late-balanced regime. The reliance on a limited feature set, particularly age and education, remains crucial, but the overall performance of all agents suggests that the data conditions may have shifted, contradicting prior lessons that emphasized agent_1's consistent reliability."
+    },
+    {
+      "batch_num": 9,
+      "regime": "evolution.volatile.early.balanced",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted mutations primarily involved algorithm switches and feature set adjustments that enhanced predictive performance in the volatile regime. Agent 1's feature set change significantly improved R\u00b2, indicating that the selected features were more relevant for the current data dynamics. The algorithm changes in agents 3 and 4 also contributed positively, suggesting that the new algorithms were better suited for capturing the underlying patterns in the data during this volatile phase. No coordinator threshold or derived feature mutations were accepted, indicating that the ensemble's structure and additional computed features did not yield improvements.\n\nDIRECTIVE: EXTERNAL:algorithm, DEMAND:feature_set"
+    },
+    {
+      "batch_num": 9,
+      "regime": "volatile.early.balanced",
+      "n_rows": 5000,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_4",
+      "val_mae": 0.3768,
+      "val_r2": 0.1199,
+      "lesson_text": "In this batch, the swarm learned that agent_1 remains the most reliable performer with an R\u00b2 of 0.2886, primarily leveraging a diverse feature set, while agents 2, 3, 4, 5, and 6 struggled with low performance, indicating that the data conditions in this volatile regime favor a broader range of features. This contrasts with prior lessons, as agent_1's consistent reliability and the importance of features like education and age were reaffirmed, while the overall instability of other agents suggests a shift in data dynamics that challenges previous assumptions about feature relevance."
+    },
+    {
+      "batch_num": 10,
+      "regime": "volatile.early.balanced",
+      "n_rows": 5000,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_4",
+      "val_mae": 0.3777,
+      "val_r2": 0.1185,
+      "lesson_text": "The swarm learned that agent_1 remains the most reliable performer in the volatile regime, achieving an R\u00b2 of 0.3002 by utilizing a diverse feature set, particularly emphasizing age and education, while other agents struggled with low performance, indicating that a broader range of features is crucial under current data dynamics. This aligns with prior lessons that highlighted the importance of feature diversity, but contrasts with earlier assumptions about feature relevance, as agent_1's consistent reliability underscores a shift in data dynamics favoring certain features."
+    },
+    {
+      "batch_num": 11,
+      "regime": "volatile.mid.balanced",
+      "n_rows": 5000,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_4",
+      "val_mae": 0.37,
+      "val_r2": 0.1239,
+      "lesson_text": "In this batch, the swarm learned that agent_1 continues to be the most reliable performer in the volatile regime, achieving an R\u00b2 of 0.2990 by leveraging a diverse feature set, particularly emphasizing age and education, while other agents struggled significantly. This reinforces prior lessons about the importance of feature diversity under current data dynamics, contrasting with earlier assumptions regarding feature relevance, as agent_1's performance highlights a shift favoring certain features like relationship, age, and education."
+    },
+    {
+      "batch_num": 12,
+      "regime": "evolution.volatile.mid.balanced",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted mutations primarily involved algorithm switches and feature set enhancements, which led to significant improvements in R\u00b2 values. Agent 2 and Agent 5 both adopted new feature sets that provided a substantial boost in predictive power, indicating that the selected features were more relevant for the current volatile mid-balanced regime. Agent 3's algorithm switch also contributed positively, suggesting that the new algorithm was better suited for the data characteristics at hand. No coordinator threshold mutations or derived features were accepted, indicating that the current ensemble structure remains effective without further adjustments.\n\nDIRECTIVE: EXTERNAL:algorithm, EXTERNAL:feature_set, DEMAND:feature_set"
+    },
+    {
+      "batch_num": 12,
+      "regime": "volatile.mid.balanced",
+      "n_rows": 5000,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_4",
+      "val_mae": 0.3278,
+      "val_r2": 0.2583,
+      "lesson_text": "In this batch, the swarm learned that agent_1 remains the most reliable performer in the volatile mid-balanced regime, achieving an R\u00b2 of 0.3010 by effectively utilizing a diverse feature set, particularly emphasizing relationship, age, and education. This aligns with prior lessons highlighting the importance of feature diversity, while also revealing that underused features like fnlwgt and capital-loss have not yet been leveraged effectively by other agents."
+    },
+    {
+      "batch_num": 13,
+      "regime": "volatile.mid.balanced",
+      "n_rows": 5000,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_4",
+      "val_mae": 0.3163,
+      "val_r2": 0.2682,
+      "lesson_text": "The swarm learned that agent_1 remains the most reliable performer in the volatile mid-balanced regime, achieving an R\u00b2 of 0.3007 by effectively utilizing a diverse feature set, particularly emphasizing relationship, age, and education. This aligns with prior lessons highlighting the importance of feature diversity, while underused features like fnlwgt and capital-loss have not yet been leveraged effectively by other agents, indicating potential areas for improvement."
+    },
+    {
+      "batch_num": 1,
+      "regime": "volatile.mid.regression",
+      "n_rows": 5000,
+      "best_agent": "agent_5",
+      "worst_agent": "agent_2",
+      "val_mae": 0.3707,
+      "val_r2": 0.7758,
+      "lesson_text": "In this batch, the swarm learned that agent_5 emerged as the most reliable performer with an R\u00b2 of 0.7676, leveraging a diverse feature set, particularly emphasizing MedInc, Longitude, and AveOccup. This aligns with prior lessons highlighting the importance of feature diversity, while underused features like Latitude and HouseAge indicate potential areas for further exploration and improvement among agents."
+    },
+    {
+      "batch_num": 2,
+      "regime": "volatile.mid.regression",
+      "n_rows": 5000,
+      "best_agent": "agent_5",
+      "worst_agent": "agent_2",
+      "val_mae": 0.3581,
+      "val_r2": 0.7869,
+      "lesson_text": "In this batch, the swarm learned that agent_5 remains the most reliable performer with an R\u00b2 of 0.7800, effectively utilizing a diverse feature set, particularly emphasizing MedInc, Longitude, and AveOccup, which aligns with prior lessons on the importance of feature diversity. Additionally, underused features like Latitude and HouseAge indicate potential areas for further exploration, consistent with previous findings that highlight the need for leveraging a broader range of features in volatile mid-regression regimes."
+    },
+    {
+      "batch_num": 3,
+      "regime": "evolution.volatile.late.regression",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted mutations improved performance primarily through the optimization of feature sets and adjustments to coordinator thresholds. For agents, the enhancements in feature sets (e.g., agent_5's external feature set yielding a \u0394R\u00b2 of +0.595) demonstrated that selecting the right features can significantly boost predictive accuracy in volatile conditions. At the coordinator level, modifications to the restore_r2_threshold and demote_window parameters led to improved ensemble R\u00b2, indicating that fine-tuning these thresholds can enhance the overall model's robustness and adaptability to changing data regimes.\n\nDIRECTIVE: TEMPORAL:feature_fraction, EXTERNAL:bagging_fraction, COORDINATOR:demote_window"
+    },
+    {
+      "batch_num": 3,
+      "regime": "volatile.late.regression",
+      "n_rows": 4861,
+      "best_agent": "agent_5",
+      "worst_agent": "agent_2",
+      "val_mae": 0.3506,
+      "val_r2": 0.7931,
+      "lesson_text": "In Batch 3, the swarm confirmed that agent_5 remains the most reliable performer with an R\u00b2 of 0.7885, leveraging a diverse feature set, particularly MedInc, Longitude, and AveOccup, while also highlighting the importance of optimizing feature selection and coordinator parameters for improved predictive accuracy in volatile conditions. This aligns with prior lessons emphasizing feature diversity and the potential of underused features like Latitude and HouseAge, suggesting further exploration could enhance model performance."
+    },
+    {
+      "batch_num": 4,
+      "regime": "volatile.mid.regression",
+      "n_rows": 5000,
+      "best_agent": "agent_5",
+      "worst_agent": "agent_2",
+      "val_mae": 0.3492,
+      "val_r2": 0.7941,
+      "lesson_text": "The swarm learned that agent_5 remains the most reliable performer with an R\u00b2 of 0.7886, leveraging a diverse feature set, particularly MedInc, Longitude, and AveOccup, under volatile conditions. This aligns with prior lessons emphasizing the importance of optimizing feature selection and coordinator parameters, while also highlighting the potential of underused features like Latitude and HouseAge for further performance enhancement."
+    },
+    {
+      "batch_num": 5,
+      "regime": "volatile.mid.regression",
+      "n_rows": 5000,
+      "best_agent": "agent_5",
+      "worst_agent": "agent_2",
+      "val_mae": 0.3471,
+      "val_r2": 0.7963,
+      "lesson_text": "The swarm learned that agent_5 continues to be the most reliable performer with an R\u00b2 of 0.7921, leveraging a diverse feature set, particularly MedInc, Longitude, and AveOccup, under volatile conditions. This reinforces prior lessons emphasizing the importance of feature diversity and the potential of underused features like Latitude and HouseAge for enhancing model performance."
+    },
+    {
+      "batch_num": 6,
+      "regime": "evolution.volatile.late.regression",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted mutations improved performance primarily through strategic adjustments in hyperparameters and coordinator thresholds. For agents, the enhancements in feature sets, particularly for agents 4 and 5, led to significant increases in R\u00b2, indicating that the selected features were more predictive in the volatile late regression regime. At the coordinator level, modifications to the restore and demote thresholds effectively optimized ensemble performance, allowing for better management of agent contributions based on their predictive power. \n\nDIRECTIVE: TEMPORAL:feature_fraction, EXTERNAL:feature_fraction, COORDINATOR:demote_window, COORDINATOR:restore_r2_threshold"
+    },
+    {
+      "batch_num": 6,
+      "regime": "volatile.late.regression",
+      "n_rows": 4861,
+      "best_agent": "agent_5",
+      "worst_agent": "agent_2",
+      "val_mae": 0.3442,
+      "val_r2": 0.7989,
+      "lesson_text": "The swarm learned that agent_5 remains the most reliable performer with an R\u00b2 of 0.7952, leveraging a diverse feature set, particularly MedInc, Longitude, and AveOccup, under volatile conditions. This aligns with prior lessons emphasizing the importance of feature diversity and the potential of underused features like Latitude and HouseAge for enhancing model performance, while also highlighting the effectiveness of hyperparameter adjustments and coordinator optimizations in improving ensemble performance."
+    },
+    {
+      "batch_num": 7,
+      "regime": "volatile.mid.regression",
+      "n_rows": 5000,
+      "best_agent": "agent_5",
+      "worst_agent": "agent_2",
+      "val_mae": 0.3435,
+      "val_r2": 0.7992,
+      "lesson_text": "The swarm learned that agent_5 continues to be the most reliable performer under volatile conditions, achieving an R\u00b2 of 0.7956 by effectively utilizing a diverse feature set, particularly MedInc, Longitude, and AveOccup. This aligns with prior lessons emphasizing the importance of feature diversity and the potential of underused features like Latitude and HouseAge, while also confirming the effectiveness of hyperparameter adjustments and coordinator optimizations in enhancing ensemble performance."
+    },
+    {
+      "batch_num": 8,
+      "regime": "volatile.mid.regression",
+      "n_rows": 5000,
+      "best_agent": "agent_5",
+      "worst_agent": "agent_2",
+      "val_mae": 0.3425,
+      "val_r2": 0.8005,
+      "lesson_text": "The swarm learned that agent_5 remains the most reliable performer under volatile conditions, achieving an R\u00b2 of 0.7978 by leveraging a diverse feature set, particularly MedInc, Longitude, and AveOccup. This aligns with prior lessons emphasizing the importance of feature diversity and the potential of underused features like Latitude and HouseAge, while confirming the effectiveness of hyperparameter adjustments and coordinator optimizations in enhancing ensemble performance."
+    },
+    {
+      "batch_num": 9,
+      "regime": "evolution.volatile.late.regression",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted agent mutations primarily improved R\u00b2 through the introduction of new feature sets and external data, which enhanced the predictive power of the agents in the volatile late regression regime. Temporal agents like agent_4 benefited from refined feature sets, while agent_5's use of external features led to significant gains, indicating that leveraging diverse data sources can effectively capture complex patterns in volatile environments. On the coordinator level, adjustments to the restore window and R\u00b2 thresholds optimized ensemble performance, suggesting that fine-tuning these parameters can lead to better aggregation of agent outputs.\n\nDIRECTIVE: TEMPORAL:feature_set, EXTERNAL:feature_set, COORDINATOR:restore_window, COORDINATOR:restore_r2_threshold"
+    },
+    {
+      "batch_num": 9,
+      "regime": "volatile.late.regression",
+      "n_rows": 4861,
+      "best_agent": "agent_4",
+      "worst_agent": "agent_2",
+      "val_mae": 0.3317,
+      "val_r2": 0.8095,
+      "lesson_text": "The swarm learned that agent_4 emerged as the most reliable performer in volatile late regression conditions, achieving an R\u00b2 of 0.8024 by effectively utilizing a diverse feature set, particularly MedInc, Longitude, and AveOccup, while also benefiting from temporal data enhancements. This aligns with prior lessons emphasizing the importance of feature diversity and the potential of underused features, confirming that fine-tuning coordinator parameters can optimize ensemble performance."
+    },
+    {
+      "batch_num": 10,
+      "regime": "volatile.mid.regression",
+      "n_rows": 5000,
+      "best_agent": "agent_4",
+      "worst_agent": "agent_2",
+      "val_mae": 0.3099,
+      "val_r2": 0.8277,
+      "lesson_text": "The swarm learned that agent_4 remained the most reliable performer in volatile late regression conditions, achieving an R\u00b2 of 0.8021 by effectively utilizing a diverse feature set, particularly MedInc, Longitude, and AveOccup, which aligns with prior lessons emphasizing the importance of feature diversity. Additionally, the performance of agents was consistent with earlier findings, highlighting the value of temporal data enhancements and the need to explore underused features like AveBedrms and HouseAge to further improve predictive power."
+    },
+    {
+      "batch_num": 11,
+      "regime": "volatile.mid.regression",
+      "n_rows": 5000,
+      "best_agent": "agent_4",
+      "worst_agent": "agent_2",
+      "val_mae": 0.3094,
+      "val_r2": 0.8272,
+      "lesson_text": "The swarm learned that agent_4 continued to be the most reliable performer in volatile late regression conditions, achieving an R\u00b2 of 0.8023 by leveraging a diverse feature set, particularly MedInc, Longitude, and AveOccup, consistent with prior lessons. The importance of underused features like AveBedrms and HouseAge remains evident, suggesting further exploration could enhance predictive power in this regime."
+    },
+    {
+      "batch_num": 12,
+      "regime": "evolution.volatile.late.regression",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted mutations primarily improved R\u00b2 values by optimizing feature sets and leveraging external data sources. Agent 4's temporal feature set mutation demonstrated a significant increase in predictive power, likely due to the selection of relevant features that capture the volatility in the late regression regime. Agent 5's external feature set also contributed positively, suggesting that incorporating additional data can enhance model performance. At the coordinator level, adjusting the restore R\u00b2 threshold and window size allowed for better ensemble performance, indicating that these parameters were well-tuned for the current data regime.\n\nDIRECTIVE: TEMPORAL:feature_set, EXTERNAL:feature_set, COORDINATOR:restore_r2_threshold, COORDINATOR:restore_window"
+    },
+    {
+      "batch_num": 12,
+      "regime": "volatile.late.regression",
+      "n_rows": 4861,
+      "best_agent": "agent_4",
+      "worst_agent": "agent_2",
+      "val_mae": 0.309,
+      "val_r2": 0.8267,
+      "lesson_text": "The swarm learned that agent_4 remains the most reliable performer in volatile late regression conditions, achieving an R\u00b2 of 0.8024 by effectively utilizing a diverse feature set, particularly MedInc, Longitude, and AveOccup, consistent with prior lessons. The continued significance of underused features like AveBedrms and HouseAge suggests that further exploration of these features could enhance predictive power in this regime."
+    },
+    {
+      "batch_num": 13,
+      "regime": "volatile.mid.regression",
+      "n_rows": 5000,
+      "best_agent": "agent_4",
+      "worst_agent": "agent_2",
+      "val_mae": 0.3098,
+      "val_r2": 0.8278,
+      "lesson_text": "The swarm learned that agent_4 remains the most reliable performer in volatile late regression conditions, achieving an R\u00b2 of 0.8021 by effectively utilizing a diverse feature set, particularly MedInc, Longitude, and AveOccup. This aligns with prior lessons, emphasizing the importance of optimizing feature sets and suggests further exploration of underused features like AveBedrms and HouseAge could enhance predictive power in this regime."
+    },
+    {
+      "batch_num": 14,
+      "regime": "volatile.mid.regression",
+      "n_rows": 5000,
+      "best_agent": "agent_4",
+      "worst_agent": "agent_2",
+      "val_mae": 0.3094,
+      "val_r2": 0.8275,
+      "lesson_text": "The swarm reinforced that agent_4 remains the most reliable performer in volatile late regression conditions, achieving an R\u00b2 of 0.8023 by effectively leveraging a diverse feature set, particularly MedInc, Longitude, and AveOccup. This aligns with prior lessons, highlighting the importance of optimizing feature sets and suggesting that further exploration of underused features like AveBedrms and HouseAge could enhance predictive power in this regime."
+    },
+    {
+      "batch_num": 15,
+      "regime": "evolution.volatile.late.regression",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted mutations primarily improved R\u00b2 values by optimizing feature sets and leveraging external data sources, which enhanced the agents' predictive capabilities in a volatile late regression regime. The successful changes in agent_4 and agent_5 involved refining feature sets that better captured the underlying patterns in the data, while the coordinator's adjustment of the restore window allowed for more effective ensemble predictions by reducing noise and improving temporal relevance. \n\nDIRECTIVE: TEMPORAL:feature_set, EXTERNAL:feature_set, COORDINATOR:restore_window"
+    },
+    {
+      "batch_num": 15,
+      "regime": "volatile.late.regression",
+      "n_rows": 4861,
+      "best_agent": "agent_4",
+      "worst_agent": "agent_2",
+      "val_mae": 0.3088,
+      "val_r2": 0.8272,
+      "lesson_text": "The swarm reinforced that agent_4 remains the most reliable performer in volatile late regression conditions, achieving an R\u00b2 of 0.8024 by effectively utilizing a diverse feature set, particularly MedInc, Longitude, and AveOccup. This aligns with prior lessons, emphasizing the importance of optimizing feature sets and suggests that further exploration of underused features like AveBedrms and HouseAge could enhance predictive power in this regime."
+    },
+    {
+      "batch_num": 1,
+      "regime": "volatile.early.balanced",
+      "n_rows": 5000,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_2",
+      "val_mae": 0.2819,
+      "val_r2": 0.2829,
+      "lesson_text": "The swarm learned that agent_1, despite being classified as noise, outperformed others with a focus on a diverse feature set, particularly emphasizing marital-status, education-num, and capital-gain, which aligns with the importance of optimizing feature sets in volatile conditions. However, the overall performance of all agents was subpar, indicating that the current feature sets and data conditions may not be effectively capturing the underlying patterns, contradicting prior lessons that highlighted the success of agent_4 in similar regimes."
+    },
+    {
+      "batch_num": 2,
+      "regime": "volatile.early.balanced",
+      "n_rows": 5000,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_2",
+      "val_mae": 0.2698,
+      "val_r2": 0.2972,
+      "lesson_text": "The swarm learned that agent_1, despite being classified as noise, emerged as the best performer in this volatile early balanced regime, achieving a MAE of 0.2341 and an R\u00b2 of 0.3201 by leveraging a diverse feature set, particularly marital-status and education-num. This performance contrasts with prior lessons that highlighted agent_4's reliability in similar conditions, indicating that the current feature sets may not effectively capture underlying patterns, and suggesting a need to further explore underused features like marital-status and capital-gain."
+    },
+    {
+      "batch_num": 3,
+      "regime": "evolution.volatile.mid.balanced",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted mutations primarily focused on enhancing the feature sets of agents, particularly agents 2, 5, and 6, which showed significant improvements in R\u00b2 due to their optimized feature configurations in the volatile.mid.balanced regime. The algorithm switch for agent 3 also contributed positively, indicating that the new algorithm better captured the underlying data patterns. At the coordinator level, the adjustment of the demote_r2_threshold allowed for a more effective ensemble of agents, leading to a substantial increase in ensemble R\u00b2. \n\nDIRECTIVE: EXTERNAL:feature_set, DEMAND:feature_set, EXTERNAL:algorithm"
+    },
+    {
+      "batch_num": 3,
+      "regime": "volatile.mid.balanced",
+      "n_rows": 5000,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_2",
+      "val_mae": 0.2563,
+      "val_r2": 0.3094,
+      "lesson_text": "In Batch 3, the swarm learned that agent_1 continued to perform best despite being classified as noise, leveraging a diverse feature set with a strong emphasis on marital-status and age, which were identified as top features. This performance aligns with prior lessons that highlighted the importance of underused features like marital-status, while contrasting with the previous reliability of agent_4, indicating a shift in effective feature utilization under the volatile.mid.balanced regime."
+    },
+    {
+      "batch_num": 4,
+      "regime": "volatile.mid.balanced",
+      "n_rows": 5000,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_2",
+      "val_mae": 0.2543,
+      "val_r2": 0.3108,
+      "lesson_text": "In Batch 4, the swarm learned that agent_1, despite being classified as noise, maintained the best performance by effectively utilizing a diverse feature set with a strong emphasis on marital-status and age, which were identified as top features. This aligns with prior lessons emphasizing the importance of underused features like marital-status, while highlighting a decline in reliability for agent_4, indicating a shift in effective feature utilization under the volatile.mid.balanced regime."
+    },
+    {
+      "batch_num": 5,
+      "regime": "volatile.mid.balanced",
+      "n_rows": 5000,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_2",
+      "val_mae": 0.2555,
+      "val_r2": 0.3081,
+      "lesson_text": "In Batch 5, the swarm reinforced that agent_1 remains the most effective despite being classified as noise, continuing to leverage a diverse feature set with a strong focus on marital-status and age, which are critical under the volatile.mid.balanced regime. This aligns with prior lessons emphasizing the importance of underused features like marital-status, while agent_4's decline in reliability further underscores the shift in effective feature utilization."
+    },
+    {
+      "batch_num": 6,
+      "regime": "evolution.volatile.late.balanced",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted mutations primarily succeeded due to their alignment with the current data regime, which is characterized as volatile and late balanced. The feature set enhancements in agents 1, 2, 5, and 6 yielded significant improvements in R\u00b2, indicating that the selected features were particularly effective in capturing the underlying patterns in the data. Additionally, the algorithm switches for agents 3 and 4 provided incremental gains, likely due to their adaptability to the evolving data characteristics. At the coordinator level, the adjustment of the demote_r2_threshold allowed for a more effective ensemble of agents, leading to a substantial increase in ensemble R\u00b2.\n\nDIRECTIVE: EXTERNAL:feature_set, DEMAND:feature_set, EXTERNAL:algorithm"
+    },
+    {
+      "batch_num": 6,
+      "regime": "volatile.late.balanced",
+      "n_rows": 5000,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_2",
+      "val_mae": 0.2496,
+      "val_r2": 0.3188,
+      "lesson_text": "In Batch 6, the swarm reinforced that agent_1 remains the most reliable despite being classified as noise, leveraging a diverse feature set with a strong emphasis on marital-status and age, which are critical under the volatile late balanced regime. The successful feature set enhancements across agents 1, 2, 5, and 6, along with algorithmic adjustments, align with prior lessons emphasizing the importance of underused features like marital-status, while agent_4's continued decline highlights a shift in effective feature utilization."
+    },
+    {
+      "batch_num": 7,
+      "regime": "volatile.late.balanced",
+      "n_rows": 5000,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_4",
+      "val_mae": 0.2498,
+      "val_r2": 0.3084,
+      "lesson_text": "The swarm learned that agent_1 remains the most reliable despite being classified as noise, effectively leveraging critical features such as marital-status and age under the volatile late balanced regime. This aligns with prior lessons emphasizing the importance of underused features like marital-status, while the decline of agent_4 indicates a shift in effective feature utilization, reinforcing the need for adaptability in feature selection."
+    },
+    {
+      "batch_num": 8,
+      "regime": "volatile.late.balanced",
+      "n_rows": 167,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_4",
+      "val_mae": 0.2417,
+      "val_r2": 0.3294,
+      "lesson_text": "In Batch 8, the swarm reinforced that agent_1 remains the most reliable despite being classified as noise, effectively utilizing critical features such as marital-status and age under the volatile late balanced regime. This aligns with prior lessons emphasizing the importance of underused features like marital-status, while the continued decline of agent_4 highlights a persistent shift in effective feature utilization, confirming the need for adaptability in feature selection."
+    },
+    {
+      "batch_num": 9,
+      "regime": "evolution.volatile.early.balanced",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted mutations primarily improved R\u00b2 through strategic algorithm switches and feature set enhancements. The algorithm changes for agents 3 and 4 introduced more robust models suited for the volatile data regime, while the feature set adjustments for agents 2, 5, and 6 significantly boosted predictive performance by leveraging a more effective combination of features. At the coordinator level, the adjustment of the demote_r2_threshold allowed for a more inclusive ensemble, enhancing overall model performance.\n\nDIRECTIVE: EXTERNAL:algorithm, EXTERNAL:feature_set, DEMAND:feature_set, NOISE:feature_set"
+    },
+    {
+      "batch_num": 9,
+      "regime": "volatile.early.balanced",
+      "n_rows": 5000,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_6",
+      "val_mae": 0.2342,
+      "val_r2": 0.3727,
+      "lesson_text": "In Batch 1, the swarm learned that agent_1 remains the most reliable despite being classified as noise, effectively leveraging critical features like marital-status and age under the volatile early balanced regime. This reinforces prior lessons emphasizing the importance of underused features, particularly marital-status, while highlighting the need for adaptability in feature selection as agents struggled with performance consistency."
+    },
+    {
+      "batch_num": 10,
+      "regime": "volatile.early.balanced",
+      "n_rows": 5000,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_2",
+      "val_mae": 0.2383,
+      "val_r2": 0.3344,
+      "lesson_text": "In Batch 2, the swarm reaffirmed that agent_1 remains the most reliable despite being classified as noise, effectively utilizing critical features such as marital-status, which continues to demonstrate its importance under the volatile early balanced regime. This aligns with prior lessons emphasizing the significance of underused features and adaptability in feature selection, as agents struggled with performance consistency, particularly with features like capital-loss and fnlwgt receiving minimal attention."
+    },
+    {
+      "batch_num": 11,
+      "regime": "volatile.mid.balanced",
+      "n_rows": 5000,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_6",
+      "val_mae": 0.24,
+      "val_r2": 0.33,
+      "lesson_text": "In Batch 3, the swarm reinforced that agent_1 remains the most reliable despite being classified as noise, effectively utilizing critical features such as marital-status, which continues to be pivotal under the volatile early balanced regime. This aligns with prior lessons emphasizing the importance of underused features and adaptability in feature selection, while also highlighting the need for greater attention to features like capital-loss and fnlwgt, which received minimal focus."
+    },
+    {
+      "batch_num": 12,
+      "regime": "evolution.volatile.mid.balanced",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted mutations primarily improved model performance by optimizing feature sets and algorithm selections tailored to the current volatile mid-balanced regime. The external agents (agent_2, agent_5, and agent_6) successfully enhanced their R\u00b2 by utilizing a feature set of 8 features, which likely captured relevant patterns in the data. Additionally, agent_3's algorithm switch to a more effective model contributed to a notable improvement in R\u00b2. At the coordinator level, the adjustment of the demote_r2_threshold significantly boosted ensemble performance, indicating that a more lenient threshold allowed for better aggregation of predictions from diverse agents.\n\nDIRECTIVE: EXTERNAL:feature_set, EXTERNAL:algorithm, DEMAND:feature_set, COORDINATOR:demote_r2_threshold"
+    },
+    {
+      "batch_num": 12,
+      "regime": "volatile.mid.balanced",
+      "n_rows": 5000,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_6",
+      "val_mae": 0.2389,
+      "val_r2": 0.3305,
+      "lesson_text": "In Batch 4, the swarm learned that agent_1, despite being classified as noise, remains the most reliable agent by effectively leveraging critical features such as marital-status, which aligns with prior lessons emphasizing the importance of underused features in the volatile mid-balanced regime. The performance of all agents was suboptimal, indicating a need for improved feature selection and algorithm optimization, particularly for underused features like capital-loss and fnlwgt, which received minimal attention."
+    },
+    {
+      "batch_num": 13,
+      "regime": "volatile.mid.balanced",
+      "n_rows": 5000,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_6",
+      "val_mae": 0.239,
+      "val_r2": 0.3299,
+      "lesson_text": "The swarm learned that agent_1, despite being classified as noise, remains the most reliable agent by effectively utilizing critical features like marital-status, which aligns with previous lessons emphasizing the significance of underused features in the volatile mid-balanced regime. The overall performance of agents was suboptimal, highlighting the need for improved feature selection and algorithm optimization, particularly for underused features such as capital-loss and fnlwgt, which received minimal attention, thus reinforcing the importance of leveraging diverse feature sets."
+    },
+    {
+      "batch_num": 14,
+      "regime": "volatile.late.balanced",
+      "n_rows": 5000,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_6",
+      "val_mae": 0.2394,
+      "val_r2": 0.3291,
+      "lesson_text": "In this batch, the swarm reinforced the reliability of agent_1, which effectively utilized critical features like marital-status, aligning with prior lessons that highlight the importance of underused features in the volatile mid-balanced regime. Despite all agents being classified as noise, the overall performance remained suboptimal, indicating a continued need for enhanced feature selection and optimization, particularly for underused features such as capital-loss and fnlwgt."
+    },
+    {
+      "batch_num": 15,
+      "regime": "evolution.volatile.late.balanced",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted mutations primarily improved the agents' performance by enhancing the feature sets and adjusting the coordinator's thresholds. The feature set changes for agents 1, 2, 5, and 6 led to significant increases in R\u00b2, indicating that the selected features were more relevant for the current volatile.late.balanced regime. The coordinator's adjustment of the demote_r2_threshold allowed for a more effective ensemble by incorporating a broader range of agent outputs, resulting in a notable increase in ensemble R\u00b2.\n\nDIRECTIVE: EXTERNAL:feature_set, DEMAND:feature_set, COORDINATOR:demote_r2_threshold"
+    },
+    {
+      "batch_num": 15,
+      "regime": "volatile.late.balanced",
+      "n_rows": 5000,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_6",
+      "val_mae": 0.2397,
+      "val_r2": 0.3282,
+      "lesson_text": "In this batch, the swarm reinforced the reliability of agent_1, which effectively utilized critical features like marital-status, aligning with prior lessons that emphasize the importance of underused features in the volatile.late.balanced regime. Despite all agents being classified as noise, the continued suboptimal performance highlights the need for improved feature selection, particularly for underused features such as capital-loss and fnlwgt, consistent with previous findings."
+    },
+    {
+      "batch_num": 1,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_4",
+      "val_mae": 0.0365,
+      "val_r2": 0.9608,
+      "lesson_text": "The swarm learned that agent_1 effectively utilized critical features such as marital-status, leading to high performance despite being classified as noise, reinforcing the importance of underused features in the volatile.late.balanced regime. This aligns with prior lessons emphasizing the need for improved feature selection, particularly for underused features like capital-loss and fnlwgt, while highlighting the potential of features like Churn Reason and Churn Category in driving performance."
+    },
+    {
+      "batch_num": 2,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_4",
+      "val_mae": 0.0353,
+      "val_r2": 0.9614,
+      "lesson_text": "The swarm learned that agent_1 effectively utilized critical features such as Churn Reason and Churn Category, achieving high performance despite being classified as noise, which aligns with prior lessons emphasizing the importance of underused features in the volatile.late.balanced regime. The continued reliance on these underused features, alongside the need for improved feature selection, reinforces previous findings regarding their potential impact on performance."
+    },
+    {
+      "batch_num": 3,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_4",
+      "val_mae": 0.0221,
+      "val_r2": 0.9844,
+      "lesson_text": "The swarm learned that agent_1 effectively leveraged critical features such as Churn Reason and Churn Category, achieving high performance despite being classified as noise, which aligns with prior lessons on the importance of underused features in the volatile.late.balanced regime. The consistent reliance on these features, alongside the need for improved feature selection, reinforces previous findings regarding their significant impact on performance, particularly in a dataset characterized by volatility."
+    },
+    {
+      "batch_num": 4,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_4",
+      "val_mae": 0.0216,
+      "val_r2": 0.985,
+      "lesson_text": "The swarm learned that agent_1 consistently leveraged critical features such as Churn Reason and Churn Category, achieving high performance despite being classified as noise, which aligns with prior lessons emphasizing the importance of underused features in the volatile.late.balanced regime. The reliance on these features, alongside the need for improved feature selection, reinforces previous findings regarding their significant impact on performance, particularly in a dataset characterized by volatility."
+    },
+    {
+      "batch_num": 5,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_4",
+      "val_mae": 0.0233,
+      "val_r2": 0.9822,
+      "lesson_text": "The swarm learned that agent_1, despite being classified as noise, effectively utilized critical features such as Churn Reason and Churn Category, achieving perfect performance metrics (MAE=0.0000, R\u00b2=1.0000). This aligns with prior lessons emphasizing the significance of underused features in the volatile.late.balanced regime, highlighting the need for improved feature selection to enhance model performance amidst data volatility."
+    },
+    {
+      "batch_num": 6,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_4",
+      "val_mae": 0.0241,
+      "val_r2": 0.981,
+      "lesson_text": "The swarm learned that agent_1, despite being classified as noise, effectively leveraged critical features such as Churn Reason and Churn Category to achieve perfect performance metrics, reinforcing prior lessons about the importance of underused features in the volatile.late.balanced regime. This aligns with previous findings that emphasize the need for improved feature selection to enhance model performance amidst data volatility, as evidenced by the consistent reliance on these features across agents."
+    },
+    {
+      "batch_num": 7,
+      "regime": "evolution.volatile.late.balanced",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted mutation for agent_3 involved a feature set adjustment that improved the R\u00b2 by +0.010, indicating that the selected features were more relevant or informative for the current volatile data regime. The other mutations were rejected primarily due to negligible or negative impacts on performance, suggesting that the hyperparameter adjustments and transformations did not enhance the model's predictive capability under the given conditions. No coordinator-level changes were accepted, indicating that the ensemble's overall performance remained stable without further enhancements.\n\nDIRECTIVE: HYPERPARAM:num_leaves, TRANSFORM:rank, ALGORITHM:algorithm"
+    },
+    {
+      "batch_num": 7,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_3",
+      "val_mae": 0.0216,
+      "val_r2": 0.9882,
+      "lesson_text": "The swarm learned that agent_1 effectively utilized critical features such as Churn Reason and Churn Category, achieving perfect performance metrics despite being classified as noise, which underscores the importance of underused features in the volatile.late.balanced regime. This finding aligns with prior lessons emphasizing the need for improved feature selection to enhance model performance amidst data volatility, as evidenced by the consistent reliance on these features across agents."
+    },
+    {
+      "batch_num": 8,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_4",
+      "val_mae": 0.0193,
+      "val_r2": 0.9878,
+      "lesson_text": "The swarm learned that agents 1, 3, 5, and 6 achieved perfect performance metrics by effectively utilizing critical features such as Churn Reason and Churn Category, highlighting their importance in the volatile.late.balanced regime. This finding aligns with prior lessons emphasizing improved feature selection amidst data volatility, while underused features like Dependents and Quarter indicate potential areas for further exploration."
+    },
+    {
+      "batch_num": 9,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_4",
+      "val_mae": 0.0117,
+      "val_r2": 0.9953,
+      "lesson_text": "The swarm learned that agents 1, 3, 5, and 6 achieved perfect performance metrics by effectively utilizing critical features such as Churn Reason and Churn Category, reinforcing the importance of these features in the volatile.late.balanced regime. This aligns with prior lessons emphasizing improved feature selection amidst data volatility, while underused features like Dependents and Quarter suggest areas for further exploration to enhance model performance."
+    },
+    {
+      "batch_num": 10,
+      "regime": "evolution.volatile.late.balanced",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted mutation for agent_3 involved a feature set adjustment that maintained the number of features while improving the R\u00b2 by +0.010, indicating that the selected features were more relevant or better utilized in the current volatile regime. The rejected mutations, particularly those involving hyperparameter changes and algorithm switches, did not yield any improvements, suggesting that the existing configurations were already optimized for the current data characteristics. No coordinator threshold or derived feature changes were accepted, indicating stability in the ensemble's performance metrics.\n\nDIRECTIVE: HYPERPARAM:num_leaves, ALGORITHM:algorithm, TRANSFORM:transform:rank:Unlimited Data"
+    },
+    {
+      "batch_num": 10,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_4",
+      "val_mae": 0.0116,
+      "val_r2": 0.9955,
+      "lesson_text": "The swarm learned that agents 1, 3, 5, and 6 achieved perfect performance by effectively leveraging critical features such as Churn Reason and Churn Category, reinforcing their importance in the volatile.late.balanced regime. This aligns with prior lessons emphasizing the significance of feature selection amidst data volatility, while underused features like Dependents and Quarter indicate potential areas for further exploration to enhance model performance."
+    },
+    {
+      "batch_num": 11,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_4",
+      "val_mae": 0.0113,
+      "val_r2": 0.9957,
+      "lesson_text": "The swarm learned that agents 1, 3, 5, and 6 achieved perfect performance by effectively utilizing critical features such as Churn Reason and Churn Category in the volatile.late.balanced regime, reinforcing the importance of feature selection amidst data volatility. This aligns with prior lessons, highlighting the stability of the ensemble's performance metrics and the need to explore underused features like Dependents and Quarter to further enhance model performance."
+    },
+    {
+      "batch_num": 12,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_2",
+      "val_mae": 0.0094,
+      "val_r2": 0.9983,
+      "lesson_text": "The swarm learned that agents 1, 3, 5, and 6 achieved perfect performance by effectively leveraging critical features such as Churn Reason and Churn Category in the volatile.late.balanced regime, reinforcing the importance of feature selection amidst data volatility. This aligns with prior lessons emphasizing the significance of these features, while underused features like Dependents and Quarter indicate potential areas for further exploration to enhance model performance."
+    },
+    {
+      "batch_num": 13,
+      "regime": "evolution.volatile.late.balanced",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted mutations primarily involved adjustments to feature sets, where agents 2, 3, and 4 demonstrated improved R\u00b2 values by refining their existing feature sets without altering the number of features. This suggests that the selected features were effectively capturing the underlying patterns in the volatile data regime. No hyperparameter changes or algorithm switches were accepted, indicating that the current configurations are stable and optimal for this context. Additionally, there were no accepted derived features or coordinator threshold mutations, which implies that the ensemble's overall performance remains unchanged.\n\nDIRECTIVE: FEATURE_SET:feature_set, HYPERPARAM:num_leaves, ALGORITHM:algorithm"
+    },
+    {
+      "batch_num": 13,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_4",
+      "val_mae": 0.0035,
+      "val_r2": 0.9998,
+      "lesson_text": "The swarm learned that agents 1, 2, 3, 5, and 6 achieved perfect performance by effectively utilizing critical features such as Churn Reason and Churn Category in the volatile.late.balanced regime, reinforcing the importance of feature selection amidst data volatility. This aligns with prior lessons, highlighting the effectiveness of these features, while underused features like Dependents and Quarter suggest potential areas for further exploration to enhance model performance."
+    },
+    {
+      "batch_num": 14,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_6",
+      "val_mae": 0.0,
+      "val_r2": 1.0,
+      "lesson_text": "The swarm learned that agents 1, 2, 3, 5, and 6 achieved perfect performance by effectively utilizing critical features such as Churn Reason and Churn Category in the volatile.late.balanced regime, reinforcing the importance of feature selection amidst data volatility. This aligns with prior lessons, which emphasized the effectiveness of these features, while underused features like Dependents and Quarter indicate potential areas for further exploration to enhance model performance."
+    },
+    {
+      "batch_num": 15,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_6",
+      "val_mae": 0.0,
+      "val_r2": 1.0,
+      "lesson_text": "The swarm learned that agents 1, 2, 3, 5, and 6 achieved perfect performance by effectively leveraging critical features such as Churn Reason and Churn Category in the volatile.late.balanced regime, reinforcing the importance of feature selection amidst data volatility. This aligns with prior lessons, while underused features like Dependents and Quarter suggest areas for further exploration to enhance model performance."
+    },
+    {
+      "batch_num": 1,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_3",
+      "val_mae": 0.2636,
+      "val_r2": 0.4123,
+      "lesson_text": "The swarm learned that agents 1, 2, and 6 demonstrated the most reliable performance in the volatile.late.balanced regime, effectively utilizing critical features such as Churn Reason and Churn Category, which aligns with prior lessons emphasizing the importance of feature selection amidst data volatility. However, the underutilization of features like Dependents and Quarter suggests potential areas for further exploration to enhance model performance, indicating a consistent theme of feature importance across batches."
+    },
+    {
+      "batch_num": 2,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_3",
+      "val_mae": 0.2579,
+      "val_r2": 0.4147,
+      "lesson_text": "The swarm learned that agents 1, 2, and 6 demonstrated reliable performance in the volatile.late.balanced regime by effectively utilizing critical features such as Churn Reason and Churn Category, reinforcing the importance of feature selection amidst data volatility. This aligns with prior lessons, while the underutilization of features like Dependents and Quarter suggests potential areas for further exploration to enhance model performance."
+    },
+    {
+      "batch_num": 3,
+      "regime": "evolution.volatile.late.balanced",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted mutations primarily involved adjustments to feature sets, where agents 2, 3, and 4 demonstrated improved R\u00b2 values by maintaining their existing feature counts while optimizing their feature selections. These enhancements suggest that the agents effectively leveraged their current features to capture the underlying patterns in the volatile data regime. No hyperparameter changes or algorithm switches were accepted, indicating that the existing configurations were already well-tuned for this environment. Additionally, no derived features or coordinator threshold mutations were accepted, reflecting a focus on refining the current feature sets rather than introducing new complexities.\n\nDIRECTIVE: FEATURE_SET:feature_set, HYPERPARAM:num_leaves, ALGORITHM:algorithm"
+    },
+    {
+      "batch_num": 3,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_3",
+      "val_mae": 0.2448,
+      "val_r2": 0.4387,
+      "lesson_text": "The swarm learned that agent 1 consistently demonstrated reliable performance in the volatile.late.balanced regime by effectively utilizing critical features such as Churn Reason and Churn Category, aligning with prior lessons that emphasized the importance of feature selection amidst data volatility. Additionally, the underutilization of features like Dependents and Quarter suggests opportunities for further exploration to enhance model performance, reinforcing the need for ongoing refinement of feature sets."
+    },
+    {
+      "batch_num": 4,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_3",
+      "val_mae": 0.2437,
+      "val_r2": 0.4398,
+      "lesson_text": "The swarm learned that agent 1 consistently outperformed others by effectively utilizing critical features such as Churn Reason and Churn Category in the volatile.late.balanced regime, reinforcing the importance of feature selection amidst data volatility. This aligns with prior lessons that emphasized optimizing existing feature sets rather than introducing new complexities, while highlighting opportunities to explore underutilized features like Dependents and Quarter for potential performance enhancements."
+    },
+    {
+      "batch_num": 5,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_3",
+      "val_mae": 0.2398,
+      "val_r2": 0.4447,
+      "lesson_text": "The swarm learned that agent 1 consistently outperformed others in the volatile.late.balanced regime by effectively utilizing critical features such as Churn Reason and Churn Category, reinforcing the importance of feature selection amidst data volatility. This aligns with prior lessons that emphasized optimizing existing feature sets, while highlighting opportunities to explore underutilized features like Dependents and Quarter for potential performance enhancements."
+    },
+    {
+      "batch_num": 6,
+      "regime": "evolution.volatile.late.balanced",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted mutations primarily involved adjustments to feature sets, where agents 2, 3, and 4 demonstrated improved R\u00b2 scores by maintaining their existing feature counts while optimizing their feature selections. This suggests that the selected features were particularly well-suited for the current volatile and balanced data regime. No hyperparameter changes or algorithm switches were accepted, indicating that the existing configurations were stable and effective under the current conditions. Additionally, no new derived features or coordinator threshold mutations were accepted, reinforcing the focus on refining existing features rather than introducing new complexities.\n\nDIRECTIVE: FEATURE_SET:feature_set, HYPERPARAM:num_leaves, ALGORITHM:algorithm"
+    },
+    {
+      "batch_num": 6,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_3",
+      "val_mae": 0.2416,
+      "val_r2": 0.4442,
+      "lesson_text": "The swarm learned that agent 1 consistently outperformed others in the volatile.late.balanced regime by effectively leveraging critical features such as Churn Reason and Churn Category, reinforcing the importance of feature selection amidst data volatility. This aligns with prior lessons that emphasized optimizing existing feature sets, while highlighting the potential of underutilized features like Dependents and Quarter for further performance improvements."
+    },
+    {
+      "batch_num": 7,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_6",
+      "worst_agent": "agent_3",
+      "val_mae": 0.2409,
+      "val_r2": 0.4435,
+      "lesson_text": "The swarm learned that agent 6 outperformed others by effectively utilizing critical features like Churn Reason and Churn Category, reinforcing the importance of feature selection in the volatile.late.balanced regime. This aligns with prior lessons emphasizing the optimization of existing feature sets, while highlighting the potential of underutilized features such as Dependents and Quarter for further performance improvements."
+    },
+    {
+      "batch_num": 8,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_6",
+      "worst_agent": "agent_3",
+      "val_mae": 0.237,
+      "val_r2": 0.4505,
+      "lesson_text": "The swarm learned that agent 6 consistently outperformed others by effectively leveraging critical features such as Churn Reason and Churn Category in the volatile.late.balanced regime, reinforcing the importance of feature selection amidst data volatility. This aligns with prior lessons emphasizing the optimization of existing feature sets while highlighting the potential of underutilized features like Dependents and Quarter for further performance improvements."
+    },
+    {
+      "batch_num": 9,
+      "regime": "evolution.volatile.late.balanced",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted mutations primarily involved adjustments to the feature sets of agents, which led to slight improvements in R\u00b2 values. Specifically, agent_2 and agent_4 maintained their feature sets while enhancing their predictive capabilities, indicating that the existing features were well-optimized for the current volatile regime. No hyperparameter changes or algorithm switches were successful, as evidenced by the rejected mutations, suggesting that the current configurations are stable and effective. \n\nDIRECTIVE: NOISE:feature_set, NOISE:feature_set"
+    },
+    {
+      "batch_num": 9,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_6",
+      "worst_agent": "agent_3",
+      "val_mae": 0.2365,
+      "val_r2": 0.4499,
+      "lesson_text": "The swarm learned that agent 6 consistently outperformed others by effectively utilizing critical features such as Churn Reason and Churn Category, reinforcing the importance of feature selection in the volatile.late.balanced regime. This aligns with prior lessons emphasizing the optimization of existing feature sets, while also highlighting the potential of underutilized features like Dependents and Monthly Charge for further performance enhancements."
+    },
+    {
+      "batch_num": 10,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_6",
+      "worst_agent": "agent_2",
+      "val_mae": 0.234,
+      "val_r2": 0.4526,
+      "lesson_text": "The swarm learned that agent 6 consistently outperformed others by effectively leveraging critical features such as Churn Reason and Churn Category, reinforcing the importance of feature selection in the volatile.late.balanced regime. This aligns with prior lessons emphasizing the optimization of existing feature sets, while highlighting the potential of underutilized features like Dependents and Monthly Charge for further performance improvements."
+    },
+    {
+      "batch_num": 11,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_3",
+      "val_mae": 0.2341,
+      "val_r2": 0.4502,
+      "lesson_text": "The swarm learned that agent 2 outperformed others by effectively utilizing critical features such as Churn Reason and Churn Category, reinforcing the importance of feature selection in the volatile.late.balanced regime. This aligns with prior lessons emphasizing the optimization of existing feature sets, while highlighting the potential of underutilized features like Dependents and Monthly Charge for further performance improvements."
+    },
+    {
+      "batch_num": 12,
+      "regime": "evolution.volatile.late.balanced",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted mutations primarily involved adjustments to feature sets, which improved the predictive power of the agents in the volatile.late.balanced regime. Specifically, agents 2, 4, and 3 demonstrated enhancements in R\u00b2 through optimized feature selections, indicating that the chosen features were more relevant for the current data dynamics. No hyperparameter changes or algorithm switches were successful, as all attempts either yielded negligible improvements or negative impacts on performance, suggesting that the existing configurations are already well-tuned for this regime. \n\nDIRECTIVE: NOISE:feature_set, NOISE:feature_set, NOISE:feature_set"
+    },
+    {
+      "batch_num": 12,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_6",
+      "worst_agent": "agent_4",
+      "val_mae": 0.2227,
+      "val_r2": 0.4744,
+      "lesson_text": "The swarm learned that agent 6 outperformed others by effectively leveraging critical features such as Churn Reason and Churn Category, reinforcing the importance of feature selection in the volatile.late.balanced regime. This aligns with prior lessons that emphasized optimizing existing feature sets, while highlighting the potential of underutilized features like Dependents and Monthly Charge for further performance improvements."
+    },
+    {
+      "batch_num": 13,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_6",
+      "worst_agent": "agent_3",
+      "val_mae": 0.2233,
+      "val_r2": 0.4681,
+      "lesson_text": "The swarm learned that agent 6 consistently outperformed others by effectively utilizing critical features such as Churn Reason and Churn Category, reinforcing the importance of optimized feature selection in the volatile.late.balanced regime. This aligns with prior lessons emphasizing the relevance of feature sets, while highlighting the potential of underutilized features like Dependents and Monthly Charge for further performance improvements."
+    },
+    {
+      "batch_num": 14,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_6",
+      "worst_agent": "agent_3",
+      "val_mae": 0.219,
+      "val_r2": 0.4775,
+      "lesson_text": "The swarm learned that agent 6 consistently outperformed others by effectively leveraging critical features such as Churn Reason and Churn Category, reinforcing the importance of optimized feature selection in the volatile.late.balanced regime. This aligns with prior lessons emphasizing the significance of these features, while also highlighting the potential of underutilized features like Dependents and Monthly Charge for further performance improvements."
+    },
+    {
+      "batch_num": 15,
+      "regime": "evolution.volatile.late.balanced",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted mutations primarily improved R\u00b2 through strategic adjustments in feature sets and coordinator thresholds. The agents that focused on refining their feature sets, particularly agent_3 and agent_4, showed notable gains in R\u00b2, indicating that the selected features were more relevant for the current volatile regime. Additionally, the coordinator-level changes, such as lowering the demote_r2_threshold and increasing the restore_window, enhanced the ensemble's overall performance by allowing more diverse predictions to contribute positively to the final output.\n\nDIRECTIVE: AGENT:feature_set, COORDINATOR:demote_r2_threshold, COORDINATOR:restore_window"
+    },
+    {
+      "batch_num": 15,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_6",
+      "worst_agent": "agent_5",
+      "val_mae": 0.2171,
+      "val_r2": 0.4714,
+      "lesson_text": "The swarm learned that agent 6 consistently outperformed others by effectively utilizing critical features such as Churn Reason and Churn Category, reinforcing the importance of optimized feature selection in the volatile.late.balanced regime. This aligns with prior lessons, highlighting the significance of these features while also indicating that underutilized features like Dependents and Monthly Charge could further enhance performance."
+    },
+    {
+      "batch_num": 1,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_3",
+      "val_mae": 0.2625,
+      "val_r2": 0.4154,
+      "lesson_text": "The swarm learned that agent_1 consistently outperformed others by effectively leveraging key features such as Churn Reason and Churn Category, which are critical in the volatile.late.balanced regime. This aligns with prior lessons emphasizing the importance of optimized feature selection, while also highlighting the potential of underutilized features like Dependents and Monthly Charge to further enhance performance."
+    },
+    {
+      "batch_num": 2,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_3",
+      "val_mae": 0.2582,
+      "val_r2": 0.4135,
+      "lesson_text": "The swarm learned that agent_1 consistently outperformed others by effectively leveraging critical features such as Churn Reason and Churn Category, reinforcing the importance of optimized feature selection in the volatile.late.balanced regime. This aligns with prior lessons, indicating that while key features are being utilized effectively, there remains potential for improvement through the incorporation of underutilized features like Dependents and Monthly Charge."
+    },
+    {
+      "batch_num": 3,
+      "regime": "evolution.volatile.late.balanced",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted agent mutations primarily involved adjustments to feature sets, where agents 3 and 4 demonstrated notable improvements in R\u00b2 by refining their feature selections, particularly with smaller feature sets that likely enhanced model interpretability and reduced noise. The coordinator-level changes, specifically the adjustments to the demote_r2_threshold and restore_window, significantly improved ensemble performance by allowing for more effective aggregation of predictions, thus leveraging the strengths of individual agents more efficiently. \n\nDIRECTIVE: AGENT:feature_set, COORDINATOR:demote_r2_threshold, COORDINATOR:restore_window"
+    },
+    {
+      "batch_num": 3,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_3",
+      "val_mae": 0.2452,
+      "val_r2": 0.4383,
+      "lesson_text": "The swarm learned that agent_1 consistently outperformed others by effectively utilizing critical features such as Churn Reason and Churn Category, reinforcing the importance of optimized feature selection in the volatile.late.balanced regime. This aligns with prior lessons, highlighting the potential for improvement through the incorporation of underutilized features like Dependents and Monthly Charge, while also indicating that smaller, refined feature sets can enhance model interpretability and performance."
+    },
+    {
+      "batch_num": 4,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_3",
+      "val_mae": 0.2434,
+      "val_r2": 0.4408,
+      "lesson_text": "The swarm learned that agent_1 consistently outperformed others by effectively utilizing critical features such as Churn Reason and Churn Category, reinforcing the importance of optimized feature selection in the volatile.late.balanced regime. This aligns with prior lessons, emphasizing that smaller, refined feature sets enhance model interpretability and performance, while underutilized features like Dependents and Monthly Charge could further improve results."
+    },
+    {
+      "batch_num": 5,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_3",
+      "val_mae": 0.2413,
+      "val_r2": 0.4441,
+      "lesson_text": "The swarm learned that agent_1 consistently outperformed others by effectively leveraging critical features such as Churn Reason and Churn Category, which aligns with prior lessons emphasizing the importance of optimized feature selection in the volatile.late.balanced regime. Additionally, the performance indicates that while underutilized features like Dependents and Monthly Charge could enhance results, the reliance on a smaller, refined feature set remains crucial for improving model interpretability and performance."
+    },
+    {
+      "batch_num": 6,
+      "regime": "evolution.volatile.late.balanced",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted mutations primarily improved R\u00b2 by optimizing feature sets and leveraging noise reduction techniques, which enhanced the agents' predictive capabilities in a volatile environment. The successful changes in agent 4's feature set, particularly the 5-feature configuration, demonstrated a significant increase in performance, while the coordinator-level adjustments, such as lowering the demote R\u00b2 threshold and extending the restore window, allowed for better ensemble performance by promoting more effective agents and stabilizing predictions. \n\nDIRECTIVE: AGENT:feature_set, COORDINATOR:demote_r2_threshold, COORDINATOR:restore_window"
+    },
+    {
+      "batch_num": 6,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_3",
+      "val_mae": 0.2419,
+      "val_r2": 0.4417,
+      "lesson_text": "The swarm learned that agent_1 consistently outperformed others by effectively utilizing critical features such as Churn Reason and Churn Category, reinforcing the importance of optimized feature selection in the volatile.late.balanced regime. This aligns with prior lessons, highlighting that while a refined feature set is crucial for performance, underutilized features like Dependents and Monthly Charge could further enhance results if leveraged appropriately."
+    },
+    {
+      "batch_num": 7,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_6",
+      "worst_agent": "agent_5",
+      "val_mae": 0.2383,
+      "val_r2": 0.4546,
+      "lesson_text": "The swarm learned that agent_6 achieved the best performance by effectively utilizing a balanced feature set, while agent_1 continued to excel through the strategic use of critical features like Churn Reason and Churn Category, reinforcing the importance of optimized feature selection in the volatile.late.balanced regime. This aligns with prior lessons, emphasizing that leveraging underused features such as Dependents and Monthly Charge could further enhance predictive capabilities in this environment."
+    },
+    {
+      "batch_num": 8,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_6",
+      "worst_agent": "agent_3",
+      "val_mae": 0.2372,
+      "val_r2": 0.4496,
+      "lesson_text": "The swarm learned that agent_6 achieved the best performance by effectively utilizing a balanced feature set, while agent_1 continued to excel through the strategic use of critical features like Churn Reason and Churn Category, reinforcing the importance of optimized feature selection in the volatile.late.balanced regime. This aligns with prior lessons, emphasizing that underutilized features such as Dependents and Monthly Charge could further enhance predictive capabilities, particularly in a context where volatility is high."
+    },
+    {
+      "batch_num": 9,
+      "regime": "evolution.volatile.late.balanced",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted mutations primarily improved the agents' performance through the refinement of feature sets, with agents 3 and 4 demonstrating significant gains by optimizing their feature selections, particularly with smaller feature sets that likely enhanced their predictive accuracy in a volatile environment. The coordinator-level changes, such as adjusting the demote_r2_threshold and increasing the restore_window, allowed for better ensemble performance by enabling more effective integration of the agents' predictions, thus capitalizing on their strengths. \n\nDIRECTIVE: AGENT:feature_set, COORDINATOR:demote_r2_threshold, COORDINATOR:restore_window"
+    },
+    {
+      "batch_num": 9,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_6",
+      "worst_agent": "agent_3",
+      "val_mae": 0.2269,
+      "val_r2": 0.4631,
+      "lesson_text": "The swarm learned that agent 6 achieved the best performance by effectively utilizing a balanced feature set, while agent 1 continued to excel through the strategic use of critical features like Churn Reason and Churn Category, reinforcing the importance of optimized feature selection in the volatile.late.balanced regime. This aligns with prior lessons, highlighting that underutilized features such as Dependents and Monthly Charge could further enhance predictive capabilities, particularly in a context of high volatility."
+    },
+    {
+      "batch_num": 10,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_6",
+      "worst_agent": "agent_4",
+      "val_mae": 0.2269,
+      "val_r2": 0.461,
+      "lesson_text": "The swarm learned that agent 6 achieved the best performance by effectively utilizing a balanced feature set, while agent 1 excelled through strategic use of critical features like Churn Reason and Churn Category, reinforcing the importance of optimized feature selection in the volatile.late.balanced regime. This aligns with prior lessons, emphasizing that underutilized features, particularly Churn Reason and Churn Category, could further enhance predictive capabilities in a high-volatility environment."
+    },
+    {
+      "batch_num": 11,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_6",
+      "worst_agent": "agent_4",
+      "val_mae": 0.2254,
+      "val_r2": 0.4616,
+      "lesson_text": "The swarm learned that agent 6 achieved the best performance by effectively utilizing a balanced feature set, while agent 1 excelled through the strategic use of critical features like Churn Reason and Churn Category, reinforcing the importance of optimized feature selection in the volatile.late.balanced regime. This aligns with prior lessons, highlighting that underutilized features, particularly Churn Reason and Churn Category, could further enhance predictive capabilities in a high-volatility environment."
+    },
+    {
+      "batch_num": 12,
+      "regime": "evolution.volatile.late.balanced",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted mutations primarily improved R\u00b2 values by optimizing feature sets and leveraging noise reduction techniques, which enhanced the agents' predictive capabilities in a volatile environment. The successful coordinator threshold mutations indicate that adjusting the demote R\u00b2 threshold and restoring the window size allowed for better ensemble performance, likely by enabling more diverse agent contributions and reducing the impact of underperforming agents. \n\nDIRECTIVE: AGENT:feature_set, COORDINATOR:demote_r2_threshold, COORDINATOR:restore_window"
+    },
+    {
+      "batch_num": 12,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_6",
+      "worst_agent": "agent_4",
+      "val_mae": 0.2248,
+      "val_r2": 0.4631,
+      "lesson_text": "The swarm learned that agent 6 achieved the best performance by effectively utilizing a balanced feature set, particularly emphasizing critical features like Churn Reason and Churn Category, which were underused despite their high importance. This aligns with prior lessons, reinforcing the significance of optimized feature selection in the volatile.late.balanced regime, while also highlighting the effectiveness of noise reduction techniques and the importance of adjusting coordinator thresholds to enhance ensemble performance."
+    },
+    {
+      "batch_num": 13,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_6",
+      "worst_agent": "agent_4",
+      "val_mae": 0.2233,
+      "val_r2": 0.4635,
+      "lesson_text": "The swarm learned that agent 6 consistently outperformed others by effectively utilizing a balanced feature set, particularly emphasizing critical features like Churn Reason and Churn Category, which were underused despite their high importance. This aligns with prior lessons, reinforcing the significance of optimized feature selection and noise reduction techniques in the volatile.late.balanced regime, while also highlighting the effectiveness of adjusting coordinator thresholds to enhance ensemble performance."
+    },
+    {
+      "batch_num": 14,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_6",
+      "worst_agent": "agent_4",
+      "val_mae": 0.2233,
+      "val_r2": 0.4656,
+      "lesson_text": "The swarm learned that agent 6 consistently outperformed others by effectively utilizing a balanced feature set, particularly emphasizing critical features like Churn Reason and Churn Category, which were underused despite their high importance. This reinforces prior lessons regarding the significance of optimized feature selection and noise reduction techniques in the volatile.late.balanced regime, highlighting the need to focus on critical features to enhance model performance."
+    },
+    {
+      "batch_num": 15,
+      "regime": "evolution.volatile.late.balanced",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted mutations primarily improved R\u00b2 by optimizing the feature sets and enhancing the coordination thresholds. Agent-level changes, particularly in agents 3 and 4, demonstrated that fine-tuning the feature sets led to significant gains in predictive performance, as evidenced by their respective \u0394R\u00b2 values. At the coordinator level, adjustments to the demote_r2_threshold and restore_window parameters effectively increased ensemble R\u00b2, indicating that better management of agent contributions can lead to improved overall predictions.\n\nDIRECTIVE: AGENT:feature_set, COORDINATOR:demote_r2_threshold, COORDINATOR:restore_window"
+    },
+    {
+      "batch_num": 15,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_6",
+      "worst_agent": "agent_4",
+      "val_mae": 0.2224,
+      "val_r2": 0.4669,
+      "lesson_text": "The swarm learned that agent 6 consistently outperformed others by effectively utilizing a balanced feature set, particularly emphasizing critical features like Churn Reason and Churn Category, which were underused despite their high importance. This aligns with prior lessons emphasizing optimized feature selection and noise reduction techniques in the volatile.late.balanced regime, reinforcing the need to focus on critical features to enhance model performance."
+    },
+    {
+      "batch_num": 1,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_4",
+      "worst_agent": "agent_5",
+      "val_mae": 0.4138,
+      "val_r2": 0.054,
+      "lesson_text": "The swarm learned that agent 4 consistently outperformed others by effectively utilizing a balanced feature set, particularly focusing on critical features like Internet Type, Monthly Charge, and Internet Service, which were underused despite their high importance. This aligns with prior lessons emphasizing optimized feature selection and noise reduction techniques in the volatile.late.balanced regime, reinforcing the need to prioritize critical features to enhance model performance."
+    },
+    {
+      "batch_num": 2,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_4",
+      "worst_agent": "agent_5",
+      "val_mae": 0.4148,
+      "val_r2": 0.0561,
+      "lesson_text": "The swarm learned that agent 4 consistently outperformed others by effectively utilizing a balanced feature set, particularly focusing on critical features like Internet Type, Monthly Charge, and Internet Service, which were underused despite their high importance. This aligns with prior lessons emphasizing optimized feature selection in the volatile.late.balanced regime, while also highlighting the need to incorporate additional critical features like Churn Reason and Churn Category, as noted in Batch 15."
+    },
+    {
+      "batch_num": 3,
+      "regime": "evolution.volatile.late.balanced",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted mutation for agent_5 involved an algorithm switch that improved the model's predictive power, likely due to better handling of the data's volatility and late-stage patterns. The rejected hyperparameter changes for agents 1, 2, and 6 indicate that adjustments to parameters like num_leaves and feature_fraction did not yield significant improvements, and in some cases, negatively impacted performance, suggesting that the current settings are more suited to the data regime. No new derived features or coordinator-level changes were accepted, indicating that the existing feature set and ensemble configuration are optimal for this volatile environment.\n\nDIRECTIVE: HYPERPARAM:num_leaves, ALGORITHM:algorithm, TRANSFORM:transform:rank:Partner"
+    },
+    {
+      "batch_num": 3,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_4",
+      "worst_agent": "agent_5",
+      "val_mae": 0.4156,
+      "val_r2": 0.0582,
+      "lesson_text": "The swarm learned that agent 4 consistently outperformed others by effectively utilizing a balanced feature set, particularly focusing on critical features like Internet Type, Monthly Charge, and Internet Service, which were underused despite their high importance. This aligns with prior lessons emphasizing optimized feature selection in the volatile.late.balanced regime, while also highlighting the need to incorporate additional critical features like Churn Reason and Churn Category, as noted in Batch 15."
+    },
+    {
+      "batch_num": 4,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_4",
+      "worst_agent": "agent_5",
+      "val_mae": 0.4165,
+      "val_r2": 0.0577,
+      "lesson_text": "The swarm learned that agent 4 consistently outperformed others by effectively utilizing a balanced feature set, particularly focusing on critical features like Internet Type, Monthly Charge, and Internet Service, which were underused despite their high importance. This aligns with prior lessons emphasizing optimized feature selection in the volatile.late.balanced regime, while also highlighting the need to incorporate additional critical features like Churn Reason and Churn Category, as noted in Batch 15."
+    },
+    {
+      "batch_num": 5,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_4",
+      "worst_agent": "agent_5",
+      "val_mae": 0.4176,
+      "val_r2": 0.0561,
+      "lesson_text": "The swarm learned that agent 4 consistently outperformed others by effectively utilizing a balanced feature set, particularly focusing on critical features like Internet Type, Monthly Charge, and Internet Service, which were underused despite their high importance. This aligns with prior lessons emphasizing optimized feature selection in the volatile.late.balanced regime, while highlighting the need to incorporate additional critical features like Churn Reason and Churn Category, as noted in previous batches."
+    },
+    {
+      "batch_num": 6,
+      "regime": "evolution.volatile.late.balanced",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted mutations improved the agents' performance primarily through strategic algorithm changes and slight hyperparameter adjustments. Agent 5's switch to a more effective algorithm (from 0 to 3) yielded a notable increase in R\u00b2, while Agent 2's minor increase in learning rate enhanced its predictive capability. No coordinator-level mutations or derived features were accepted, indicating that the current ensemble structure remains optimal under the existing conditions.\n\nDIRECTIVE: STRUCTURAL:algorithm, VOLUME:learning_rate"
+    },
+    {
+      "batch_num": 6,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_4",
+      "worst_agent": "agent_5",
+      "val_mae": 0.4182,
+      "val_r2": 0.0561,
+      "lesson_text": "The swarm learned that agent 4 consistently outperformed others by effectively utilizing a balanced feature set, particularly focusing on critical features like Internet Type, Monthly Charge, and Internet Service, which were underused despite their high importance. This aligns with prior lessons emphasizing optimized feature selection in the volatile.late.balanced regime, while highlighting the need to incorporate additional critical features like Churn Reason and Churn Category, as noted in previous batches."
+    },
+    {
+      "batch_num": 7,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_2",
+      "val_mae": 0.4186,
+      "val_r2": 0.0597,
+      "lesson_text": "The swarm learned that agent 4 consistently outperformed others by effectively utilizing a balanced feature set, particularly focusing on critical features like Internet Type, Monthly Charge, and Internet Service, which were underused despite their high importance. This aligns with prior lessons emphasizing optimized feature selection in the volatile.late.balanced regime, while highlighting the need to incorporate additional critical features like Churn Reason and Churn Category, as noted in previous batches."
+    },
+    {
+      "batch_num": 8,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_5",
+      "val_mae": 0.395,
+      "val_r2": 0.1442,
+      "lesson_text": "The swarm learned that agent 2 outperformed others by effectively utilizing a diverse feature set, particularly emphasizing critical features like Internet Type, Monthly Charge, and underused features such as Streaming Services, which were previously overlooked despite their potential importance. This aligns with prior lessons highlighting the significance of optimized feature selection in the volatile.late.balanced regime, reinforcing the need to incorporate a broader range of features to enhance predictive performance."
+    },
+    {
+      "batch_num": 9,
+      "regime": "evolution.volatile.late.balanced",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted mutations improved the agents' performance primarily through strategic algorithm changes and hyperparameter fine-tuning. Agent 5's switch to a more effective algorithm (from 0 to 3) yielded a modest increase in R\u00b2, while Agent 2's slight adjustment in the learning rate and the retention of a robust feature set (19 features) led to a significant improvement in predictive accuracy. No coordinator threshold mutations or derived features were accepted, indicating that the current ensemble structure remains effective without further adjustments.\n\nDIRECTIVE: VOLUME:learning_rate, VOLUME:feature_set, STRUCTURAL:algorithm"
+    },
+    {
+      "batch_num": 9,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_5",
+      "val_mae": 0.3941,
+      "val_r2": 0.1474,
+      "lesson_text": "The swarm learned that agent 2 consistently outperformed others by leveraging a diverse feature set, particularly focusing on critical features like Internet Type and Monthly Charge, while also recognizing the potential of underused features such as Streaming Services. This aligns with prior lessons emphasizing the importance of optimized feature selection in the volatile.late.balanced regime, reinforcing the need for a broader range of features to enhance predictive performance."
+    },
+    {
+      "batch_num": 10,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_5",
+      "val_mae": 0.3941,
+      "val_r2": 0.1472,
+      "lesson_text": "The swarm learned that agent 2 consistently outperformed others by effectively utilizing a diverse feature set, particularly emphasizing critical features like Internet Type and Monthly Charge, which aligns with prior lessons on the importance of optimized feature selection in the volatile.late.balanced regime. Additionally, the underutilization of features such as Streaming Services suggests potential areas for further exploration, reinforcing the need for a broader range of features to enhance predictive performance."
+    },
+    {
+      "batch_num": 11,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_5",
+      "val_mae": 0.3943,
+      "val_r2": 0.1466,
+      "lesson_text": "The swarm learned that agent 2 consistently outperformed others by effectively leveraging a diverse feature set, particularly critical features like Internet Type and Monthly Charge, in the volatile.late.balanced regime. This aligns with prior lessons emphasizing the importance of optimized feature selection, while highlighting the potential of underused features such as Streaming Services, suggesting avenues for further exploration to enhance predictive performance."
+    },
+    {
+      "batch_num": 12,
+      "regime": "evolution.volatile.late.balanced",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted mutations primarily improved R\u00b2 through strategic algorithm changes and hyperparameter adjustments. Agent 5's switch to a new algorithm (0\u21923) yielded a modest increase in performance, indicating that the new algorithm better captures the underlying data patterns in the volatile regime. Agent 2's hyperparameter tweak to the learning rate (0.05\u21920.0509) provided a slight improvement, while the feature set remained unchanged but still contributed significantly to the overall model performance, suggesting that the existing features are well-optimized for this data regime. \n\nDIRECTIVE: VOLUME:learning_rate, STRUCTURAL:algorithm, VOLUME:feature_set"
+    },
+    {
+      "batch_num": 12,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_5",
+      "val_mae": 0.3941,
+      "val_r2": 0.1468,
+      "lesson_text": "The swarm learned that agent 2 consistently outperformed others by effectively utilizing a diverse feature set, particularly critical features like Internet Type and Monthly Charge, in the volatile.late.balanced regime. This aligns with prior lessons emphasizing optimized feature selection, while highlighting the potential of underused features such as Streaming Services, suggesting further exploration could enhance predictive performance."
+    },
+    {
+      "batch_num": 13,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_6",
+      "val_mae": 0.3834,
+      "val_r2": 0.1732,
+      "lesson_text": "The swarm learned that agent 2 consistently outperformed others by effectively leveraging a diverse feature set, particularly critical features like Internet Type and Monthly Charge, in the volatile.late.balanced regime. This aligns with prior lessons emphasizing optimized feature selection, while highlighting the potential of underused features such as Streaming Services, suggesting that further exploration of these features could enhance predictive performance."
+    },
+    {
+      "batch_num": 14,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_5",
+      "val_mae": 0.3528,
+      "val_r2": 0.2438,
+      "lesson_text": "The swarm learned that agent 2 consistently outperformed others by effectively utilizing a diverse feature set, particularly critical features like Internet Type and Monthly Charge, in the volatile.late.balanced regime, reinforcing previous lessons on the importance of optimized feature selection. Additionally, underused features such as Premium Tech Support and geographic indicators (Longitude, Zip Code) showed potential for enhancing predictive performance, suggesting further exploration could yield improvements."
+    },
+    {
+      "batch_num": 15,
+      "regime": "evolution.volatile.late.balanced",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted mutations primarily improved R\u00b2 through strategic adjustments in hyperparameters and feature sets. Agent 2's hyperparameter change in the learning rate and the feature set expansion to 19 features significantly enhanced its predictive capability, while agent 6's addition of an 18-feature set also contributed positively. The algorithm switch in agent 5 provided a modest improvement, indicating that structural changes can yield benefits in volatile environments. No coordinator-level changes or derived features were accepted, suggesting that the current ensemble structure remains effective.\n\nDIRECTIVE: VOLUME:learning_rate, VOLUME:feature_set, STRUCTURAL:algorithm"
+    },
+    {
+      "batch_num": 15,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_5",
+      "val_mae": 0.351,
+      "val_r2": 0.2472,
+      "lesson_text": "The swarm learned that agent 2 consistently outperformed others by effectively leveraging a diverse feature set, particularly critical features like Internet Type and Monthly Charge, in the volatile.late.balanced regime, aligning with prior lessons on the importance of optimized feature selection. Additionally, underused features such as Premium Tech Support and geographic indicators showed potential for enhancing predictive performance, suggesting that further exploration of these features could yield improvements, consistent with previous findings."
+    },
+    {
+      "batch_num": 1,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_3",
+      "val_mae": 0.2631,
+      "val_r2": 0.4135,
+      "lesson_text": "The swarm learned that agent 1 consistently outperformed others by effectively utilizing a comprehensive feature set, achieving the best performance metrics in the volatile.late.balanced regime. This aligns with prior lessons emphasizing the importance of optimized feature selection, particularly highlighting critical features like Contract and Number of Referrals, while underused features such as Churn Reason and Churn Category showed potential for further exploration to enhance predictive performance."
+    },
+    {
+      "batch_num": 2,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_3",
+      "val_mae": 0.2572,
+      "val_r2": 0.4165,
+      "lesson_text": "The swarm learned that agent 1 consistently outperformed others by effectively utilizing a comprehensive feature set, particularly emphasizing critical features like Contract and Number of Referrals, while underused features such as Churn Reason and Churn Category showed potential for enhancing predictive performance. This aligns with prior lessons highlighting the importance of optimized feature selection in the volatile.late.balanced regime, reinforcing the need to explore underused features for improved outcomes."
+    },
+    {
+      "batch_num": 3,
+      "regime": "evolution.volatile.late.balanced",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted mutations primarily improved R\u00b2 values by optimizing feature sets and enhancing the noise handling capabilities of agents, particularly agents 3 and 4, which showed significant improvements with specific feature sets. The coordinator-level change, increasing the restore window from 3 to 4, likely allowed for better temporal context in predictions, leading to a notable ensemble R\u00b2 improvement. Hyperparameter changes were largely rejected due to minimal or negative impact on performance, indicating that the current settings were already well-tuned for the volatile regime.\n\nDIRECTIVE: AGENT:feature_set, COORDINATOR:restore_window"
+    },
+    {
+      "batch_num": 3,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_3",
+      "val_mae": 0.2447,
+      "val_r2": 0.4398,
+      "lesson_text": "The swarm learned that agent 1 consistently outperformed others by effectively utilizing a comprehensive feature set, particularly emphasizing critical features like Contract and Number of Referrals, while underused features such as Churn Reason and Churn Category showed potential for enhancing predictive performance. This aligns with prior lessons highlighting the importance of optimized feature selection in the volatile.late.balanced regime, reinforcing the need to explore underused features for improved outcomes."
+    },
+    {
+      "batch_num": 4,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_3",
+      "val_mae": 0.2437,
+      "val_r2": 0.4406,
+      "lesson_text": "The swarm learned that agent 1 consistently outperformed others by effectively leveraging a comprehensive feature set, particularly critical features like Contract and Number of Referrals, while underused features such as Churn Reason and Churn Category showed significant potential for enhancing predictive performance. This aligns with prior lessons emphasizing the importance of optimized feature selection in the volatile.late.balanced regime, reinforcing the need to explore underused features for improved outcomes."
+    },
+    {
+      "batch_num": 5,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_3",
+      "val_mae": 0.2392,
+      "val_r2": 0.447,
+      "lesson_text": "The swarm learned that agent 1 consistently outperformed others by effectively utilizing a comprehensive feature set, particularly emphasizing critical features like Contract and Number of Referrals, while underused features such as Churn Reason and Churn Category showed significant potential for enhancing predictive performance. This aligns with prior lessons highlighting the importance of optimized feature selection in the volatile.late.balanced regime, reinforcing the need to explore underused features for improved outcomes."
+    },
+    {
+      "batch_num": 6,
+      "regime": "evolution.volatile.late.balanced",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted mutations primarily involved adjustments to feature sets, which enhanced the predictive power of the agents in the volatile late balanced regime. Notably, agent 3 demonstrated significant improvements with both feature sets of 5 and 17 features, indicating that refining the feature selection can lead to better model performance. No hyperparameter changes or coordinator threshold mutations were accepted, suggesting that the current configurations are stable, and further exploration in this area may not yield improvements at this time.\n\nDIRECTIVE: AGENT:feature_set, AGENT:feature_set"
+    },
+    {
+      "batch_num": 6,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_3",
+      "val_mae": 0.2426,
+      "val_r2": 0.4395,
+      "lesson_text": "The swarm learned that agent 1 consistently outperformed others by effectively utilizing a comprehensive feature set, particularly emphasizing critical features like Contract and Number of Referrals, while also highlighting the potential of underused features such as Churn Reason and Churn Category for enhancing predictive performance. This aligns with prior lessons emphasizing the importance of optimized feature selection in the volatile.late.balanced regime, reinforcing the need to explore underused features for improved outcomes."
+    },
+    {
+      "batch_num": 7,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_6",
+      "worst_agent": "agent_5",
+      "val_mae": 0.2393,
+      "val_r2": 0.4528,
+      "lesson_text": "The swarm learned that agent 6 outperformed others by effectively utilizing a balanced feature set of 37 features, while agent 1, despite having the most features (47), did not achieve the best performance, indicating that a comprehensive feature set does not always guarantee better outcomes. This aligns with prior lessons emphasizing the importance of optimized feature selection in the volatile late balanced regime, particularly highlighting the predictive power of underused features like Churn Reason and Churn Category, which showed significant importance despite their low trial counts."
+    },
+    {
+      "batch_num": 8,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_6",
+      "worst_agent": "agent_3",
+      "val_mae": 0.2356,
+      "val_r2": 0.4539,
+      "lesson_text": "The swarm learned that agent 6 outperformed others by effectively utilizing a balanced feature set of 37 features, while agent 1, despite using the most features (47), did not achieve the best performance, reinforcing the importance of optimized feature selection in the volatile.late.balanced regime. This aligns with prior lessons highlighting the predictive power of underused features like Churn Reason and Churn Category, which showed significant importance despite their low trial counts, indicating a need for further exploration of these features for improved outcomes."
+    },
+    {
+      "batch_num": 9,
+      "regime": "evolution.volatile.late.balanced",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted mutations primarily involved adjustments to the feature sets of agents, which led to incremental improvements in R\u00b2 values, indicating that the selected features were more relevant for the current volatile and balanced data regime. Notably, agent 3's modifications to its feature set yielded the highest improvement, suggesting that refining the feature selection can significantly enhance predictive performance. There were no successful changes in hyperparameters or derived features, indicating that the current settings may be optimal for this regime, while no coordinator-level changes were accepted, reflecting stability in ensemble performance.\n\nDIRECTIVE: AGENT:feature_set, AGENT:feature_set"
+    },
+    {
+      "batch_num": 9,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_6",
+      "worst_agent": "agent_3",
+      "val_mae": 0.2324,
+      "val_r2": 0.4577,
+      "lesson_text": "The swarm learned that agent 6, utilizing a balanced feature set of 37 features, achieved the best performance in the volatile.late.balanced regime, reinforcing the importance of optimized feature selection. This aligns with prior lessons, particularly the significance of underused features like Churn Reason and Churn Category, which demonstrated high predictive power despite their low trial counts, suggesting further exploration is warranted for improved outcomes."
+    },
+    {
+      "batch_num": 10,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_6",
+      "worst_agent": "agent_4",
+      "val_mae": 0.2284,
+      "val_r2": 0.4673,
+      "lesson_text": "The swarm learned that agent 6, with a balanced feature set of 37 features, achieved the best performance in the volatile.late.balanced regime, reinforcing the importance of optimized feature selection, particularly highlighting the predictive power of underused features like Churn Reason and Churn Category. This aligns with prior lessons that emphasized the significance of refining feature sets for improved predictive performance, while no successful changes in hyperparameters or derived features were observed, indicating stability in the current settings."
+    },
+    {
+      "batch_num": 11,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_6",
+      "worst_agent": "agent_3",
+      "val_mae": 0.2298,
+      "val_r2": 0.4578,
+      "lesson_text": "The swarm learned that agent 6, utilizing a balanced feature set of 37 features, consistently outperformed other agents in the volatile.late.balanced regime, reinforcing the importance of optimized feature selection. Notably, underused features like Churn Reason and Churn Category demonstrated significant predictive power, aligning with prior lessons that emphasized refining feature sets for improved outcomes, while no changes in hyperparameters or derived features were successful, indicating stability in the current settings."
+    },
+    {
+      "batch_num": 12,
+      "regime": "evolution.volatile.late.balanced",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted mutations primarily involved adjustments to the feature sets of agents, which resulted in improved R\u00b2 scores, indicating that these feature selections better captured the underlying patterns in the volatile data regime. Notably, agent_3's modifications to its feature set yielded the highest improvement, suggesting that refining the features can significantly enhance predictive performance. No hyperparameter changes or algorithm switches were successful, as all attempts either resulted in negligible improvements or declines in R\u00b2, indicating that the current configurations are more suited to the data characteristics. \n\nDIRECTIVE: AGENT_3:feature_set, AGENT_4:feature_set, AGENT_5:feature_set"
+    },
+    {
+      "batch_num": 12,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_6",
+      "worst_agent": "agent_3",
+      "val_mae": 0.2253,
+      "val_r2": 0.4615,
+      "lesson_text": "The swarm learned that agent 6, with a balanced feature set of 37 features, consistently outperformed others in the volatile.late.balanced regime, reinforcing the significance of optimized feature selection, particularly highlighting the predictive power of underused features like Churn Reason and Churn Category. This aligns with prior lessons indicating that refining feature sets is crucial for enhancing predictive performance, while attempts to modify hyperparameters or algorithms yielded no improvements, confirming the stability of the current configurations."
+    },
+    {
+      "batch_num": 13,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_6",
+      "worst_agent": "agent_3",
+      "val_mae": 0.2245,
+      "val_r2": 0.4653,
+      "lesson_text": "The swarm learned that agent_6, with a balanced feature set of 37 features, consistently outperformed others in the volatile.late.balanced regime, emphasizing the importance of optimized feature selection, particularly for underused features like Churn Reason and Churn Category. This aligns with prior lessons indicating that refining feature sets is crucial for enhancing predictive performance, while attempts to modify hyperparameters or algorithms yielded no improvements, confirming the stability of the current configurations."
+    },
+    {
+      "batch_num": 14,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_6",
+      "worst_agent": "agent_3",
+      "val_mae": 0.2243,
+      "val_r2": 0.4644,
+      "lesson_text": "The swarm learned that agent_6, utilizing a balanced feature set of 37 features, consistently outperformed other agents in the volatile.late.balanced regime, reinforcing the critical role of optimized feature selection, particularly for underused features like Churn Reason and Churn Category. This aligns with prior lessons, confirming that refining feature sets is essential for enhancing predictive performance, while attempts to adjust hyperparameters or algorithms did not yield improvements, indicating stability in the current configurations."
+    },
+    {
+      "batch_num": 15,
+      "regime": "evolution.volatile.late.balanced",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted mutations primarily involved adjustments to feature sets, which enhanced the predictive performance of several agents, particularly agent_3 and agent_4, by optimizing the selection of relevant features without altering the underlying algorithms or hyperparameters. The successful mutations indicate that refining the feature sets can lead to better model fitting in a volatile environment, while the rejected hyperparameter changes suggest that the current settings are already well-tuned for this regime. No coordinator-level or derived feature changes were accepted, indicating stability in the ensemble's overall structure.\n\nDIRECTIVE: AGENT:feature_set, AGENT:feature_set, AGENT:feature_set"
+    },
+    {
+      "batch_num": 15,
+      "regime": "volatile.late.balanced",
+      "n_rows": 3043,
+      "best_agent": "agent_6",
+      "worst_agent": "agent_3",
+      "val_mae": 0.223,
+      "val_r2": 0.4688,
+      "lesson_text": "The swarm learned that agent_6, with a balanced feature set of 37 features, consistently outperformed other agents in the volatile.late.balanced regime, reinforcing the importance of optimized feature selection, particularly for underused features like Churn Reason and Churn Category. This aligns with prior lessons, confirming that refining feature sets is crucial for enhancing predictive performance, while attempts to adjust hyperparameters or algorithms remain ineffective, indicating stability in the current configurations."
+    },
+    {
+      "batch_num": 1,
+      "regime": "volatile.early.imbalanced",
+      "n_rows": 5000,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_3",
+      "val_mae": 0.1135,
+      "val_r2": 0.0264,
+      "lesson_text": "The swarm learned that agent_1, despite being classified as noise, performed best among the agents, highlighting the importance of feature selection in a volatile and imbalanced environment. This aligns with prior lessons emphasizing the optimization of feature sets, particularly underused features, while confirming that hyperparameter adjustments remain ineffective in enhancing predictive performance."
+    },
+    {
+      "batch_num": 2,
+      "regime": "volatile.early.imbalanced",
+      "n_rows": 5000,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_3",
+      "val_mae": 0.1264,
+      "val_r2": 0.0274,
+      "lesson_text": "The swarm learned that agent_2, utilizing a balanced feature set of 139 features, outperformed other agents in this volatile and imbalanced environment, reinforcing the importance of optimized feature selection. This aligns with prior lessons emphasizing the significance of refining feature sets, particularly highlighting underused features like net_vs_manager_avg and manager_abscond_rate_180d, while confirming that hyperparameter adjustments remain ineffective in improving predictive performance."
+    },
+    {
+      "batch_num": 3,
+      "regime": "evolution.volatile.early.imbalanced",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted mutations primarily involved hyperparameter adjustments that enhanced model performance in the volatile and imbalanced data regime. For instance, changes to `feature_fraction` in agents 3 and 4 improved R\u00b2, indicating that optimizing the proportion of features used in training can help mitigate overfitting and enhance generalization. Additionally, the adjustments to `num_leaves` in agents 1 and 5 suggest that fine-tuning tree complexity can lead to better predictive accuracy. However, no coordinator threshold mutations or derived features were accepted, indicating that the ensemble's overall performance remains stable without further adjustments.\n\nDIRECTIVE: AGENT:feature_fraction, AGENT:num_leaves, AGENT:bagging_fraction"
+    },
+    {
+      "batch_num": 3,
+      "regime": "volatile.early.imbalanced",
+      "n_rows": 5000,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_6",
+      "val_mae": 0.1378,
+      "val_r2": 0.0179,
+      "lesson_text": "In Batch 3, the swarm learned that agent_2, with a balanced feature set of 139 features, consistently outperformed other agents in the volatile and imbalanced environment, reinforcing the importance of optimized feature selection. Adjustments to hyperparameters like `feature_fraction` and `num_leaves` improved model performance, aligning with prior lessons that emphasized feature refinement while confirming that hyperparameter tuning can enhance generalization in this data regime."
+    },
+    {
+      "batch_num": 4,
+      "regime": "volatile.early.imbalanced",
+      "n_rows": 5000,
+      "best_agent": "agent_4",
+      "worst_agent": "agent_6",
+      "val_mae": 0.1478,
+      "val_r2": -0.0014,
+      "lesson_text": "In Batch 4, the swarm reinforced the importance of optimized feature selection, with agent_2 maintaining the best performance using a balanced feature set of 139 features, consistent with prior lessons emphasizing feature refinement in volatile and imbalanced data regimes. The adjustments to hyperparameters like `feature_fraction` and `num_leaves` continued to enhance model performance, while the reliance on top features such as `days_since_lwp` and `lwp_cnt_7d` highlighted the significance of specific predictors in driving accuracy, aligning with previous findings."
+    },
+    {
+      "batch_num": 5,
+      "regime": "volatile.early.imbalanced",
+      "n_rows": 5000,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_6",
+      "val_mae": 0.1561,
+      "val_r2": -0.0229,
+      "lesson_text": "In Batch 5, the swarm reinforced the effectiveness of agent_2, which maintained its performance with a balanced feature set of 139 features, highlighting the importance of optimized feature selection in volatile and imbalanced environments. The reliance on top features such as `days_since_lwp` and `lwp_cnt_7d` aligns with prior lessons, confirming that specific predictors drive accuracy while underused features indicate potential areas for further exploration."
+    },
+    {
+      "batch_num": 6,
+      "regime": "evolution.volatile.early.imbalanced",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted mutations primarily involved hyperparameter adjustments that enhanced model performance in the volatile, early, and imbalanced data regime. Specifically, changes to `feature_fraction` in agents 3 and 4, as well as `num_leaves` adjustments in agents 1 and 5, contributed to improved R\u00b2 values, likely by optimizing the model's complexity and feature utilization. No algorithm switches or derived features were accepted, and there were no successful coordinator threshold mutations, indicating that the current ensemble structure remains effective.\n\nDIRECTIVE: AGENT_1:num_leaves, AGENT_3:feature_fraction, AGENT_5:num_leaves, AGENT_6:bagging_fraction"
+    },
+    {
+      "batch_num": 6,
+      "regime": "volatile.early.imbalanced",
+      "n_rows": 5000,
+      "best_agent": "agent_4",
+      "worst_agent": "agent_6",
+      "val_mae": 0.1646,
+      "val_r2": -0.0557,
+      "lesson_text": "In Batch 6, the swarm reinforced the effectiveness of agent_4, which outperformed others despite being classified as noise, indicating that certain hyperparameter adjustments can still yield competitive results in volatile, early, and imbalanced data regimes. The reliance on key features like `days_since_lwp` and `lwp_cnt_7d` aligns with prior lessons, emphasizing the importance of optimized feature selection and hyperparameter tuning in enhancing model performance under challenging conditions."
+    },
+    {
+      "batch_num": 7,
+      "regime": "volatile.early.imbalanced",
+      "n_rows": 5000,
+      "best_agent": "agent_4",
+      "worst_agent": "agent_6",
+      "val_mae": 0.173,
+      "val_r2": -0.0937,
+      "lesson_text": "In Batch 7, the swarm learned that agent_4, despite being classified as noise, consistently outperformed other agents, reinforcing the notion that hyperparameter adjustments can yield competitive results in volatile, early, and imbalanced data regimes. The reliance on key features such as `days_since_lwp` and `lwp_cnt_7d` aligns with prior lessons, highlighting the importance of optimized feature selection and hyperparameter tuning, while underused features indicate potential areas for further exploration."
+    },
+    {
+      "batch_num": 8,
+      "regime": "volatile.early.imbalanced",
+      "n_rows": 5000,
+      "best_agent": "agent_4",
+      "worst_agent": "agent_5",
+      "val_mae": 0.1803,
+      "val_r2": -0.1327,
+      "lesson_text": "In Batch 8, the swarm reinforced the reliability of agent_4, which, despite being classified as noise, continued to outperform other agents, consistent with prior lessons emphasizing the effectiveness of hyperparameter tuning in volatile, early, and imbalanced data regimes. Key features such as `days_since_lwp` and `lwp_cnt_7d` remained crucial, while underused features like `net_vs_manager_avg` and `manager_abscond_rate_180d` suggest potential areas for further exploration to enhance model performance."
+    },
+    {
+      "batch_num": 9,
+      "regime": "evolution.volatile.early.imbalanced",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted mutations primarily involved hyperparameter adjustments, specifically changes to `num_leaves` and `feature_fraction`, which enhanced model complexity and feature selection, leading to improved predictive performance (\u0394R\u00b2). The successful mutations indicate that fine-tuning these hyperparameters can help agents adapt better to the volatile and imbalanced data regime. No algorithm switches or derived features were accepted, and there were no improvements in ensemble R\u00b2 from coordinator threshold mutations, suggesting that the current ensemble strategy remains effective without further adjustments.\n\nDIRECTIVE: AGENT:feature_fraction, AGENT:num_leaves, AGENT:bagging_fraction"
+    },
+    {
+      "batch_num": 9,
+      "regime": "volatile.early.imbalanced",
+      "n_rows": 5000,
+      "best_agent": "agent_4",
+      "worst_agent": "agent_5",
+      "val_mae": 0.1876,
+      "val_r2": -0.177,
+      "lesson_text": "In Batch 9, the swarm reinforced the reliability of agent_4, which continued to outperform other agents despite being classified as noise, aligning with prior lessons that emphasized hyperparameter tuning in volatile, early, and imbalanced data regimes. Key features such as `days_since_lwp` and `lwp_cnt_7d` remained crucial, while underused features like `net_vs_manager_avg` and `manager_abscond_rate_180d` indicate potential areas for further exploration to enhance model performance."
+    },
+    {
+      "batch_num": 10,
+      "regime": "volatile.early.imbalanced",
+      "n_rows": 5000,
+      "best_agent": "agent_4",
+      "worst_agent": "agent_5",
+      "val_mae": 0.1933,
+      "val_r2": -0.216,
+      "lesson_text": "The swarm reinforced the reliability of agent_4, which, despite being classified as noise, consistently outperformed other agents in the volatile and imbalanced data regime, aligning with prior lessons that emphasized hyperparameter tuning. Key features such as `days_since_lwp` and `lwp_cnt_7d` remained crucial, while underused features like `net_vs_manager_avg` and `manager_abscond_rate_180d` suggest potential areas for further exploration to enhance model performance."
+    },
+    {
+      "batch_num": 11,
+      "regime": "volatile.early.imbalanced",
+      "n_rows": 5000,
+      "best_agent": "agent_4",
+      "worst_agent": "agent_6",
+      "val_mae": 0.201,
+      "val_r2": -0.2706,
+      "lesson_text": "In Batch 11, the swarm reinforced the reliability of agent_4, which, despite being classified as noise, continued to outperform other agents in the volatile and imbalanced data regime, consistent with prior lessons. Key features such as `days_since_lwp` and `lwp_cnt_7d` remained crucial, while underused features like `net_vs_manager_avg` and `manager_abscond_rate_180d` indicate opportunities for further exploration to enhance model performance."
+    },
+    {
+      "batch_num": 12,
+      "regime": "evolution.volatile.early.imbalanced",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted mutations primarily involved hyperparameter adjustments that enhanced model performance in the volatile, early, and imbalanced data regime. For instance, agent 6's reduction in bagging_fraction improved its ability to generalize by allowing more data points to influence the model, while agent 1 and agent 3's changes to num_leaves optimized their tree structures for better fitting. Notably, agent 2's feature set mutation maintained its performance while ensuring a consistent feature representation, which is crucial in a volatile environment. There were no accepted coordinator threshold mutations or derived features, indicating that the current ensemble structure remains effective without further adjustments.\n\nDIRECTIVE: HYPERPARAM:num_leaves, HYPERPARAM:bagging_fraction, TEMPORAL:feature_set"
+    },
+    {
+      "batch_num": 12,
+      "regime": "volatile.early.imbalanced",
+      "n_rows": 5000,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_6",
+      "val_mae": 0.2044,
+      "val_r2": -0.3034,
+      "lesson_text": "In Batch 12, the swarm reinforced the reliability of agent_2, which effectively utilized a reduced feature set to maintain performance in the volatile and imbalanced data regime, aligning with prior lessons that emphasized the importance of key features like `days_since_lwp` and `lwp_cnt_7d`. The adjustments in hyperparameters, particularly in bagging_fraction and num_leaves, contributed to improved generalization, while underused features such as `net_vs_manager_avg` and `manager_abscond_rate_180d` present opportunities for further exploration to enhance model performance."
+    },
+    {
+      "batch_num": 13,
+      "regime": "volatile.early.imbalanced",
+      "n_rows": 5000,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_6",
+      "val_mae": 0.1742,
+      "val_r2": -0.1004,
+      "lesson_text": "The swarm learned that agent_2, utilizing a reduced feature set, consistently outperformed others in the volatile, early, and imbalanced data regime, reinforcing the importance of key features like `days_since_lwp` and `lwp_cnt_7d`. This aligns with prior lessons emphasizing the effectiveness of focused feature selection and hyperparameter tuning, particularly in enhancing generalization through adjustments in bagging_fraction and num_leaves, while underused features present opportunities for further exploration."
+    },
+    {
+      "batch_num": 14,
+      "regime": "volatile.early.imbalanced",
+      "n_rows": 5000,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_6",
+      "val_mae": 0.185,
+      "val_r2": -0.1617,
+      "lesson_text": "In Batch 14, the swarm reinforced the reliability of agent_2, which effectively utilized a focused feature set, particularly emphasizing `days_since_lwp` and `lwp_cnt_7d`, to achieve superior performance in the volatile and imbalanced data regime. This aligns with prior lessons from Batches 12 and 13, highlighting the importance of key features and hyperparameter tuning for generalization, while also indicating opportunities for further exploration of underused features like `net_vs_manager_avg` and `manager_abscond_rate_180d`."
+    },
+    {
+      "batch_num": 15,
+      "regime": "evolution.volatile.early.imbalanced",
+      "n_rows": 0,
+      "best_agent": "evolution_curator",
+      "worst_agent": "",
+      "val_mae": 0.0,
+      "val_r2": 0.0,
+      "lesson_text": "The accepted mutations improved performance primarily through strategic hyperparameter adjustments and feature set enhancements. The changes in agent_2's feature set and feature_fraction allowed for better model fitting to the volatile and imbalanced data, leading to incremental increases in R\u00b2. No algorithm switches or derived features were accepted, indicating that the current algorithms and feature engineering approaches are still relevant, but there is potential for further refinement in hyperparameters.\n\nDIRECTIVE: TEMPORAL:feature_fraction, TEMPORAL:feature_set"
+    },
+    {
+      "batch_num": 15,
+      "regime": "volatile.early.imbalanced",
+      "n_rows": 5000,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_6",
+      "val_mae": 0.1905,
+      "val_r2": -0.2002,
+      "lesson_text": "In Batch 15, the swarm reinforced the reliability of agent_2, which effectively utilized a focused feature set, particularly `days_since_lwp` and `lwp_cnt_7d`, leading to improved performance in the volatile and imbalanced data regime. This aligns with prior lessons from Batch 14, emphasizing the importance of key features and hyperparameter tuning, while highlighting the need for further exploration of underused features like `net_vs_manager_avg` and `manager_abscond_rate_180d`."
+    }
+  ]
+}

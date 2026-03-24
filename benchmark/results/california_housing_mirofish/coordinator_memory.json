@@ -1,0 +1,123 @@
+{
+  "demotion_history": {
+    "agent_4": [
+      {
+        "agent_id": "agent_4",
+        "assessment_number": 3,
+        "transition": "ACTIVE\u2192BENCHED",
+        "r2_at_event": 0.0305,
+        "features": [
+          "HouseAge"
+        ],
+        "restored_at": null,
+        "r2_at_restore": null,
+        "oscillated": false
+      },
+      {
+        "agent_id": "agent_4",
+        "assessment_number": 6,
+        "transition": "BENCHED\u2192DEMOTED",
+        "r2_at_event": -3.3211,
+        "features": [
+          "HouseAge"
+        ],
+        "restored_at": 4,
+        "r2_at_restore": 0.0303,
+        "oscillated": true
+      },
+      {
+        "agent_id": "agent_4",
+        "assessment_number": 4,
+        "transition": "ACTIVE\u2192BENCHED",
+        "r2_at_event": 0.0303,
+        "features": [
+          "HouseAge"
+        ],
+        "restored_at": null,
+        "r2_at_restore": null,
+        "oscillated": false
+      }
+    ],
+    "agent_5": [
+      {
+        "agent_id": "agent_5",
+        "assessment_number": 3,
+        "transition": "ACTIVE\u2192BENCHED",
+        "r2_at_event": -0.0015,
+        "features": [
+          "Population"
+        ],
+        "restored_at": null,
+        "r2_at_restore": null,
+        "oscillated": false
+      },
+      {
+        "agent_id": "agent_5",
+        "assessment_number": 6,
+        "transition": "BENCHED\u2192DEMOTED",
+        "r2_at_event": -0.0041,
+        "features": [
+          "Population"
+        ],
+        "restored_at": 4,
+        "r2_at_restore": -0.0009,
+        "oscillated": true
+      },
+      {
+        "agent_id": "agent_5",
+        "assessment_number": 4,
+        "transition": "ACTIVE\u2192BENCHED",
+        "r2_at_event": -0.0009,
+        "features": [
+          "Population"
+        ],
+        "restored_at": 7,
+        "r2_at_restore": -0.0034,
+        "oscillated": true
+      },
+      {
+        "agent_id": "agent_5",
+        "assessment_number": 7,
+        "transition": "ACTIVE\u2192BENCHED",
+        "r2_at_event": -0.0034,
+        "features": [
+          "Population"
+        ],
+        "restored_at": null,
+        "r2_at_restore": null,
+        "oscillated": false
+      },
+      {
+        "agent_id": "agent_5",
+        "assessment_number": 15,
+        "transition": "BENCHED\u2192DEMOTED",
+        "r2_at_event": -0.0071,
+        "features": [
+          "Population"
+        ],
+        "restored_at": null,
+        "r2_at_restore": null,
+        "oscillated": false
+      }
+    ],
+    "agent_6": [
+      {
+        "agent_id": "agent_6",
+        "assessment_number": 9,
+        "transition": "ACTIVE\u2192BENCHED",
+        "r2_at_event": 0.0788,
+        "features": [
+          "AveOccup"
+        ],
+        "restored_at": null,
+        "r2_at_restore": null,
+        "oscillated": false
+      }
+    ]
+  },
+  "lifecycle_notes": {
+    "agent_4": "STRUCTURALLY_WEAK | REMOVE_FROM_CLUSTERING due to high demotions and low oscillation stability.",
+    "agent_5": "STRUCTURALLY_WEAK | REMOVE_FROM_CLUSTERING due to excessive demotions and oscillations affecting reliability.",
+    "agent_6": "TEMPORARILY_WEAK | MONITOR_SEASONALLY as it shows potential with lower demotion history."
+  }
+}

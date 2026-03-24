@@ -1,0 +1,164 @@
+{
+  "run_id": "fdd6fd4a-fbc1-475f-bcb0-9aa4ddae1512",
+  "status": "complete",
+  "current_batch": 15,
+  "last_mae": 0.2709,
+  "last_r2": 0.8877,
+  "target_type": "BINARY_CLASS",
+  "convergence_metric": "AUC",
+  "primary_metric": "AUC",
+  "secondary_metric": "1-F1",
+  "elapsed_s": 385.2,
+  "batch_history": [
+    {
+      "batch_num": 1,
+      "val_mae": 1.0,
+      "val_r2": 0.8405,
+      "best_agent": "agent_4",
+      "worst_agent": "agent_5",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent 4 consistently outperformed others by effectively utilizing a balanced feature set, particularly focusing on critical features like Internet Type, Monthly Charge, and Internet Service, which were underused despite their high importance. This aligns with prior lessons emphasizing optimized feature selection and noise reduction techniques in the volatile.late.balanced regime, reinforcing the need to prioritize critical features to enhance model performance."
+    },
+    {
+      "batch_num": 2,
+      "val_mae": 1.0,
+      "val_r2": 0.8447,
+      "best_agent": "agent_4",
+      "worst_agent": "agent_5",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent 4 consistently outperformed others by effectively utilizing a balanced feature set, particularly focusing on critical features like Internet Type, Monthly Charge, and Internet Service, which were underused despite their high importance. This aligns with prior lessons emphasizing optimized feature selection in the volatile.late.balanced regime, while also highlighting the need to incorporate additional critical features like Churn Reason and Churn Category, as noted in Batch 15."
+    },
+    {
+      "batch_num": 3,
+      "val_mae": 1.0,
+      "val_r2": 0.8487,
+      "best_agent": "agent_4",
+      "worst_agent": "agent_5",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent 4 consistently outperformed others by effectively utilizing a balanced feature set, particularly focusing on critical features like Internet Type, Monthly Charge, and Internet Service, which were underused despite their high importance. This aligns with prior lessons emphasizing optimized feature selection in the volatile.late.balanced regime, while also highlighting the need to incorporate additional critical features like Churn Reason and Churn Category, as noted in Batch 15."
+    },
+    {
+      "batch_num": 4,
+      "val_mae": 0.978,
+      "val_r2": 0.8502,
+      "best_agent": "agent_4",
+      "worst_agent": "agent_5",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent 4 consistently outperformed others by effectively utilizing a balanced feature set, particularly focusing on critical features like Internet Type, Monthly Charge, and Internet Service, which were underused despite their high importance. This aligns with prior lessons emphasizing optimized feature selection in the volatile.late.balanced regime, while also highlighting the need to incorporate additional critical features like Churn Reason and Churn Category, as noted in Batch 15."
+    },
+    {
+      "batch_num": 5,
+      "val_mae": 0.9565,
+      "val_r2": 0.8507,
+      "best_agent": "agent_4",
+      "worst_agent": "agent_5",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent 4 consistently outperformed others by effectively utilizing a balanced feature set, particularly focusing on critical features like Internet Type, Monthly Charge, and Internet Service, which were underused despite their high importance. This aligns with prior lessons emphasizing optimized feature selection in the volatile.late.balanced regime, while highlighting the need to incorporate additional critical features like Churn Reason and Churn Category, as noted in previous batches."
+    },
+    {
+      "batch_num": 6,
+      "val_mae": 0.875,
+      "val_r2": 0.8518,
+      "best_agent": "agent_4",
+      "worst_agent": "agent_5",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent 4 consistently outperformed others by effectively utilizing a balanced feature set, particularly focusing on critical features like Internet Type, Monthly Charge, and Internet Service, which were underused despite their high importance. This aligns with prior lessons emphasizing optimized feature selection in the volatile.late.balanced regime, while highlighting the need to incorporate additional critical features like Churn Reason and Churn Category, as noted in previous batches."
+    },
+    {
+      "batch_num": 7,
+      "val_mae": 0.5969,
+      "val_r2": 0.8511,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_2",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent 4 consistently outperformed others by effectively utilizing a balanced feature set, particularly focusing on critical features like Internet Type, Monthly Charge, and Internet Service, which were underused despite their high importance. This aligns with prior lessons emphasizing optimized feature selection in the volatile.late.balanced regime, while highlighting the need to incorporate additional critical features like Churn Reason and Churn Category, as noted in previous batches."
+    },
+    {
+      "batch_num": 8,
+      "val_mae": 0.3257,
+      "val_r2": 0.8816,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_5",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent 2 outperformed others by effectively utilizing a diverse feature set, particularly emphasizing critical features like Internet Type, Monthly Charge, and underused features such as Streaming Services, which were previously overlooked despite their potential importance. This aligns with prior lessons highlighting the significance of optimized feature selection in the volatile.late.balanced regime, reinforcing the need to incorporate a broader range of features to enhance predictive performance."
+    },
+    {
+      "batch_num": 9,
+      "val_mae": 0.3258,
+      "val_r2": 0.883,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_5",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent 2 consistently outperformed others by leveraging a diverse feature set, particularly focusing on critical features like Internet Type and Monthly Charge, while also recognizing the potential of underused features such as Streaming Services. This aligns with prior lessons emphasizing the importance of optimized feature selection in the volatile.late.balanced regime, reinforcing the need for a broader range of features to enhance predictive performance."
+    },
+    {
+      "batch_num": 10,
+      "val_mae": 0.3111,
+      "val_r2": 0.883,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_5",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent 2 consistently outperformed others by effectively utilizing a diverse feature set, particularly emphasizing critical features like Internet Type and Monthly Charge, which aligns with prior lessons on the importance of optimized feature selection in the volatile.late.balanced regime. Additionally, the underutilization of features such as Streaming Services suggests potential areas for further exploration, reinforcing the need for a broader range of features to enhance predictive performance."
+    },
+    {
+      "batch_num": 11,
+      "val_mae": 0.3111,
+      "val_r2": 0.8828,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_5",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent 2 consistently outperformed others by effectively leveraging a diverse feature set, particularly critical features like Internet Type and Monthly Charge, in the volatile.late.balanced regime. This aligns with prior lessons emphasizing the importance of optimized feature selection, while highlighting the potential of underused features such as Streaming Services, suggesting avenues for further exploration to enhance predictive performance."
+    },
+    {
+      "batch_num": 12,
+      "val_mae": 0.3039,
+      "val_r2": 0.8827,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_5",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent 2 consistently outperformed others by effectively utilizing a diverse feature set, particularly critical features like Internet Type and Monthly Charge, in the volatile.late.balanced regime. This aligns with prior lessons emphasizing optimized feature selection, while highlighting the potential of underused features such as Streaming Services, suggesting further exploration could enhance predictive performance."
+    },
+    {
+      "batch_num": 13,
+      "val_mae": 0.3026,
+      "val_r2": 0.8823,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_6",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent 2 consistently outperformed others by effectively leveraging a diverse feature set, particularly critical features like Internet Type and Monthly Charge, in the volatile.late.balanced regime. This aligns with prior lessons emphasizing optimized feature selection, while highlighting the potential of underused features such as Streaming Services, suggesting that further exploration of these features could enhance predictive performance."
+    },
+    {
+      "batch_num": 14,
+      "val_mae": 0.28,
+      "val_r2": 0.8861,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_5",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent 2 consistently outperformed others by effectively utilizing a diverse feature set, particularly critical features like Internet Type and Monthly Charge, in the volatile.late.balanced regime, reinforcing previous lessons on the importance of optimized feature selection. Additionally, underused features such as Premium Tech Support and geographic indicators (Longitude, Zip Code) showed potential for enhancing predictive performance, suggesting further exploration could yield improvements."
+    },
+    {
+      "batch_num": 15,
+      "val_mae": 0.2709,
+      "val_r2": 0.8877,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_5",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent 2 consistently outperformed others by effectively leveraging a diverse feature set, particularly critical features like Internet Type and Monthly Charge, in the volatile.late.balanced regime, aligning with prior lessons on the importance of optimized feature selection. Additionally, underused features such as Premium Tech Support and geographic indicators showed potential for enhancing predictive performance, suggesting that further exploration of these features could yield improvements, consistent with previous findings."
+    }
+  ]
+}

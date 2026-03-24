@@ -1,0 +1,164 @@
+{
+  "run_id": "88788020-73e7-4a77-8df9-cb2f9f50ba86",
+  "status": "complete",
+  "current_batch": 15,
+  "last_mae": 0.3151,
+  "last_r2": 0.906,
+  "target_type": "BINARY_CLASS",
+  "convergence_metric": "AUC",
+  "primary_metric": "AUC",
+  "secondary_metric": "1-F1",
+  "elapsed_s": 433.1,
+  "batch_history": [
+    {
+      "batch_num": 1,
+      "val_mae": 0.3265,
+      "val_r2": 0.8985,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_2",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent_1, despite being classified as noise, outperformed others with a focus on a diverse feature set, particularly emphasizing marital-status, education-num, and capital-gain, which aligns with the importance of optimizing feature sets in volatile conditions. However, the overall performance of all agents was subpar, indicating that the current feature sets and data conditions may not be effectively capturing the underlying patterns, contradicting prior lessons that highlighted the success of agent_4 in similar regimes."
+    },
+    {
+      "batch_num": 2,
+      "val_mae": 0.3226,
+      "val_r2": 0.9002,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_2",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent_1, despite being classified as noise, emerged as the best performer in this volatile early balanced regime, achieving a MAE of 0.2341 and an R\u00b2 of 0.3201 by leveraging a diverse feature set, particularly marital-status and education-num. This performance contrasts with prior lessons that highlighted agent_4's reliability in similar conditions, indicating that the current feature sets may not effectively capture underlying patterns, and suggesting a need to further explore underused features like marital-status and capital-gain."
+    },
+    {
+      "batch_num": 3,
+      "val_mae": 0.3187,
+      "val_r2": 0.9029,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_2",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "In Batch 3, the swarm learned that agent_1 continued to perform best despite being classified as noise, leveraging a diverse feature set with a strong emphasis on marital-status and age, which were identified as top features. This performance aligns with prior lessons that highlighted the importance of underused features like marital-status, while contrasting with the previous reliability of agent_4, indicating a shift in effective feature utilization under the volatile.mid.balanced regime."
+    },
+    {
+      "batch_num": 4,
+      "val_mae": 0.3166,
+      "val_r2": 0.904,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_2",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "In Batch 4, the swarm learned that agent_1, despite being classified as noise, maintained the best performance by effectively utilizing a diverse feature set with a strong emphasis on marital-status and age, which were identified as top features. This aligns with prior lessons emphasizing the importance of underused features like marital-status, while highlighting a decline in reliability for agent_4, indicating a shift in effective feature utilization under the volatile.mid.balanced regime."
+    },
+    {
+      "batch_num": 5,
+      "val_mae": 0.3128,
+      "val_r2": 0.9039,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_2",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "In Batch 5, the swarm reinforced that agent_1 remains the most effective despite being classified as noise, continuing to leverage a diverse feature set with a strong focus on marital-status and age, which are critical under the volatile.mid.balanced regime. This aligns with prior lessons emphasizing the importance of underused features like marital-status, while agent_4's decline in reliability further underscores the shift in effective feature utilization."
+    },
+    {
+      "batch_num": 6,
+      "val_mae": 0.3137,
+      "val_r2": 0.9029,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_2",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "In Batch 6, the swarm reinforced that agent_1 remains the most reliable despite being classified as noise, leveraging a diverse feature set with a strong emphasis on marital-status and age, which are critical under the volatile late balanced regime. The successful feature set enhancements across agents 1, 2, 5, and 6, along with algorithmic adjustments, align with prior lessons emphasizing the importance of underused features like marital-status, while agent_4's continued decline highlights a shift in effective feature utilization."
+    },
+    {
+      "batch_num": 7,
+      "val_mae": 0.3113,
+      "val_r2": 0.904,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_4",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent_1 remains the most reliable despite being classified as noise, effectively leveraging critical features such as marital-status and age under the volatile late balanced regime. This aligns with prior lessons emphasizing the importance of underused features like marital-status, while the decline of agent_4 indicates a shift in effective feature utilization, reinforcing the need for adaptability in feature selection."
+    },
+    {
+      "batch_num": 8,
+      "val_mae": 0.3192,
+      "val_r2": 0.9003,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_4",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "In Batch 8, the swarm reinforced that agent_1 remains the most reliable despite being classified as noise, effectively utilizing critical features such as marital-status and age under the volatile late balanced regime. This aligns with prior lessons emphasizing the importance of underused features like marital-status, while the continued decline of agent_4 highlights a persistent shift in effective feature utilization, confirming the need for adaptability in feature selection."
+    },
+    {
+      "batch_num": 9,
+      "val_mae": 0.3171,
+      "val_r2": 0.9034,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_6",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "In Batch 1, the swarm learned that agent_1 remains the most reliable despite being classified as noise, effectively leveraging critical features like marital-status and age under the volatile early balanced regime. This reinforces prior lessons emphasizing the importance of underused features, particularly marital-status, while highlighting the need for adaptability in feature selection as agents struggled with performance consistency."
+    },
+    {
+      "batch_num": 10,
+      "val_mae": 0.3152,
+      "val_r2": 0.9047,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_2",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "In Batch 2, the swarm reaffirmed that agent_1 remains the most reliable despite being classified as noise, effectively utilizing critical features such as marital-status, which continues to demonstrate its importance under the volatile early balanced regime. This aligns with prior lessons emphasizing the significance of underused features and adaptability in feature selection, as agents struggled with performance consistency, particularly with features like capital-loss and fnlwgt receiving minimal attention."
+    },
+    {
+      "batch_num": 11,
+      "val_mae": 0.3156,
+      "val_r2": 0.905,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_6",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "In Batch 3, the swarm reinforced that agent_1 remains the most reliable despite being classified as noise, effectively utilizing critical features such as marital-status, which continues to be pivotal under the volatile early balanced regime. This aligns with prior lessons emphasizing the importance of underused features and adaptability in feature selection, while also highlighting the need for greater attention to features like capital-loss and fnlwgt, which received minimal focus."
+    },
+    {
+      "batch_num": 12,
+      "val_mae": 0.3153,
+      "val_r2": 0.9059,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_6",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "In Batch 4, the swarm learned that agent_1, despite being classified as noise, remains the most reliable agent by effectively leveraging critical features such as marital-status, which aligns with prior lessons emphasizing the importance of underused features in the volatile mid-balanced regime. The performance of all agents was suboptimal, indicating a need for improved feature selection and algorithm optimization, particularly for underused features like capital-loss and fnlwgt, which received minimal attention."
+    },
+    {
+      "batch_num": 13,
+      "val_mae": 0.3163,
+      "val_r2": 0.9057,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_6",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent_1, despite being classified as noise, remains the most reliable agent by effectively utilizing critical features like marital-status, which aligns with previous lessons emphasizing the significance of underused features in the volatile mid-balanced regime. The overall performance of agents was suboptimal, highlighting the need for improved feature selection and algorithm optimization, particularly for underused features such as capital-loss and fnlwgt, which received minimal attention, thus reinforcing the importance of leveraging diverse feature sets."
+    },
+    {
+      "batch_num": 14,
+      "val_mae": 0.3151,
+      "val_r2": 0.906,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_6",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "In this batch, the swarm reinforced the reliability of agent_1, which effectively utilized critical features like marital-status, aligning with prior lessons that highlight the importance of underused features in the volatile mid-balanced regime. Despite all agents being classified as noise, the overall performance remained suboptimal, indicating a continued need for enhanced feature selection and optimization, particularly for underused features such as capital-loss and fnlwgt."
+    },
+    {
+      "batch_num": 15,
+      "val_mae": 0.316,
+      "val_r2": 0.9059,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_6",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "In this batch, the swarm reinforced the reliability of agent_1, which effectively utilized critical features like marital-status, aligning with prior lessons that emphasize the importance of underused features in the volatile.late.balanced regime. Despite all agents being classified as noise, the continued suboptimal performance highlights the need for improved feature selection, particularly for underused features such as capital-loss and fnlwgt, consistent with previous findings."
+    }
+  ]
+}

@@ -1,0 +1,389 @@
+{
+  "directed": true,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "type": "agent",
+      "cluster_type": "TEMPORAL",
+      "total_predictions": 106483,
+      "total_error": 0.0,
+      "avg_error": 0.0,
+      "prediction_count": 0,
+      "id": "agent_1"
+    },
+    {
+      "type": "context",
+      "bucket_label": "low.stable.weekday",
+      "episode_count": 596800,
+      "id": "ctx:low.stable.weekday"
+    },
+    {
+      "type": "feature",
+      "name": "AveRooms",
+      "id": "feat:AveRooms"
+    },
+    {
+      "type": "feature",
+      "name": "AveBedrms",
+      "id": "feat:AveBedrms"
+    },
+    {
+      "type": "agent",
+      "cluster_type": "TEMPORAL",
+      "total_predictions": 106483,
+      "total_error": 0.0,
+      "avg_error": 0.0,
+      "prediction_count": 0,
+      "id": "agent_2"
+    },
+    {
+      "type": "feature",
+      "name": "Longitude",
+      "id": "feat:Longitude"
+    },
+    {
+      "type": "feature",
+      "name": "Latitude",
+      "id": "feat:Latitude"
+    },
+    {
+      "type": "agent",
+      "cluster_type": "TEMPORAL",
+      "total_predictions": 106483,
+      "total_error": 0.0,
+      "avg_error": 0.0,
+      "prediction_count": 0,
+      "id": "agent_3"
+    },
+    {
+      "type": "feature",
+      "name": "MedInc",
+      "id": "feat:MedInc"
+    },
+    {
+      "type": "agent",
+      "cluster_type": "TEMPORAL",
+      "total_predictions": 87497,
+      "total_error": 0.0,
+      "avg_error": 0.0,
+      "prediction_count": 0,
+      "id": "agent_4"
+    },
+    {
+      "type": "feature",
+      "name": "HouseAge",
+      "id": "feat:HouseAge"
+    },
+    {
+      "type": "agent",
+      "cluster_type": "EXTERNAL",
+      "total_predictions": 83371,
+      "total_error": 0.0,
+      "avg_error": 0.0,
+      "prediction_count": 0,
+      "id": "agent_5"
+    },
+    {
+      "type": "feature",
+      "name": "Population",
+      "id": "feat:Population"
+    },
+    {
+      "type": "agent",
+      "cluster_type": "EXTERNAL",
+      "total_predictions": 106483,
+      "total_error": 0.0,
+      "avg_error": 0.0,
+      "prediction_count": 0,
+      "id": "agent_6"
+    },
+    {
+      "type": "feature",
+      "name": "AveOccup",
+      "id": "feat:AveOccup"
+    }
+  ],
+  "links": [
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 11305.76375131309,
+      "last_value": 2.5,
+      "source": "agent_1",
+      "target": "feat:AveRooms"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 4367.18287107721,
+      "last_value": 0.8181818181818182,
+      "source": "agent_1",
+      "target": "feat:AveBedrms"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 20424.312577337027,
+      "last_value": 2.1667,
+      "source": "agent_1",
+      "target": "feat:MedInc"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 7189.2952984422445,
+      "last_value": 2.9473684210526314,
+      "source": "agent_1",
+      "target": "feat:AveOccup"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 7869.826158858836,
+      "last_value": -121.43,
+      "source": "agent_1",
+      "target": "feat:Longitude"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 3491.6763503551483,
+      "last_value": 15.0,
+      "source": "agent_1",
+      "target": "feat:HouseAge"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 10,
+      "source": "agent_1",
+      "target": "agent_2"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 8,
+      "source": "agent_1",
+      "target": "agent_3"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 2,
+      "source": "agent_1",
+      "target": "agent_6"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 5,
+      "source": "agent_1",
+      "target": "agent_4"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 1,
+      "source": "agent_1",
+      "target": "agent_5"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 16968.279203336686,
+      "last_value": -121.43,
+      "source": "agent_2",
+      "target": "feat:Longitude"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 16235.10832529515,
+      "last_value": 39.18,
+      "source": "agent_2",
+      "target": "feat:Latitude"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 11107.565052278107,
+      "last_value": 6.573099415204679,
+      "source": "agent_2",
+      "target": "feat:AveRooms"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 20,
+      "source": "agent_2",
+      "target": "agent_5"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 6,
+      "source": "agent_2",
+      "target": "agent_4"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 5,
+      "source": "agent_2",
+      "target": "agent_3"
+    },
+    {
+      "relation": "AGREES_WITH",
+      "count": 1,
+      "source": "agent_2",
+      "target": "agent_6"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 25751.043988384306,
+      "last_value": 2.1667,
+      "source": "agent_3",
+      "target": "feat:MedInc"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 7780.044724881649,
+      "last_value": -121.43,
+      "source": "agent_3",
+      "target": "feat:Longitude"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 6672.269672349095,
+      "last_value": 2.9473684210526314,
+      "source": "agent_3",
+      "target": "feat:AveOccup"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 31,
+      "source": "agent_3",
+      "target": "agent_4"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 3,
+      "source": "agent_3",
+      "target": "agent_6"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 5,
+      "source": "agent_3",
+      "target": "agent_5"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 3155.518488747126,
+      "last_value": 52.0,
+      "source": "agent_4",
+      "target": "feat:HouseAge"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 27759.637256279588,
+      "last_value": 3.125,
+      "source": "agent_4",
+      "target": "feat:MedInc"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 6905.064613837749,
+      "last_value": 2.7194805194805194,
+      "source": "agent_4",
+      "target": "feat:AveOccup"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 11563.737433647242,
+      "last_value": 6.573099415204679,
+      "source": "agent_4",
+      "target": "feat:AveRooms"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 15296.548132939264,
+      "last_value": -121.43,
+      "source": "agent_4",
+      "target": "feat:Longitude"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 13188.093100685626,
+      "last_value": 39.18,
+      "source": "agent_4",
+      "target": "feat:Latitude"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 29,
+      "source": "agent_4",
+      "target": "agent_6"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 5,
+      "source": "agent_4",
+      "target": "agent_5"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 2516.8869117189315,
+      "last_value": 65.0,
+      "source": "agent_5",
+      "target": "feat:Population"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 24477.42650205735,
+      "last_value": 2.1667,
+      "source": "agent_5",
+      "target": "feat:MedInc"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 7170.446943297982,
+      "last_value": -121.43,
+      "source": "agent_5",
+      "target": "feat:Longitude"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 7743.053227238357,
+      "last_value": 2.9473684210526314,
+      "source": "agent_5",
+      "target": "feat:AveOccup"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 1,
+      "source": "agent_5",
+      "target": "agent_6"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 7062.027031391859,
+      "last_value": 2.9473684210526314,
+      "source": "agent_6",
+      "target": "feat:AveOccup"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 24299.69684252632,
+      "last_value": 2.1667,
+      "source": "agent_6",
+      "target": "feat:MedInc"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 3853.787648484111,
+      "last_value": 6.023376623376623,
+      "source": "agent_6",
+      "target": "feat:AveRooms"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 4643.941130697727,
+      "last_value": 15.0,
+      "source": "agent_6",
+      "target": "feat:HouseAge"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 7737.5199201107025,
+      "last_value": -121.43,
+      "source": "agent_6",
+      "target": "feat:Longitude"
+    }
+  ],
+  "_episode_count": 596800
+}

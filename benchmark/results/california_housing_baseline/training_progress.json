@@ -1,0 +1,164 @@
+{
+  "run_id": "f988839e-f59a-4f38-b750-a54065fa5c11",
+  "status": "complete",
+  "current_batch": 15,
+  "last_mae": 0.416,
+  "last_r2": 0.7458,
+  "target_type": "REGRESSION",
+  "convergence_metric": "R\u00b2",
+  "primary_metric": "R\u00b2",
+  "secondary_metric": "MAE",
+  "elapsed_s": 505.5,
+  "batch_history": [
+    {
+      "batch_num": 1,
+      "val_mae": 0.6922,
+      "val_r2": 0.3727,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_5",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent_2 demonstrated the best performance with a MAE of 0.5392 and R\u00b2 of 0.5643, indicating some predictive capability under the volatile regression conditions, while agents relying on external features performed poorly. This aligns with prior lessons highlighting the importance of key features like Churn Category and Churn Reason, but also suggests that underutilized features such as AveRooms and MedInc warrant further exploration to improve model performance."
+    },
+    {
+      "batch_num": 2,
+      "val_mae": 0.6844,
+      "val_r2": 0.3801,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_5",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent_2 consistently outperformed others with a MAE of 0.5274 and R\u00b2 of 0.5810, indicating reliable predictive capability under volatile regression conditions, while agents relying on external features performed poorly. This aligns with prior lessons emphasizing the importance of key features like Churn Category and Churn Reason, but also highlights the need to further explore underutilized features such as AveRooms and MedInc to enhance model performance."
+    },
+    {
+      "batch_num": 3,
+      "val_mae": 0.6823,
+      "val_r2": 0.3832,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_5",
+      "n_active": 4,
+      "n_benched": 2,
+      "lesson": "The swarm learned that agent_2 consistently outperformed others in the volatile late regression regime, achieving a MAE of 0.5176 and R\u00b2 of 0.5918, reinforcing the importance of key features like Churn Category and Churn Reason while highlighting the potential of underutilized features such as AveRooms and MedInc. This aligns with prior lessons emphasizing the need to focus on reliable predictive capabilities under volatile conditions, as well as the effectiveness of the current configurations without significant hyperparameter changes or new transformations."
+    },
+    {
+      "batch_num": 4,
+      "val_mae": 0.6154,
+      "val_r2": 0.4875,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_5",
+      "n_active": 4,
+      "n_benched": 2,
+      "lesson": "The swarm learned that agent_2 consistently outperformed others in the volatile mid-regression regime, achieving a MAE of 0.5123 and R\u00b2 of 0.5996, reinforcing the importance of key features like MedInc and AveRooms while highlighting the potential of underutilized features such as AveBedrms and geographic coordinates. This aligns with prior lessons emphasizing the effectiveness of the current configurations and the need to focus on reliable predictive capabilities under volatile conditions, as no significant hyperparameter changes or new transformations were accepted."
+    },
+    {
+      "batch_num": 5,
+      "val_mae": 0.6142,
+      "val_r2": 0.4898,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_5",
+      "n_active": 4,
+      "n_benched": 2,
+      "lesson": "The swarm learned that agent_2 consistently outperformed others in the volatile mid-regression regime, achieving a MAE of 0.5087 and R\u00b2 of 0.6075, reinforcing the importance of key features like MedInc and AveRooms while highlighting the potential of underutilized features such as AveBedrms and geographic coordinates. This aligns with prior lessons emphasizing the effectiveness of current configurations and the need for reliable predictive capabilities under volatile conditions, as no significant hyperparameter changes or new transformations were accepted."
+    },
+    {
+      "batch_num": 6,
+      "val_mae": 0.6013,
+      "val_r2": 0.4854,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_4",
+      "n_active": 4,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent_2 consistently outperformed others in the volatile late regression regime, achieving the best MAE and R\u00b2, reinforcing the importance of key features like MedInc and AveRooms while highlighting the potential of underutilized features such as AveBedrms and geographic coordinates. This aligns with prior lessons emphasizing the effectiveness of current configurations and the need for reliable predictive capabilities under volatile conditions, despite agent_4's significant underperformance with a larger feature set."
+    },
+    {
+      "batch_num": 7,
+      "val_mae": 0.5933,
+      "val_r2": 0.5206,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_6",
+      "n_active": 4,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent_2 consistently outperformed others in the volatile mid-regression regime, achieving the best MAE and R\u00b2 by effectively utilizing key features like MedInc and AveRooms, while also highlighting the potential of underutilized features such as AveBedrms and geographic coordinates. This aligns with prior lessons emphasizing the importance of optimizing the feature set for reliable predictive capabilities under volatile conditions, despite the underperformance of agent_4 with a larger feature set."
+    },
+    {
+      "batch_num": 8,
+      "val_mae": 0.5934,
+      "val_r2": 0.5211,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_6",
+      "n_active": 4,
+      "n_benched": 0,
+      "lesson": "The swarm reinforced that agent_2 remains the most reliable performer in the volatile mid-regression regime, achieving the best MAE and R\u00b2 by effectively utilizing key features like MedInc and AveRooms, while also highlighting the potential of underutilized features such as HouseAge and Population. This aligns with prior lessons emphasizing the importance of optimizing the feature set for predictive capabilities under volatile conditions, despite the continued underperformance of agent_6 with a limited feature set."
+    },
+    {
+      "batch_num": 9,
+      "val_mae": 0.5921,
+      "val_r2": 0.5229,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_6",
+      "n_active": 4,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent_2 remains the most reliable performer in the volatile late regression regime, achieving the best MAE and R\u00b2 by effectively utilizing key features like MedInc and AveRooms, consistent with prior lessons that emphasize optimizing feature sets for predictive capabilities. Additionally, the underutilization of features such as HouseAge and Population suggests potential for further improvement, aligning with previous findings that highlighted the importance of diverse feature usage in volatile conditions."
+    },
+    {
+      "batch_num": 10,
+      "val_mae": 0.5917,
+      "val_r2": 0.5233,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_6",
+      "n_active": 4,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent_2 remains the most reliable performer in the volatile mid-regression regime, effectively utilizing key features like MedInc and AveRooms, which aligns with prior lessons emphasizing the importance of optimizing feature sets for predictive capabilities. Additionally, the underutilization of features such as HouseAge and Population suggests potential for further improvement, consistent with previous findings that highlighted the need for diverse feature usage in volatile conditions."
+    },
+    {
+      "batch_num": 11,
+      "val_mae": 0.5681,
+      "val_r2": 0.5665,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_6",
+      "n_active": 4,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent_2 continues to be the most reliable performer in the volatile mid-regression regime, achieving the best MAE and R\u00b2 by effectively utilizing key features like MedInc and AveRooms, consistent with prior lessons. However, the underutilization of features such as HouseAge and Population indicates potential for further improvement, aligning with previous findings that emphasize the importance of diverse feature usage in volatile conditions."
+    },
+    {
+      "batch_num": 12,
+      "val_mae": 0.5108,
+      "val_r2": 0.638,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_6",
+      "n_active": 4,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent_2 remains the most reliable performer in the volatile late regression regime, achieving the best MAE and R\u00b2 by effectively utilizing key features like MedInc and AveRooms, consistent with prior lessons. However, the underutilization of features such as HouseAge and Population suggests that there is still potential for improvement in feature diversity, aligning with previous findings that emphasize the importance of leveraging a broader range of features in volatile conditions."
+    },
+    {
+      "batch_num": 13,
+      "val_mae": 0.4831,
+      "val_r2": 0.6744,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_1",
+      "n_active": 4,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent_2 remains the most reliable performer in the volatile mid regression regime, achieving the best MAE and R\u00b2 by effectively utilizing key features like MedInc and AveRooms, consistent with prior lessons. However, the underutilization of features such as HouseAge and Population indicates that there is still potential for improvement in feature diversity, aligning with previous findings that emphasize the importance of leveraging a broader range of features in volatile conditions."
+    },
+    {
+      "batch_num": 14,
+      "val_mae": 0.4805,
+      "val_r2": 0.6764,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_1",
+      "n_active": 4,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent_2 continues to be the most reliable performer in the volatile mid regression regime, achieving the best MAE and R\u00b2 by effectively utilizing key features like MedInc and AveRooms, consistent with prior lessons. However, the underutilization of features such as HouseAge and Population indicates a persistent opportunity for improvement in feature diversity, aligning with previous findings that emphasize the importance of leveraging a broader range of features in volatile conditions."
+    },
+    {
+      "batch_num": 15,
+      "val_mae": 0.416,
+      "val_r2": 0.7458,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_1",
+      "n_active": 4,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent_2 remains the most reliable performer in the volatile late regression regime, achieving the best MAE and R\u00b2 by effectively utilizing key features like MedInc and AveRooms, while underutilizing features such as HouseAge and Population presents an opportunity for improvement. This aligns with prior lessons emphasizing the importance of feature diversity in volatile conditions, as well as the effectiveness of strategic feature set adjustments and algorithm selections in enhancing predictive performance."
+    }
+  ]
+}

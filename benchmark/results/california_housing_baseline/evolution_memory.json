@@ -1,0 +1,730 @@
+{
+  "mutations": [
+    {
+      "batch_num": 1,
+      "agent_id": "agent_1",
+      "cluster_type": "TEMPORAL",
+      "param_name": "num_leaves",
+      "old_value": 31.0,
+      "new_value": 23.0,
+      "base_r2": 0.19813618587029047,
+      "trial_r2": 0.19783664237248388,
+      "accepted": false,
+      "regime": "volatile.mid.regression",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 1,
+      "agent_id": "agent_2",
+      "cluster_type": "TEMPORAL",
+      "param_name": "feature_fraction",
+      "old_value": 0.8,
+      "new_value": 0.76,
+      "base_r2": 0.5642721339294194,
+      "trial_r2": 0.569007164209701,
+      "accepted": false,
+      "regime": "volatile.mid.regression",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 1,
+      "agent_id": "agent_3",
+      "cluster_type": "TEMPORAL",
+      "param_name": "transform:rank:MedInc",
+      "old_value": 0.0,
+      "new_value": 1.0,
+      "base_r2": 0.4737030604510546,
+      "trial_r2": 0.4754582101081525,
+      "accepted": false,
+      "regime": "volatile.mid.regression",
+      "mutation_type": "transform"
+    },
+    {
+      "batch_num": 1,
+      "agent_id": "agent_5",
+      "cluster_type": "EXTERNAL",
+      "param_name": "algorithm",
+      "old_value": 0.0,
+      "new_value": 3.0,
+      "base_r2": -0.00036542885202583975,
+      "trial_r2": -0.5051370426939805,
+      "accepted": false,
+      "regime": "volatile.mid.regression",
+      "mutation_type": "algorithm"
+    },
+    {
+      "batch_num": 1,
+      "agent_id": "agent_6",
+      "cluster_type": "EXTERNAL",
+      "param_name": "bagging_fraction",
+      "old_value": 0.8,
+      "new_value": 0.77,
+      "base_r2": 0.07649799839245308,
+      "trial_r2": 0.07918917161844952,
+      "accepted": false,
+      "regime": "volatile.mid.regression",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 2,
+      "agent_id": "agent_3",
+      "cluster_type": "TEMPORAL",
+      "param_name": "num_leaves",
+      "old_value": 31.0,
+      "new_value": 23.0,
+      "base_r2": 0.474708300137511,
+      "trial_r2": 0.4743241087014881,
+      "accepted": false,
+      "regime": "volatile.mid.regression",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 2,
+      "agent_id": "agent_6",
+      "cluster_type": "EXTERNAL",
+      "param_name": "algorithm",
+      "old_value": 0.0,
+      "new_value": 1.0,
+      "base_r2": 0.0772520396140014,
+      "trial_r2": 0.06231960735562103,
+      "accepted": false,
+      "regime": "volatile.mid.regression",
+      "mutation_type": "algorithm"
+    },
+    {
+      "batch_num": 3,
+      "agent_id": "agent_2",
+      "cluster_type": "TEMPORAL",
+      "param_name": "feature_fraction",
+      "old_value": 0.8,
+      "new_value": 0.752,
+      "base_r2": 0.5917505598298275,
+      "trial_r2": 0.5935921108000518,
+      "accepted": false,
+      "regime": "volatile.late.regression",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 3,
+      "agent_id": "agent_3",
+      "cluster_type": "TEMPORAL",
+      "param_name": "num_leaves",
+      "old_value": 31.0,
+      "new_value": 15.0,
+      "base_r2": 0.4766253116322636,
+      "trial_r2": 0.47662528788415637,
+      "accepted": false,
+      "regime": "volatile.late.regression",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 3,
+      "agent_id": "agent_5",
+      "cluster_type": "EXTERNAL",
+      "param_name": "algorithm",
+      "old_value": 0.0,
+      "new_value": 3.0,
+      "base_r2": -0.0014708847227680177,
+      "trial_r2": -0.5285440404004267,
+      "accepted": false,
+      "regime": "volatile.late.regression",
+      "mutation_type": "algorithm"
+    },
+    {
+      "batch_num": 4,
+      "agent_id": "agent_1",
+      "cluster_type": "TEMPORAL",
+      "param_name": "algorithm",
+      "old_value": 0.0,
+      "new_value": 2.0,
+      "base_r2": 0.19709573561485894,
+      "trial_r2": 0.049039367293086666,
+      "accepted": false,
+      "regime": "volatile.mid.regression",
+      "mutation_type": "algorithm"
+    },
+    {
+      "batch_num": 4,
+      "agent_id": "agent_3",
+      "cluster_type": "TEMPORAL",
+      "param_name": "transform:sqrt:MedInc",
+      "old_value": 0.0,
+      "new_value": 1.0,
+      "base_r2": 0.4767212830133597,
+      "trial_r2": 0.4783795220079481,
+      "accepted": false,
+      "regime": "volatile.mid.regression",
+      "mutation_type": "transform"
+    },
+    {
+      "batch_num": 4,
+      "agent_id": "agent_4",
+      "cluster_type": "TEMPORAL",
+      "param_name": "learning_rate",
+      "old_value": 0.05,
+      "new_value": 0.0688,
+      "base_r2": 0.030333684740156186,
+      "trial_r2": 0.030060611404841064,
+      "accepted": false,
+      "regime": "volatile.mid.regression",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 4,
+      "agent_id": "agent_5",
+      "cluster_type": "EXTERNAL",
+      "param_name": "transform:rank:Population",
+      "old_value": 0.0,
+      "new_value": 1.0,
+      "base_r2": -0.0009366870311742215,
+      "trial_r2": -0.000503781075668952,
+      "accepted": false,
+      "regime": "volatile.mid.regression",
+      "mutation_type": "transform"
+    },
+    {
+      "batch_num": 6,
+      "agent_id": "agent_2",
+      "cluster_type": "TEMPORAL",
+      "param_name": "transform:diff1:Longitude",
+      "old_value": 0.0,
+      "new_value": 1.0,
+      "base_r2": 0.6100863974289925,
+      "trial_r2": 0.08534924733765725,
+      "accepted": false,
+      "regime": "volatile.late.regression",
+      "mutation_type": "transform"
+    },
+    {
+      "batch_num": 6,
+      "agent_id": "agent_3",
+      "cluster_type": "TEMPORAL",
+      "param_name": "feature_fraction",
+      "old_value": 0.8,
+      "new_value": 0.77,
+      "base_r2": 0.4766882291698574,
+      "trial_r2": 0.476783943483986,
+      "accepted": false,
+      "regime": "volatile.late.regression",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 6,
+      "agent_id": "agent_4",
+      "cluster_type": "TEMPORAL",
+      "param_name": "feature_set:5feats",
+      "old_value": 5.0,
+      "new_value": 5.0,
+      "base_r2": 0.030256400718330023,
+      "trial_r2": 0.5582954627314616,
+      "accepted": true,
+      "regime": "volatile.late.regression",
+      "mutation_type": "feature_set"
+    },
+    {
+      "batch_num": 7,
+      "agent_id": "agent_3",
+      "cluster_type": "TEMPORAL",
+      "param_name": "feature_fraction",
+      "old_value": 0.8,
+      "new_value": 0.764,
+      "base_r2": 0.47668118484791466,
+      "trial_r2": 0.4767151695881132,
+      "accepted": false,
+      "regime": "volatile.mid.regression",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 8,
+      "agent_id": "agent_3",
+      "cluster_type": "TEMPORAL",
+      "param_name": "feature_fraction",
+      "old_value": 0.8,
+      "new_value": 0.7568,
+      "base_r2": 0.47653033732918604,
+      "trial_r2": 0.47642812994831474,
+      "accepted": false,
+      "regime": "volatile.mid.regression",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 9,
+      "agent_id": "agent_1",
+      "cluster_type": "TEMPORAL",
+      "param_name": "bagging_fraction",
+      "old_value": 0.8,
+      "new_value": 0.89,
+      "base_r2": 0.19642104298877083,
+      "trial_r2": 0.19625254152377436,
+      "accepted": false,
+      "regime": "volatile.late.regression",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 9,
+      "agent_id": "agent_3",
+      "cluster_type": "TEMPORAL",
+      "param_name": "feature_fraction",
+      "old_value": 0.8,
+      "new_value": 0.7568,
+      "base_r2": 0.47667881409659896,
+      "trial_r2": 0.47667645687680316,
+      "accepted": false,
+      "regime": "volatile.late.regression",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 10,
+      "agent_id": "agent_2",
+      "cluster_type": "TEMPORAL",
+      "param_name": "transform:reciprocal:Longitude",
+      "old_value": 0.0,
+      "new_value": 1.0,
+      "base_r2": 0.6218660566021726,
+      "trial_r2": 0.6150230899911272,
+      "accepted": false,
+      "regime": "volatile.mid.regression",
+      "mutation_type": "transform"
+    },
+    {
+      "batch_num": 10,
+      "agent_id": "agent_2",
+      "cluster_type": "TEMPORAL",
+      "param_name": "feature_set:6feats",
+      "old_value": 2.0,
+      "new_value": 6.0,
+      "base_r2": 0.6218660566021726,
+      "trial_r2": 0.5597425187591343,
+      "accepted": false,
+      "regime": "volatile.mid.regression",
+      "mutation_type": "feature_set"
+    },
+    {
+      "batch_num": 10,
+      "agent_id": "agent_3",
+      "cluster_type": "TEMPORAL",
+      "param_name": "feature_fraction",
+      "old_value": 0.8,
+      "new_value": 0.7568,
+      "base_r2": 0.47677330237462257,
+      "trial_r2": 0.47682006123220255,
+      "accepted": false,
+      "regime": "volatile.mid.regression",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 10,
+      "agent_id": "agent_6",
+      "cluster_type": "EXTERNAL",
+      "param_name": "transform:log1p:AveOccup",
+      "old_value": 0.0,
+      "new_value": 1.0,
+      "base_r2": 0.07887566059208495,
+      "trial_r2": 0.06746219028935929,
+      "accepted": false,
+      "regime": "volatile.mid.regression",
+      "mutation_type": "transform"
+    },
+    {
+      "batch_num": 11,
+      "agent_id": "agent_2",
+      "cluster_type": "TEMPORAL",
+      "param_name": "algorithm",
+      "old_value": 0.0,
+      "new_value": 2.0,
+      "base_r2": 0.6234267027496241,
+      "trial_r2": 0.7416879226624729,
+      "accepted": true,
+      "regime": "volatile.mid.regression",
+      "mutation_type": "algorithm"
+    },
+    {
+      "batch_num": 11,
+      "agent_id": "agent_6",
+      "cluster_type": "EXTERNAL",
+      "param_name": "transform:reciprocal:AveOccup",
+      "old_value": 0.0,
+      "new_value": 1.0,
+      "base_r2": 0.07875796488091169,
+      "trial_r2": 0.057947949208557614,
+      "accepted": false,
+      "regime": "volatile.mid.regression",
+      "mutation_type": "transform"
+    },
+    {
+      "batch_num": 12,
+      "agent_id": "agent_6",
+      "cluster_type": "EXTERNAL",
+      "param_name": "bagging_fraction",
+      "old_value": 0.8,
+      "new_value": 0.764,
+      "base_r2": 0.0785611036722893,
+      "trial_r2": 0.07833718564853742,
+      "accepted": false,
+      "regime": "volatile.late.regression",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 12,
+      "agent_id": "agent_6",
+      "cluster_type": "EXTERNAL",
+      "param_name": "feature_set:5feats",
+      "old_value": 5.0,
+      "new_value": 5.0,
+      "base_r2": 0.0785611036722893,
+      "trial_r2": 0.5594204259572759,
+      "accepted": true,
+      "regime": "volatile.late.regression",
+      "mutation_type": "feature_set"
+    },
+    {
+      "batch_num": 13,
+      "agent_id": "agent_1",
+      "cluster_type": "TEMPORAL",
+      "param_name": "transform:reciprocal:AveRooms",
+      "old_value": 0.0,
+      "new_value": 1.0,
+      "base_r2": 0.19672399625701065,
+      "trial_r2": 0.12548537050320696,
+      "accepted": false,
+      "regime": "volatile.mid.regression",
+      "mutation_type": "transform"
+    },
+    {
+      "batch_num": 13,
+      "agent_id": "agent_3",
+      "cluster_type": "TEMPORAL",
+      "param_name": "feature_fraction",
+      "old_value": 0.8,
+      "new_value": 0.7482,
+      "base_r2": 0.4766400890125564,
+      "trial_r2": 0.47665458059441745,
+      "accepted": false,
+      "regime": "volatile.mid.regression",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 14,
+      "agent_id": "agent_3",
+      "cluster_type": "TEMPORAL",
+      "param_name": "feature_fraction",
+      "old_value": 0.8,
+      "new_value": 0.7378,
+      "base_r2": 0.47514203535400057,
+      "trial_r2": 0.47501502223805603,
+      "accepted": false,
+      "regime": "volatile.mid.regression",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 15,
+      "agent_id": "agent_1",
+      "cluster_type": "TEMPORAL",
+      "param_name": "feature_set:8feats",
+      "old_value": 8.0,
+      "new_value": 8.0,
+      "base_r2": 0.19524626280733148,
+      "trial_r2": 0.5905740538256452,
+      "accepted": true,
+      "regime": "volatile.late.regression",
+      "mutation_type": "feature_set"
+    },
+    {
+      "batch_num": 15,
+      "agent_id": "agent_3",
+      "cluster_type": "TEMPORAL",
+      "param_name": "feature_fraction",
+      "old_value": 0.8,
+      "new_value": 0.7378,
+      "base_r2": 0.47656799498963376,
+      "trial_r2": 0.47658870740527026,
+      "accepted": false,
+      "regime": "volatile.late.regression",
+      "mutation_type": "hyperparam"
+    }
+  ],
+  "coord_mutations": [
+    {
+      "batch_num": 1,
+      "param_name": "demote_window",
+      "old_value": 3.0,
+      "new_value": 4.0,
+      "base_r2": 0.22241666666666668,
+      "trial_r2": 0.3130452380952381,
+      "accepted": true,
+      "regime": "volatile.mid.regression"
+    },
+    {
+      "batch_num": 2,
+      "param_name": "demote_window",
+      "old_value": 4.0,
+      "new_value": 3.0,
+      "base_r2": 0.22669999999999998,
+      "trial_r2": 0.3173857142857143,
+      "accepted": true,
+      "regime": "volatile.mid.regression"
+    },
+    {
+      "batch_num": 3,
+      "param_name": "restore_r2_threshold",
+      "old_value": 0.15,
+      "new_value": 0.151,
+      "base_r2": 0.32033333333333336,
+      "trial_r2": 0.32033333333333336,
+      "accepted": false,
+      "regime": "volatile.late.regression"
+    },
+    {
+      "batch_num": 4,
+      "param_name": "demote_r2_threshold",
+      "old_value": 0.05,
+      "new_value": 0.072,
+      "base_r2": 0.3227952380952382,
+      "trial_r2": 0.3227952380952382,
+      "accepted": false,
+      "regime": "volatile.mid.regression"
+    },
+    {
+      "batch_num": 5,
+      "param_name": "demote_window",
+      "old_value": 3.0,
+      "new_value": 2.0,
+      "base_r2": 0.32479047619047624,
+      "trial_r2": 0.32479047619047624,
+      "accepted": false,
+      "regime": "volatile.mid.regression"
+    },
+    {
+      "batch_num": 6,
+      "param_name": "restore_r2_threshold",
+      "old_value": 0.15,
+      "new_value": 0.101,
+      "base_r2": -0.32721666666666666,
+      "trial_r2": 0.24509047619047616,
+      "accepted": true,
+      "regime": "volatile.late.regression"
+    },
+    {
+      "batch_num": 7,
+      "param_name": "restore_window",
+      "old_value": 3.0,
+      "new_value": 4.0,
+      "base_r2": 0.341775,
+      "trial_r2": 0.341775,
+      "accepted": false,
+      "regime": "volatile.mid.regression"
+    },
+    {
+      "batch_num": 8,
+      "param_name": "benched_weight",
+      "old_value": 0.1,
+      "new_value": 0.106,
+      "base_r2": 0.34322499999999995,
+      "trial_r2": 0.34322499999999995,
+      "accepted": false,
+      "regime": "volatile.mid.regression"
+    },
+    {
+      "batch_num": 9,
+      "param_name": "benched_weight",
+      "old_value": 0.1,
+      "new_value": 0.085,
+      "base_r2": 0.34329999999999994,
+      "trial_r2": 0.34329999999999994,
+      "accepted": false,
+      "regime": "volatile.late.regression"
+    },
+    {
+      "batch_num": 10,
+      "param_name": "restore_r2_threshold",
+      "old_value": 0.101,
+      "new_value": 0.085,
+      "base_r2": 0.34349999999999997,
+      "trial_r2": 0.34349999999999997,
+      "accepted": false,
+      "regime": "volatile.mid.regression"
+    },
+    {
+      "batch_num": 11,
+      "param_name": "benched_weight",
+      "old_value": 0.1,
+      "new_value": 0.112,
+      "base_r2": 0.37347500000000006,
+      "trial_r2": 0.37347500000000006,
+      "accepted": false,
+      "regime": "volatile.mid.regression"
+    },
+    {
+      "batch_num": 12,
+      "param_name": "restore_r2_threshold",
+      "old_value": 0.101,
+      "new_value": 0.073,
+      "base_r2": -0.4789,
+      "trial_r2": 0.3462548387096774,
+      "accepted": true,
+      "regime": "volatile.late.regression"
+    },
+    {
+      "batch_num": 13,
+      "param_name": "benched_weight",
+      "old_value": 0.1,
+      "new_value": 0.101,
+      "base_r2": 0.5126499999999999,
+      "trial_r2": 0.5126499999999999,
+      "accepted": false,
+      "regime": "volatile.mid.regression"
+    },
+    {
+      "batch_num": 14,
+      "param_name": "restore_window",
+      "old_value": 3.0,
+      "new_value": 4.0,
+      "base_r2": 0.513575,
+      "trial_r2": 0.513575,
+      "accepted": false,
+      "regime": "volatile.mid.regression"
+    },
+    {
+      "batch_num": 15,
+      "param_name": "demote_window",
+      "old_value": 3.0,
+      "new_value": 2.0,
+      "base_r2": -0.36712500000000003,
+      "trial_r2": 0.4904806451612902,
+      "accepted": true,
+      "regime": "volatile.late.regression"
+    }
+  ],
+  "near_misses": [
+    {
+      "batch_num": 1,
+      "agent_id": "agent_6",
+      "cluster_type": "EXTERNAL",
+      "param_name": "bagging_fraction",
+      "old_value": 0.8,
+      "new_value": 0.77,
+      "delta_r2": 0.002691173225996435,
+      "regime": "volatile.mid.regression",
+      "retry_count": 1
+    },
+    {
+      "batch_num": 3,
+      "agent_id": "agent_2",
+      "cluster_type": "TEMPORAL",
+      "param_name": "feature_fraction",
+      "old_value": 0.8,
+      "new_value": 0.752,
+      "delta_r2": 0.001841550970224315,
+      "regime": "volatile.late.regression",
+      "retry_count": 0
+    },
+    {
+      "batch_num": 15,
+      "agent_id": "agent_3",
+      "cluster_type": "TEMPORAL",
+      "param_name": "feature_fraction",
+      "old_value": 0.8,
+      "new_value": 0.7378,
+      "delta_r2": 2.07124156365035e-05,
+      "regime": "volatile.late.regression",
+      "retry_count": 0
+    }
+  ],
+  "mutation_directives": {
+    "HYPERPARAM": "num_leaves",
+    "ALGORITHM": "algorithm",
+    "TRANSFORM": "transform",
+    "TEMPORAL": "feature_fraction",
+    "COORDINATOR": "demote_window",
+    "EXTERNAL": "algorithm"
+  },
+  "feature_directives": {},
+  "playbook": [
+    "The accepted mutations primarily focused on adjusting the coordinator's demote_window parameter, which improved the ensemble R\u00b2 by allowing for better handling of volatile data patterns, thus enhancing overall predictive performance. The hyperparameter changes and algorithm switches were largely rejected, indicating that the current configurations are already optimized for the volatile late regression regime, and any minor adjustments did not yield significant improvements. No new derived features or transformations were accepted, suggesting that the existing feature set is sufficient for the current data characteristics.\n\nDIRECTIVE: HYPERPARAM:num_leaves, ALGORITHM:algorithm, TRANSFORM:transform",
+    "The accepted mutations primarily improved performance by optimizing the feature set for agent_4, which enhanced its predictive capability in the volatile late regression regime, resulting in a significant increase in R\u00b2. The coordinator-level changes, specifically the adjustments to the demote_window, allowed for better ensemble performance by effectively managing the influence of weaker agents, leading to an overall improvement in ensemble R\u00b2. \n\nDIRECTIVE: TEMPORAL:feature_set, HYPERPARAM:num_leaves, ALGORITHM:algorithm, COORDINATOR:demote_window",
+    "The accepted agent mutation for agent_4 involved a feature set that significantly improved its predictive power in the volatile late regression regime, leading to a notable increase in R\u00b2 by +0.528. This suggests that the selected features were particularly well-suited for capturing the underlying patterns in the data during this volatile phase. At the coordinator level, the adjustments to the demote_window and restore_r2_threshold parameters enhanced the ensemble's overall performance, with the latter change yielding a substantial improvement of +0.572 in ensemble R\u00b2, indicating that the threshold for restoring agents was optimized for better predictive accuracy.\n\nDIRECTIVE: TEMPORAL:num_leaves, TEMPORAL:feature_fraction, TEMPORAL:transform, COORDINATOR:demote_window, COORDINATOR:restore_r2",
+    "The accepted mutations improved performance primarily through strategic adjustments in feature sets and algorithm selections. Agent 4's enhancement in the temporal feature set provided a significant boost in R\u00b2, indicating that the selected features were particularly relevant for the volatile late regression regime. Additionally, the algorithm switch in agent 2, while less impactful, still contributed positively, suggesting that the new algorithm better captured the underlying data patterns. At the coordinator level, the adjustments to the demote window and the restoration of the R\u00b2 threshold led to improved ensemble performance, indicating that these changes optimized the coordination of agents in response to the data's volatility.\n\nDIRECTIVE: TEMPORAL:feature_set, TEMPORAL:algorithm, EXTERNAL:feature_set, COORDINATOR:demote_window, COORDINATOR:restore_r",
+    "The accepted mutations improved performance primarily through strategic adjustments in feature sets and algorithm selections. For agent-level changes, the introduction of new feature sets in agents 4 and 6 significantly enhanced R\u00b2, indicating that the selected features were more predictive in the volatile late regression regime. Additionally, agent 2's algorithm switch contributed to a modest improvement, suggesting that the new algorithm better captured the underlying data patterns. At the coordinator level, the adjustments to the restore_r2_threshold led to substantial gains in ensemble R\u00b2, indicating that refining this threshold allowed for better model selection and stability in predictions.\n\nDIRECTIVE: TEMPORAL:feature_fraction, EXTERNAL:algorithm, COORDINATOR:demote_window"
+  ],
+  "type_counts": {
+    "hyperparam": {
+      "attempts": 17,
+      "accepted": 0
+    },
+    "transform": {
+      "attempts": 8,
+      "accepted": 0
+    },
+    "algorithm": {
+      "attempts": 5,
+      "accepted": 1
+    },
+    "derived_feature": {
+      "attempts": 0,
+      "accepted": 0
+    },
+    "feature_set": {
+      "attempts": 4,
+      "accepted": 3
+    }
+  },
+  "accepted_derived_features": [],
+  "feature_memory": {
+    "AveRooms": {
+      "name": "AveRooms",
+      "usage_count": 18,
+      "importance_ewma": 0.37814207478386686,
+      "best_r2_when_used": 0.6437128526527067,
+      "last_batch_used": 15
+    },
+    "AveBedrms": {
+      "name": "AveBedrms",
+      "usage_count": 15,
+      "importance_ewma": 0.2854257546223047,
+      "best_r2_when_used": 0.19813618587029047,
+      "last_batch_used": 15
+    },
+    "Latitude": {
+      "name": "Latitude",
+      "usage_count": 11,
+      "importance_ewma": 0.48940735070156105,
+      "best_r2_when_used": 0.6234267027496241,
+      "last_batch_used": 11
+    },
+    "Longitude": {
+      "name": "Longitude",
+      "usage_count": 11,
+      "importance_ewma": 0.4908193818684159,
+      "best_r2_when_used": 0.6234267027496241,
+      "last_batch_used": 11
+    },
+    "MedInc": {
+      "name": "MedInc",
+      "usage_count": 18,
+      "importance_ewma": 0.8285528054797449,
+      "best_r2_when_used": 0.6437128526527067,
+      "last_batch_used": 15
+    },
+    "HouseAge": {
+      "name": "HouseAge",
+      "usage_count": 9,
+      "importance_ewma": 0.34593530353650304,
+      "best_r2_when_used": 0.6437128526527067,
+      "last_batch_used": 15
+    },
+    "Population": {
+      "name": "Population",
+      "usage_count": 9,
+      "importance_ewma": 0.3144737293660566,
+      "best_r2_when_used": 0.6437128526527067,
+      "last_batch_used": 15
+    },
+    "AveOccup": {
+      "name": "AveOccup",
+      "usage_count": 15,
+      "importance_ewma": 0.4505838790894765,
+      "best_r2_when_used": 0.6437128526527067,
+      "last_batch_used": 15
+    }
+  }
+}

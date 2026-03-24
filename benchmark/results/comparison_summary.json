@@ -1,0 +1,22 @@
+{
+  "telco_churn_baseline": {
+    "r2": 0.1849,
+    "mae": 0.3583,
+    "auc": 0.8717,
+    "f1": 0.6775,
+    "accuracy": 0.8118,
+    "grade": "B",
+    "n_batches": 15,
+    "elapsed": 385.3
+  },
+  "telco_churn_mirofish": {
+    "r2": 0.3575,
+    "mae": 0.2389,
+    "auc": 0.9026,
+    "f1": 0.7073,
+    "accuracy": 0.8296,
+    "grade": "A",
+    "n_batches": 15,
+    "elapsed": 236.8
+  }
+}

@@ -1,0 +1,421 @@
+{
+  "directed": true,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "type": "agent",
+      "cluster_type": "NOISE",
+      "total_predictions": 1062964,
+      "total_error": 0.0,
+      "avg_error": 0.0,
+      "prediction_count": 0,
+      "id": "agent_1"
+    },
+    {
+      "type": "context",
+      "bucket_label": "low.stable.weekday",
+      "episode_count": 6377780,
+      "id": "ctx:low.stable.weekday"
+    },
+    {
+      "type": "feature",
+      "name": "days_since_lwp",
+      "id": "feat:days_since_lwp"
+    },
+    {
+      "type": "feature",
+      "name": "actual_man_days_180d",
+      "id": "feat:actual_man_days_180d"
+    },
+    {
+      "type": "feature",
+      "name": "employee_hrs_30d_vs_manager_avg_hrs",
+      "id": "feat:employee_hrs_30d_vs_manager_avg_hrs"
+    },
+    {
+      "type": "agent",
+      "cluster_type": "TEMPORAL",
+      "total_predictions": 1062964,
+      "total_error": 0.0,
+      "avg_error": 0.0,
+      "prediction_count": 0,
+      "id": "agent_2"
+    },
+    {
+      "type": "feature",
+      "name": "facility_true_churn_180d",
+      "id": "feat:facility_true_churn_180d"
+    },
+    {
+      "type": "feature",
+      "name": "actual_man_days_90d",
+      "id": "feat:actual_man_days_90d"
+    },
+    {
+      "type": "agent",
+      "cluster_type": "NOISE",
+      "total_predictions": 1062963,
+      "total_error": 0.0,
+      "avg_error": 0.0,
+      "prediction_count": 0,
+      "id": "agent_3"
+    },
+    {
+      "type": "feature",
+      "name": "actual_man_days_7d",
+      "id": "feat:actual_man_days_7d"
+    },
+    {
+      "type": "feature",
+      "name": "co_woff_cnt_180d",
+      "id": "feat:co_woff_cnt_180d"
+    },
+    {
+      "type": "feature",
+      "name": "lh_b2c_mix_shipments_avg_count",
+      "id": "feat:lh_b2c_mix_shipments_avg_count"
+    },
+    {
+      "type": "agent",
+      "cluster_type": "NOISE",
+      "total_predictions": 1062963,
+      "total_error": 0.0,
+      "avg_error": 0.0,
+      "prediction_count": 0,
+      "id": "agent_4"
+    },
+    {
+      "type": "agent",
+      "cluster_type": "NOISE",
+      "total_predictions": 1062963,
+      "total_error": 0.0,
+      "avg_error": 0.0,
+      "prediction_count": 0,
+      "id": "agent_5"
+    },
+    {
+      "type": "feature",
+      "name": "lwp_cnt_7d",
+      "id": "feat:lwp_cnt_7d"
+    },
+    {
+      "type": "feature",
+      "name": "days_since_leave",
+      "id": "feat:days_since_leave"
+    },
+    {
+      "type": "agent",
+      "cluster_type": "NOISE",
+      "total_predictions": 1062963,
+      "total_error": 0.0,
+      "avg_error": 0.0,
+      "prediction_count": 0,
+      "id": "agent_6"
+    },
+    {
+      "type": "feature",
+      "name": "tenure_months",
+      "id": "feat:tenure_months"
+    },
+    {
+      "type": "feature",
+      "name": "manager_exits_30d_cnt",
+      "id": "feat:manager_exits_30d_cnt"
+    },
+    {
+      "type": "feature",
+      "name": "att_volatility_7d",
+      "id": "feat:att_volatility_7d"
+    }
+  ],
+  "links": [
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 10409.062210083008,
+      "last_value": 24.0,
+      "source": "agent_1",
+      "target": "feat:days_since_lwp"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 3846.7986786784604,
+      "last_value": 140.0,
+      "source": "agent_1",
+      "target": "feat:actual_man_days_180d"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 1176.3299560546875,
+      "last_value": 0.7334038949374406,
+      "source": "agent_1",
+      "target": "feat:employee_hrs_30d_vs_manager_avg_hrs"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 2833.2043777406216,
+      "last_value": 69.0,
+      "source": "agent_1",
+      "target": "feat:actual_man_days_90d"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 23,
+      "source": "agent_1",
+      "target": "agent_2"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 1,
+      "source": "agent_1",
+      "target": "agent_3"
+    },
+    {
+      "relation": "AGREES_WITH",
+      "count": 2,
+      "source": "agent_1",
+      "target": "agent_5"
+    },
+    {
+      "relation": "AGREES_WITH",
+      "count": 1,
+      "source": "agent_1",
+      "target": "agent_6"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 1,
+      "source": "agent_1",
+      "target": "agent_4"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 10693.567576157395,
+      "last_value": 4.0,
+      "source": "agent_2",
+      "target": "feat:days_since_lwp"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 1793.1637621035334,
+      "last_value": 0.287292817679558,
+      "source": "agent_2",
+      "target": "feat:facility_true_churn_180d"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 4803.946929931641,
+      "last_value": 69.0,
+      "source": "agent_2",
+      "target": "feat:actual_man_days_90d"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 7652.074020385742,
+      "last_value": 6.0,
+      "source": "agent_2",
+      "target": "feat:actual_man_days_7d"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 1333.3770141601562,
+      "last_value": 6.0,
+      "source": "agent_2",
+      "target": "feat:days_since_leave"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 2165.602035522461,
+      "last_value": 140.0,
+      "source": "agent_2",
+      "target": "feat:actual_man_days_180d"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 7,
+      "source": "agent_2",
+      "target": "agent_6"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 3,
+      "source": "agent_2",
+      "target": "agent_3"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 5,
+      "source": "agent_2",
+      "target": "agent_4"
+    },
+    {
+      "relation": "AGREES_WITH",
+      "count": 1,
+      "source": "agent_2",
+      "target": "agent_5"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 6830.534734457731,
+      "last_value": 6.0,
+      "source": "agent_3",
+      "target": "feat:actual_man_days_7d"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 2037.6209716796875,
+      "last_value": 25.0,
+      "source": "agent_3",
+      "target": "feat:co_woff_cnt_180d"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 988.18798828125,
+      "last_value": 10526.37089201878,
+      "source": "agent_3",
+      "target": "feat:lh_b2c_mix_shipments_avg_count"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 5016.013865225017,
+      "last_value": 146.0,
+      "source": "agent_3",
+      "target": "feat:actual_man_days_180d"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 6,
+      "source": "agent_3",
+      "target": "agent_5"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 4,
+      "source": "agent_3",
+      "target": "agent_4"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 1,
+      "source": "agent_3",
+      "target": "agent_6"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 11505.847893738188,
+      "last_value": 44.0,
+      "source": "agent_4",
+      "target": "feat:days_since_lwp"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 5283.400046590716,
+      "last_value": 146.0,
+      "source": "agent_4",
+      "target": "feat:actual_man_days_180d"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 1755.4419555664062,
+      "last_value": 0.7334038949374406,
+      "source": "agent_4",
+      "target": "feat:employee_hrs_30d_vs_manager_avg_hrs"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 2195.5715103149414,
+      "last_value": 1.7072365372057556,
+      "source": "agent_4",
+      "target": "feat:att_volatility_7d"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 2205.901550140232,
+      "last_value": 10.553413092150036,
+      "source": "agent_4",
+      "target": "feat:tenure_months"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 7,
+      "source": "agent_4",
+      "target": "agent_6"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 1,
+      "source": "agent_4",
+      "target": "agent_5"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 8089.105072021484,
+      "last_value": 0.0,
+      "source": "agent_5",
+      "target": "feat:lwp_cnt_7d"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 1485.59197530034,
+      "last_value": 0.287292817679558,
+      "source": "agent_5",
+      "target": "feat:facility_true_churn_180d"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 2455.7329711914062,
+      "last_value": 6.0,
+      "source": "agent_5",
+      "target": "feat:days_since_leave"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 3693.7858882546425,
+      "last_value": 73.0,
+      "source": "agent_5",
+      "target": "feat:actual_man_days_90d"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 2913.0557082616724,
+      "last_value": 10.553413092150036,
+      "source": "agent_5",
+      "target": "feat:tenure_months"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 7,
+      "source": "agent_5",
+      "target": "agent_6"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 7123.4801025390625,
+      "last_value": 0.0,
+      "source": "agent_6",
+      "target": "feat:lwp_cnt_7d"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 3583.126376272179,
+      "last_value": 10.553413092150036,
+      "source": "agent_6",
+      "target": "feat:tenure_months"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 912.4530029296875,
+      "last_value": 3.0,
+      "source": "agent_6",
+      "target": "feat:manager_exits_30d_cnt"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 3161.3760851132683,
+      "last_value": 73.0,
+      "source": "agent_6",
+      "target": "feat:actual_man_days_90d"
+    }
+  ],
+  "_episode_count": 6377780
+}

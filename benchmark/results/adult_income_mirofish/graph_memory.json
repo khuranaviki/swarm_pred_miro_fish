@@ -1,0 +1,443 @@
+{
+  "directed": true,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "type": "agent",
+      "cluster_type": "DEMAND",
+      "total_predictions": 136714,
+      "total_error": 0.0,
+      "avg_error": 0.0,
+      "prediction_count": 0,
+      "id": "agent_1"
+    },
+    {
+      "type": "context",
+      "bucket_label": "low.stable.weekday",
+      "episode_count": 820280,
+      "id": "ctx:low.stable.weekday"
+    },
+    {
+      "type": "feature",
+      "name": "relationship",
+      "id": "feat:relationship"
+    },
+    {
+      "type": "feature",
+      "name": "sex",
+      "id": "feat:sex"
+    },
+    {
+      "type": "agent",
+      "cluster_type": "EXTERNAL",
+      "total_predictions": 136714,
+      "total_error": 0.0,
+      "avg_error": 0.0,
+      "prediction_count": 0,
+      "id": "agent_2"
+    },
+    {
+      "type": "feature",
+      "name": "age",
+      "id": "feat:age"
+    },
+    {
+      "type": "agent",
+      "cluster_type": "EXTERNAL",
+      "total_predictions": 136714,
+      "total_error": 0.0,
+      "avg_error": 0.0,
+      "prediction_count": 0,
+      "id": "agent_3"
+    },
+    {
+      "type": "feature",
+      "name": "workclass",
+      "id": "feat:workclass"
+    },
+    {
+      "type": "agent",
+      "cluster_type": "EXTERNAL",
+      "total_predictions": 136714,
+      "total_error": 0.0,
+      "avg_error": 0.0,
+      "prediction_count": 0,
+      "id": "agent_4"
+    },
+    {
+      "type": "feature",
+      "name": "fnlwgt",
+      "id": "feat:fnlwgt"
+    },
+    {
+      "type": "agent",
+      "cluster_type": "EXTERNAL",
+      "total_predictions": 136712,
+      "total_error": 0.0,
+      "avg_error": 0.0,
+      "prediction_count": 0,
+      "id": "agent_5"
+    },
+    {
+      "type": "feature",
+      "name": "education",
+      "id": "feat:education"
+    },
+    {
+      "type": "agent",
+      "cluster_type": "EXTERNAL",
+      "total_predictions": 136712,
+      "total_error": 0.0,
+      "avg_error": 0.0,
+      "prediction_count": 0,
+      "id": "agent_6"
+    },
+    {
+      "type": "feature",
+      "name": "education-num",
+      "id": "feat:education-num"
+    },
+    {
+      "type": "feature",
+      "name": "marital-status",
+      "id": "feat:marital-status"
+    },
+    {
+      "type": "feature",
+      "name": "capital-gain",
+      "id": "feat:capital-gain"
+    }
+  ],
+  "links": [
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 17900.628252625465,
+      "last_value": 0.0,
+      "source": "agent_1",
+      "target": "feat:relationship"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 222.5152376294136,
+      "last_value": 1.0,
+      "source": "agent_1",
+      "target": "feat:sex"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 7038.761567595604,
+      "last_value": 9.0,
+      "source": "agent_1",
+      "target": "feat:education-num"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 6825.627400391022,
+      "last_value": 72.0,
+      "source": "agent_1",
+      "target": "feat:age"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 16708.372071027756,
+      "last_value": 2.0,
+      "source": "agent_1",
+      "target": "feat:marital-status"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 5448.982706069946,
+      "last_value": 0.0,
+      "source": "agent_1",
+      "target": "feat:capital-gain"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 14,
+      "source": "agent_1",
+      "target": "agent_6"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 5,
+      "source": "agent_1",
+      "target": "agent_2"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 4,
+      "source": "agent_1",
+      "target": "agent_3"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 1,
+      "source": "agent_1",
+      "target": "agent_4"
+    },
+    {
+      "relation": "AGREES_WITH",
+      "count": 1,
+      "source": "agent_1",
+      "target": "agent_5"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 5835.323402719401,
+      "last_value": 72.0,
+      "source": "agent_2",
+      "target": "feat:age"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 5353.912133514881,
+      "last_value": 0.0,
+      "source": "agent_2",
+      "target": "feat:relationship"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 8387.231784826843,
+      "last_value": 9.0,
+      "source": "agent_2",
+      "target": "feat:education-num"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 5916.51743221283,
+      "last_value": 0.0,
+      "source": "agent_2",
+      "target": "feat:capital-gain"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 4354.874818563461,
+      "last_value": 9.0,
+      "source": "agent_2",
+      "target": "feat:education"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 12407.134530364536,
+      "last_value": 2.0,
+      "source": "agent_2",
+      "target": "feat:marital-status"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 50,
+      "source": "agent_2",
+      "target": "agent_6"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 49,
+      "source": "agent_2",
+      "target": "agent_3"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 44,
+      "source": "agent_2",
+      "target": "agent_5"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 16,
+      "source": "agent_2",
+      "target": "agent_4"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 113.34720230102539,
+      "last_value": -1.0,
+      "source": "agent_3",
+      "target": "feat:workclass"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 9104.21224308014,
+      "last_value": 2.0,
+      "source": "agent_3",
+      "target": "feat:marital-status"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 7529.44836801647,
+      "last_value": 9.0,
+      "source": "agent_3",
+      "target": "feat:education-num"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 8502.035730051663,
+      "last_value": 31.0,
+      "source": "agent_3",
+      "target": "feat:age"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 10824.56560909748,
+      "last_value": 0.0,
+      "source": "agent_3",
+      "target": "feat:relationship"
+    },
+    {
+      "relation": "AGREES_WITH",
+      "count": 18,
+      "source": "agent_3",
+      "target": "agent_6"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 5,
+      "source": "agent_3",
+      "target": "agent_5"
+    },
+    {
+      "relation": "AGREES_WITH",
+      "count": 1,
+      "source": "agent_3",
+      "target": "agent_4"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 57.41867619752884,
+      "last_value": 129912.0,
+      "source": "agent_4",
+      "target": "feat:fnlwgt"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 14505.915562490103,
+      "last_value": 31.0,
+      "source": "agent_4",
+      "target": "feat:age"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 6011.114166259766,
+      "last_value": 0.0,
+      "source": "agent_4",
+      "target": "feat:capital-gain"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 5447.5494645933795,
+      "last_value": 9.0,
+      "source": "agent_4",
+      "target": "feat:education"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 11354.923337101936,
+      "last_value": 0.0,
+      "source": "agent_4",
+      "target": "feat:relationship"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 8417.916767120361,
+      "last_value": 2.0,
+      "source": "agent_4",
+      "target": "feat:marital-status"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 8112.968453375623,
+      "last_value": 9.0,
+      "source": "agent_4",
+      "target": "feat:education-num"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 9,
+      "source": "agent_4",
+      "target": "agent_5"
+    },
+    {
+      "relation": "AGREES_WITH",
+      "count": 1,
+      "source": "agent_4",
+      "target": "agent_6"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 8156.994080349803,
+      "last_value": 9.0,
+      "source": "agent_5",
+      "target": "feat:education"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 17414.14553795755,
+      "last_value": 1.0,
+      "source": "agent_5",
+      "target": "feat:relationship"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 7046.430822058521,
+      "last_value": 41.0,
+      "source": "agent_5",
+      "target": "feat:age"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 7219.719025265666,
+      "last_value": 9.0,
+      "source": "agent_5",
+      "target": "feat:education-num"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 19285.27698814869,
+      "last_value": 5.0,
+      "source": "agent_5",
+      "target": "feat:marital-status"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 5553.981008529663,
+      "last_value": 0.0,
+      "source": "agent_5",
+      "target": "feat:capital-gain"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 5,
+      "source": "agent_5",
+      "target": "agent_6"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 7647.533460173756,
+      "last_value": 9.0,
+      "source": "agent_6",
+      "target": "feat:education-num"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 12866.07824525237,
+      "last_value": 1.0,
+      "source": "agent_6",
+      "target": "feat:relationship"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 7256.920729547623,
+      "last_value": 31.0,
+      "source": "agent_6",
+      "target": "feat:age"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 6133.224933624268,
+      "last_value": 5.0,
+      "source": "agent_6",
+      "target": "feat:marital-status"
+    }
+  ],
+  "_episode_count": 820280
+}

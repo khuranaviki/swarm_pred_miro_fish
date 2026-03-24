@@ -1,0 +1,2761 @@
+{
+  "mutations": [
+    {
+      "batch_num": 1,
+      "agent_id": "agent_1",
+      "cluster_type": "NOISE",
+      "param_name": "num_leaves",
+      "old_value": 31.0,
+      "new_value": 23.0,
+      "base_r2": 0.7517313601930162,
+      "trial_r2": 0.7642538578375735,
+      "accepted": true,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 1,
+      "agent_id": "agent_2",
+      "cluster_type": "TEMPORAL",
+      "param_name": "feature_fraction",
+      "old_value": 0.8,
+      "new_value": 0.76,
+      "base_r2": 0.7559774562520791,
+      "trial_r2": 0.7609011225448433,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 1,
+      "agent_id": "agent_3",
+      "cluster_type": "NOISE",
+      "param_name": "feature_fraction",
+      "old_value": 0.8,
+      "new_value": 0.87,
+      "base_r2": 0.7291633779091875,
+      "trial_r2": 0.7464205100012083,
+      "accepted": true,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 1,
+      "agent_id": "agent_4",
+      "cluster_type": "NOISE",
+      "param_name": "feature_fraction",
+      "old_value": 0.8,
+      "new_value": 0.73,
+      "base_r2": 0.7530575843221026,
+      "trial_r2": 0.7630999066673942,
+      "accepted": true,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 1,
+      "agent_id": "agent_5",
+      "cluster_type": "NOISE",
+      "param_name": "num_leaves",
+      "old_value": 31.0,
+      "new_value": 47.0,
+      "base_r2": 0.7480442949724071,
+      "trial_r2": 0.7610707164557674,
+      "accepted": true,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 1,
+      "agent_id": "agent_6",
+      "cluster_type": "NOISE",
+      "param_name": "bagging_fraction",
+      "old_value": 0.8,
+      "new_value": 0.73,
+      "base_r2": 0.7498691908193298,
+      "trial_r2": 0.7595763587512476,
+      "accepted": true,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 2,
+      "agent_id": "agent_1",
+      "cluster_type": "NOISE",
+      "param_name": "num_leaves",
+      "old_value": 23.0,
+      "new_value": 39.0,
+      "base_r2": 0.7668012255254131,
+      "trial_r2": 0.7729825140911989,
+      "accepted": true,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 2,
+      "agent_id": "agent_2",
+      "cluster_type": "TEMPORAL",
+      "param_name": "feature_fraction",
+      "old_value": 0.8,
+      "new_value": 0.752,
+      "base_r2": 0.7714933555201462,
+      "trial_r2": 0.7760429194677838,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 2,
+      "agent_id": "agent_3",
+      "cluster_type": "NOISE",
+      "param_name": "num_leaves",
+      "old_value": 31.0,
+      "new_value": 23.0,
+      "base_r2": 0.7511135980099353,
+      "trial_r2": 0.7595595532358542,
+      "accepted": true,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 2,
+      "agent_id": "agent_4",
+      "cluster_type": "NOISE",
+      "param_name": "learning_rate",
+      "old_value": 0.05,
+      "new_value": 0.0692,
+      "base_r2": 0.7688897469001635,
+      "trial_r2": 0.7681698502517305,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 2,
+      "agent_id": "agent_5",
+      "cluster_type": "NOISE",
+      "param_name": "bagging_fraction",
+      "old_value": 0.8,
+      "new_value": 0.9,
+      "base_r2": 0.7610685164147815,
+      "trial_r2": 0.7625515114798733,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 2,
+      "agent_id": "agent_6",
+      "cluster_type": "NOISE",
+      "param_name": "learning_rate",
+      "old_value": 0.05,
+      "new_value": 0.0651,
+      "base_r2": 0.7564977129577785,
+      "trial_r2": 0.7610685248927813,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 3,
+      "agent_id": "agent_1",
+      "cluster_type": "NOISE",
+      "param_name": "bagging_fraction",
+      "old_value": 0.8,
+      "new_value": 0.79,
+      "base_r2": 0.7730717662356327,
+      "trial_r2": 0.7747736039133363,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 3,
+      "agent_id": "agent_2",
+      "cluster_type": "TEMPORAL",
+      "param_name": "feature_fraction",
+      "old_value": 0.8,
+      "new_value": 0.7424,
+      "base_r2": 0.7787696434834853,
+      "trial_r2": 0.7828411308946559,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 3,
+      "agent_id": "agent_3",
+      "cluster_type": "NOISE",
+      "param_name": "bagging_fraction",
+      "old_value": 0.8,
+      "new_value": 0.88,
+      "base_r2": 0.7603265027839887,
+      "trial_r2": 0.7679915875858614,
+      "accepted": true,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 3,
+      "agent_id": "agent_4",
+      "cluster_type": "NOISE",
+      "param_name": "learning_rate",
+      "old_value": 0.05,
+      "new_value": 0.0612,
+      "base_r2": 0.7759901460376185,
+      "trial_r2": 0.7797201290134556,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 3,
+      "agent_id": "agent_5",
+      "cluster_type": "NOISE",
+      "param_name": "bagging_fraction",
+      "old_value": 0.8,
+      "new_value": 0.92,
+      "base_r2": 0.7686268695558311,
+      "trial_r2": 0.7712497613866914,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 3,
+      "agent_id": "agent_6",
+      "cluster_type": "NOISE",
+      "param_name": "learning_rate",
+      "old_value": 0.05,
+      "new_value": 0.0681,
+      "base_r2": 0.7676528808905101,
+      "trial_r2": 0.7708116649784709,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 4,
+      "agent_id": "agent_1",
+      "cluster_type": "NOISE",
+      "param_name": "bagging_fraction",
+      "old_value": 0.8,
+      "new_value": 0.788,
+      "base_r2": 0.7787968303098128,
+      "trial_r2": 0.782139830739105,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 4,
+      "agent_id": "agent_2",
+      "cluster_type": "TEMPORAL",
+      "param_name": "algorithm",
+      "old_value": 0.0,
+      "new_value": 2.0,
+      "base_r2": 0.7795182381617363,
+      "trial_r2": 0.7797330961143731,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "algorithm"
+    },
+    {
+      "batch_num": 4,
+      "agent_id": "agent_3",
+      "cluster_type": "NOISE",
+      "param_name": "transform:sqrt:falling_behind_peers",
+      "old_value": 0.0,
+      "new_value": 1.0,
+      "base_r2": 0.7679035032859203,
+      "trial_r2": 0.7711115403145683,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "transform"
+    },
+    {
+      "batch_num": 4,
+      "agent_id": "agent_4",
+      "cluster_type": "NOISE",
+      "param_name": "learning_rate",
+      "old_value": 0.05,
+      "new_value": 0.0634,
+      "base_r2": 0.7845336215774186,
+      "trial_r2": 0.7876255312018036,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 4,
+      "agent_id": "agent_5",
+      "cluster_type": "NOISE",
+      "param_name": "bagging_fraction",
+      "old_value": 0.8,
+      "new_value": 0.944,
+      "base_r2": 0.7751747722732912,
+      "trial_r2": 0.7800241479720268,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 4,
+      "agent_id": "agent_6",
+      "cluster_type": "NOISE",
+      "param_name": "transform:reciprocal:tenure_pay_mismatch",
+      "old_value": 0.0,
+      "new_value": 1.0,
+      "base_r2": 0.7702588273189779,
+      "trial_r2": 0.7714872746746847,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "transform"
+    },
+    {
+      "batch_num": 5,
+      "agent_id": "agent_1",
+      "cluster_type": "NOISE",
+      "param_name": "bagging_fraction",
+      "old_value": 0.8,
+      "new_value": 0.7856,
+      "base_r2": 0.7825728424668579,
+      "trial_r2": 0.7846222187963566,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 5,
+      "agent_id": "agent_2",
+      "cluster_type": "TEMPORAL",
+      "param_name": "feature_fraction",
+      "old_value": 0.8,
+      "new_value": 0.7309,
+      "base_r2": 0.7846436215072208,
+      "trial_r2": 0.7872941431399059,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 5,
+      "agent_id": "agent_3",
+      "cluster_type": "NOISE",
+      "param_name": "feature_fraction",
+      "old_value": 0.87,
+      "new_value": 0.86,
+      "base_r2": 0.772499537270763,
+      "trial_r2": 0.7750221364817595,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 5,
+      "agent_id": "agent_4",
+      "cluster_type": "NOISE",
+      "param_name": "learning_rate",
+      "old_value": 0.05,
+      "new_value": 0.0661,
+      "base_r2": 0.7885027032272388,
+      "trial_r2": 0.78676230336678,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 5,
+      "agent_id": "agent_6",
+      "cluster_type": "NOISE",
+      "param_name": "learning_rate",
+      "old_value": 0.05,
+      "new_value": 0.0717,
+      "base_r2": 0.7751848822882271,
+      "trial_r2": 0.7777608717038851,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 6,
+      "agent_id": "agent_1",
+      "cluster_type": "NOISE",
+      "param_name": "bagging_fraction",
+      "old_value": 0.8,
+      "new_value": 0.7827,
+      "base_r2": 0.7857580524806509,
+      "trial_r2": 0.7870341652715553,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 6,
+      "agent_id": "agent_2",
+      "cluster_type": "TEMPORAL",
+      "param_name": "feature_fraction",
+      "old_value": 0.8,
+      "new_value": 0.7171,
+      "base_r2": 0.785742578011249,
+      "trial_r2": 0.7875709710331498,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 6,
+      "agent_id": "agent_3",
+      "cluster_type": "NOISE",
+      "param_name": "feature_fraction",
+      "old_value": 0.87,
+      "new_value": 0.858,
+      "base_r2": 0.775633039962884,
+      "trial_r2": 0.7757112897828876,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 6,
+      "agent_id": "agent_4",
+      "cluster_type": "NOISE",
+      "param_name": "learning_rate",
+      "old_value": 0.05,
+      "new_value": 0.0661,
+      "base_r2": 0.790275378833493,
+      "trial_r2": 0.7906228263467887,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 6,
+      "agent_id": "agent_5",
+      "cluster_type": "NOISE",
+      "param_name": "bagging_fraction",
+      "old_value": 0.8,
+      "new_value": 0.9728,
+      "base_r2": 0.7779972362228855,
+      "trial_r2": 0.7785179549795821,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 7,
+      "agent_id": "agent_1",
+      "cluster_type": "NOISE",
+      "param_name": "bagging_fraction",
+      "old_value": 0.8,
+      "new_value": 0.7792,
+      "base_r2": 0.7860580189552479,
+      "trial_r2": 0.7862096204307862,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 7,
+      "agent_id": "agent_2",
+      "cluster_type": "TEMPORAL",
+      "param_name": "feature_fraction",
+      "old_value": 0.8,
+      "new_value": 0.7005,
+      "base_r2": 0.7871661868062177,
+      "trial_r2": 0.7873316837236678,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 7,
+      "agent_id": "agent_3",
+      "cluster_type": "NOISE",
+      "param_name": "transform:sqrt:stopped_weekend_work",
+      "old_value": 0.0,
+      "new_value": 1.0,
+      "base_r2": 0.7766002843792478,
+      "trial_r2": 0.7745942412269742,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "transform"
+    },
+    {
+      "batch_num": 7,
+      "agent_id": "agent_5",
+      "cluster_type": "NOISE",
+      "param_name": "bagging_fraction",
+      "old_value": 0.8,
+      "new_value": 1.0,
+      "base_r2": 0.7798099703788856,
+      "trial_r2": 0.7795316524771514,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 8,
+      "agent_id": "agent_1",
+      "cluster_type": "NOISE",
+      "param_name": "transform:log1p:centre_avg_attendance",
+      "old_value": 0.0,
+      "new_value": 1.0,
+      "base_r2": 0.7876936201388716,
+      "trial_r2": 0.7882769680006708,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "transform"
+    },
+    {
+      "batch_num": 8,
+      "agent_id": "agent_2",
+      "cluster_type": "TEMPORAL",
+      "param_name": "feature_fraction",
+      "old_value": 0.8,
+      "new_value": 0.6806,
+      "base_r2": 0.789543028003139,
+      "trial_r2": 0.7902842743749365,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 8,
+      "agent_id": "agent_3",
+      "cluster_type": "NOISE",
+      "param_name": "algorithm",
+      "old_value": 0.0,
+      "new_value": 3.0,
+      "base_r2": 0.7794728342330243,
+      "trial_r2": 0.7743015022473312,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "algorithm"
+    },
+    {
+      "batch_num": 8,
+      "agent_id": "agent_4",
+      "cluster_type": "NOISE",
+      "param_name": "learning_rate",
+      "old_value": 0.05,
+      "new_value": 0.0693,
+      "base_r2": 0.7913767473285058,
+      "trial_r2": 0.7916660442401706,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 9,
+      "agent_id": "agent_1",
+      "cluster_type": "NOISE",
+      "param_name": "bagging_fraction",
+      "old_value": 0.8,
+      "new_value": 0.775,
+      "base_r2": 0.7889748769562435,
+      "trial_r2": 0.7890069810225396,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 9,
+      "agent_id": "agent_2",
+      "cluster_type": "TEMPORAL",
+      "param_name": "feature_fraction",
+      "old_value": 0.8,
+      "new_value": 0.6567,
+      "base_r2": 0.790463921074297,
+      "trial_r2": 0.7903694019723966,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 9,
+      "agent_id": "agent_4",
+      "cluster_type": "NOISE",
+      "param_name": "learning_rate",
+      "old_value": 0.05,
+      "new_value": 0.0732,
+      "base_r2": 0.7928415019767134,
+      "trial_r2": 0.7927389393723642,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 9,
+      "agent_id": "agent_6",
+      "cluster_type": "NOISE",
+      "param_name": "learning_rate",
+      "old_value": 0.05,
+      "new_value": 0.076,
+      "base_r2": 0.7831163182949101,
+      "trial_r2": 0.7814938876842028,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 10,
+      "agent_id": "agent_1",
+      "cluster_type": "NOISE",
+      "param_name": "bagging_fraction",
+      "old_value": 0.8,
+      "new_value": 0.77,
+      "base_r2": 0.7914920905177742,
+      "trial_r2": 0.7925647037564695,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 10,
+      "agent_id": "agent_5",
+      "cluster_type": "NOISE",
+      "param_name": "bagging_fraction",
+      "old_value": 0.8,
+      "new_value": 1.0,
+      "base_r2": 0.7818564090814029,
+      "trial_r2": 0.7836332389076307,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 10,
+      "agent_id": "agent_6",
+      "cluster_type": "NOISE",
+      "param_name": "learning_rate",
+      "old_value": 0.05,
+      "new_value": 0.076,
+      "base_r2": 0.7853260920248912,
+      "trial_r2": 0.7874022270417202,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 11,
+      "agent_id": "agent_1",
+      "cluster_type": "NOISE",
+      "param_name": "bagging_fraction",
+      "old_value": 0.8,
+      "new_value": 0.764,
+      "base_r2": 0.792172770057956,
+      "trial_r2": 0.7931471063212747,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 11,
+      "agent_id": "agent_2",
+      "cluster_type": "TEMPORAL",
+      "param_name": "feature_fraction",
+      "old_value": 0.8,
+      "new_value": 0.6567,
+      "base_r2": 0.7927369046523771,
+      "trial_r2": 0.7943648480825495,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 11,
+      "agent_id": "agent_3",
+      "cluster_type": "NOISE",
+      "param_name": "feature_fraction",
+      "old_value": 0.87,
+      "new_value": 0.8556,
+      "base_r2": 0.7835653004550618,
+      "trial_r2": 0.7842407342327767,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 11,
+      "agent_id": "agent_6",
+      "cluster_type": "NOISE",
+      "param_name": "learning_rate",
+      "old_value": 0.05,
+      "new_value": 0.0812,
+      "base_r2": 0.7864067106150358,
+      "trial_r2": 0.7867884897891138,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 12,
+      "agent_id": "agent_2",
+      "cluster_type": "TEMPORAL",
+      "param_name": "feature_set:20feats",
+      "old_value": 20.0,
+      "new_value": 20.0,
+      "base_r2": 0.7939846225019616,
+      "trial_r2": 0.8042196031570309,
+      "accepted": true,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "feature_set"
+    },
+    {
+      "batch_num": 12,
+      "agent_id": "agent_5",
+      "cluster_type": "NOISE",
+      "param_name": "algorithm",
+      "old_value": 0.0,
+      "new_value": 1.0,
+      "base_r2": 0.7840801206432957,
+      "trial_r2": 0.7858835311188548,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "algorithm"
+    },
+    {
+      "batch_num": 13,
+      "agent_id": "agent_1",
+      "cluster_type": "NOISE",
+      "param_name": "bagging_fraction",
+      "old_value": 0.8,
+      "new_value": 0.7568,
+      "base_r2": 0.7942490322447842,
+      "trial_r2": 0.7953537325937758,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 13,
+      "agent_id": "agent_5",
+      "cluster_type": "NOISE",
+      "param_name": "bagging_fraction",
+      "old_value": 0.8,
+      "new_value": 1.0,
+      "base_r2": 0.7850824660989368,
+      "trial_r2": 0.7863467965894161,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 14,
+      "agent_id": "agent_1",
+      "cluster_type": "NOISE",
+      "param_name": "bagging_fraction",
+      "old_value": 0.8,
+      "new_value": 0.7482,
+      "base_r2": 0.7943813589874447,
+      "trial_r2": 0.7945687672957558,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 14,
+      "agent_id": "agent_2",
+      "cluster_type": "TEMPORAL",
+      "param_name": "feature_fraction",
+      "old_value": 0.8,
+      "new_value": 0.628,
+      "base_r2": 0.7628041770732703,
+      "trial_r2": 0.7687021393588536,
+      "accepted": true,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 14,
+      "agent_id": "agent_3",
+      "cluster_type": "NOISE",
+      "param_name": "algorithm",
+      "old_value": 0.0,
+      "new_value": 2.0,
+      "base_r2": 0.7867631299717747,
+      "trial_r2": 0.7722423507838945,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "algorithm"
+    },
+    {
+      "batch_num": 15,
+      "agent_id": "agent_1",
+      "cluster_type": "NOISE",
+      "param_name": "bagging_fraction",
+      "old_value": 0.8,
+      "new_value": 0.7378,
+      "base_r2": 0.7959457916005198,
+      "trial_r2": 0.7972947833984618,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 15,
+      "agent_id": "agent_2",
+      "cluster_type": "TEMPORAL",
+      "param_name": "feature_fraction",
+      "old_value": 0.628,
+      "new_value": 0.5,
+      "base_r2": 0.7706720450363564,
+      "trial_r2": 0.7715242917419498,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 15,
+      "agent_id": "agent_3",
+      "cluster_type": "NOISE",
+      "param_name": "feature_fraction",
+      "old_value": 0.87,
+      "new_value": 0.8527,
+      "base_r2": 0.7879243107564081,
+      "trial_r2": 0.7885087946702002,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 15,
+      "agent_id": "agent_4",
+      "cluster_type": "NOISE",
+      "param_name": "feature_set:20feats",
+      "old_value": 162.0,
+      "new_value": 20.0,
+      "base_r2": 0.7987562464631904,
+      "trial_r2": 0.8034117960076556,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "feature_set"
+    },
+    {
+      "batch_num": 15,
+      "agent_id": "agent_5",
+      "cluster_type": "NOISE",
+      "param_name": "transform:clip_iqr:changed_centre_30",
+      "old_value": 0.0,
+      "new_value": 1.0,
+      "base_r2": 0.7869812964638906,
+      "trial_r2": 0.78824875533635,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "transform"
+    },
+    {
+      "batch_num": 16,
+      "agent_id": "agent_1",
+      "cluster_type": "NOISE",
+      "param_name": "bagging_fraction",
+      "old_value": 0.8,
+      "new_value": 0.7254,
+      "base_r2": 0.7959386870365649,
+      "trial_r2": 0.7957873865300249,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 16,
+      "agent_id": "agent_5",
+      "cluster_type": "NOISE",
+      "param_name": "bagging_fraction",
+      "old_value": 0.8,
+      "new_value": 1.0,
+      "base_r2": 0.7872313042043046,
+      "trial_r2": 0.7878209893710637,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced",
+      "mutation_type": "hyperparam"
+    }
+  ],
+  "coord_mutations": [
+    {
+      "batch_num": 1,
+      "param_name": "demote_window",
+      "old_value": 5.0,
+      "new_value": 4.0,
+      "base_r2": 0.023866666666666665,
+      "trial_r2": 0.023866666666666665,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced"
+    },
+    {
+      "batch_num": 2,
+      "param_name": "demote_r2_threshold",
+      "old_value": -0.8,
+      "new_value": -0.3,
+      "base_r2": 0.022750000000000003,
+      "trial_r2": 0.022750000000000003,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced"
+    },
+    {
+      "batch_num": 3,
+      "param_name": "restore_r2_threshold",
+      "old_value": 0.1,
+      "new_value": 0.143,
+      "base_r2": 0.008833333333333334,
+      "trial_r2": 0.008833333333333334,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced"
+    },
+    {
+      "batch_num": 4,
+      "param_name": "demote_window",
+      "old_value": 5.0,
+      "new_value": 4.0,
+      "base_r2": -0.013366666666666667,
+      "trial_r2": -0.013366666666666667,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced"
+    },
+    {
+      "batch_num": 5,
+      "param_name": "restore_window",
+      "old_value": 3.0,
+      "new_value": 4.0,
+      "base_r2": -0.03758333333333333,
+      "trial_r2": -0.03758333333333333,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced"
+    },
+    {
+      "batch_num": 6,
+      "param_name": "restore_window",
+      "old_value": 3.0,
+      "new_value": 2.0,
+      "base_r2": -0.07296666666666667,
+      "trial_r2": -0.07296666666666667,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced"
+    },
+    {
+      "batch_num": 7,
+      "param_name": "restore_window",
+      "old_value": 3.0,
+      "new_value": 4.0,
+      "base_r2": -0.11343333333333333,
+      "trial_r2": -0.11343333333333333,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced"
+    },
+    {
+      "batch_num": 8,
+      "param_name": "restore_r2_threshold",
+      "old_value": 0.1,
+      "new_value": 0.112,
+      "base_r2": -0.15576666666666666,
+      "trial_r2": -0.15576666666666666,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced"
+    },
+    {
+      "batch_num": 9,
+      "param_name": "demote_r2_threshold",
+      "old_value": -0.8,
+      "new_value": -0.3,
+      "base_r2": -0.20195,
+      "trial_r2": -0.20195,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced"
+    },
+    {
+      "batch_num": 10,
+      "param_name": "restore_r2_threshold",
+      "old_value": 0.1,
+      "new_value": 0.061,
+      "base_r2": -0.24518333333333334,
+      "trial_r2": -0.24518333333333334,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced"
+    },
+    {
+      "batch_num": 11,
+      "param_name": "restore_window",
+      "old_value": 3.0,
+      "new_value": 2.0,
+      "base_r2": -0.30116666666666664,
+      "trial_r2": -0.30116666666666664,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced"
+    },
+    {
+      "batch_num": 12,
+      "param_name": "restore_r2_threshold",
+      "old_value": 0.1,
+      "new_value": 0.072,
+      "base_r2": -0.31385,
+      "trial_r2": -0.31385,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced"
+    },
+    {
+      "batch_num": 13,
+      "param_name": "restore_r2_threshold",
+      "old_value": 0.1,
+      "new_value": 0.057,
+      "base_r2": -0.3426666666666667,
+      "trial_r2": -0.3426666666666667,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced"
+    },
+    {
+      "batch_num": 14,
+      "param_name": "restore_r2_threshold",
+      "old_value": 0.1,
+      "new_value": 0.129,
+      "base_r2": -0.38901666666666673,
+      "trial_r2": -0.38901666666666673,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced"
+    },
+    {
+      "batch_num": 15,
+      "param_name": "restore_window",
+      "old_value": 3.0,
+      "new_value": 2.0,
+      "base_r2": -0.43038333333333334,
+      "trial_r2": -0.43038333333333334,
+      "accepted": false,
+      "regime": "volatile.early.imbalanced"
+    }
+  ],
+  "near_misses": [
+    {
+      "batch_num": 8,
+      "agent_id": "agent_4",
+      "cluster_type": "NOISE",
+      "param_name": "learning_rate",
+      "old_value": 0.05,
+      "new_value": 0.0693,
+      "delta_r2": 0.00028929691166479365,
+      "regime": "volatile.early.imbalanced",
+      "retry_count": 1
+    },
+    {
+      "batch_num": 11,
+      "agent_id": "agent_6",
+      "cluster_type": "NOISE",
+      "param_name": "learning_rate",
+      "old_value": 0.05,
+      "new_value": 0.0812,
+      "delta_r2": 0.00038177917407800077,
+      "regime": "volatile.early.imbalanced",
+      "retry_count": 0
+    },
+    {
+      "batch_num": 15,
+      "agent_id": "agent_1",
+      "cluster_type": "NOISE",
+      "param_name": "bagging_fraction",
+      "old_value": 0.8,
+      "new_value": 0.7378,
+      "delta_r2": 0.0013489917979420118,
+      "regime": "volatile.early.imbalanced",
+      "retry_count": 1
+    },
+    {
+      "batch_num": 15,
+      "agent_id": "agent_2",
+      "cluster_type": "TEMPORAL",
+      "param_name": "feature_fraction",
+      "old_value": 0.628,
+      "new_value": 0.5,
+      "delta_r2": 0.0008522467055933625,
+      "regime": "volatile.early.imbalanced",
+      "retry_count": 0
+    },
+    {
+      "batch_num": 15,
+      "agent_id": "agent_3",
+      "cluster_type": "NOISE",
+      "param_name": "feature_fraction",
+      "old_value": 0.87,
+      "new_value": 0.8527,
+      "delta_r2": 0.0005844839137920665,
+      "regime": "volatile.early.imbalanced",
+      "retry_count": 0
+    },
+    {
+      "batch_num": 16,
+      "agent_id": "agent_5",
+      "cluster_type": "NOISE",
+      "param_name": "bagging_fraction",
+      "old_value": 0.8,
+      "new_value": 1.0,
+      "delta_r2": 0.0005896851667590575,
+      "regime": "volatile.early.imbalanced",
+      "retry_count": 0
+    }
+  ],
+  "mutation_directives": {
+    "AGENT": "bagging_fraction",
+    "AGENT_1": "num_leaves",
+    "AGENT_3": "feature_fraction",
+    "AGENT_5": "num_leaves",
+    "AGENT_6": "bagging_fraction",
+    "HYPERPARAM": "bagging_fraction",
+    "TEMPORAL": "feature_set"
+  },
+  "feature_directives": {},
+  "playbook": [
+    "The accepted mutations primarily involved hyperparameter adjustments that enhanced model performance in the volatile and imbalanced data regime. For instance, changes to `feature_fraction` in agents 3 and 4 improved R\u00b2, indicating that optimizing the proportion of features used in training can help mitigate overfitting and enhance generalization. Additionally, the adjustments to `num_leaves` in agents 1 and 5 suggest that fine-tuning tree complexity can lead to better predictive accuracy. However, no coordinator threshold mutations or derived features were accepted, indicating that the ensemble's overall performance remains stable without further adjustments.\n\nDIRECTIVE: AGENT:feature_fraction, AGENT:num_leaves, AGENT:bagging_fraction",
+    "The accepted mutations primarily involved hyperparameter adjustments that enhanced model performance in the volatile, early, and imbalanced data regime. Specifically, changes to `feature_fraction` in agents 3 and 4, as well as `num_leaves` adjustments in agents 1 and 5, contributed to improved R\u00b2 values, likely by optimizing the model's complexity and feature utilization. No algorithm switches or derived features were accepted, and there were no successful coordinator threshold mutations, indicating that the current ensemble structure remains effective.\n\nDIRECTIVE: AGENT_1:num_leaves, AGENT_3:feature_fraction, AGENT_5:num_leaves, AGENT_6:bagging_fraction",
+    "The accepted mutations primarily involved hyperparameter adjustments, specifically changes to `num_leaves` and `feature_fraction`, which enhanced model complexity and feature selection, leading to improved predictive performance (\u0394R\u00b2). The successful mutations indicate that fine-tuning these hyperparameters can help agents adapt better to the volatile and imbalanced data regime. No algorithm switches or derived features were accepted, and there were no improvements in ensemble R\u00b2 from coordinator threshold mutations, suggesting that the current ensemble strategy remains effective without further adjustments.\n\nDIRECTIVE: AGENT:feature_fraction, AGENT:num_leaves, AGENT:bagging_fraction",
+    "The accepted mutations primarily involved hyperparameter adjustments that enhanced model performance in the volatile, early, and imbalanced data regime. For instance, agent 6's reduction in bagging_fraction improved its ability to generalize by allowing more data points to influence the model, while agent 1 and agent 3's changes to num_leaves optimized their tree structures for better fitting. Notably, agent 2's feature set mutation maintained its performance while ensuring a consistent feature representation, which is crucial in a volatile environment. There were no accepted coordinator threshold mutations or derived features, indicating that the current ensemble structure remains effective without further adjustments.\n\nDIRECTIVE: HYPERPARAM:num_leaves, HYPERPARAM:bagging_fraction, TEMPORAL:feature_set",
+    "The accepted mutations improved performance primarily through strategic hyperparameter adjustments and feature set enhancements. The changes in agent_2's feature set and feature_fraction allowed for better model fitting to the volatile and imbalanced data, leading to incremental increases in R\u00b2. No algorithm switches or derived features were accepted, indicating that the current algorithms and feature engineering approaches are still relevant, but there is potential for further refinement in hyperparameters.\n\nDIRECTIVE: TEMPORAL:feature_fraction, TEMPORAL:feature_set"
+  ],
+  "type_counts": {
+    "hyperparam": {
+      "attempts": 56,
+      "accepted": 9
+    },
+    "transform": {
+      "attempts": 5,
+      "accepted": 0
+    },
+    "algorithm": {
+      "attempts": 4,
+      "accepted": 0
+    },
+    "derived_feature": {
+      "attempts": 0,
+      "accepted": 0
+    },
+    "feature_set": {
+      "attempts": 2,
+      "accepted": 1
+    }
+  },
+  "accepted_derived_features": [],
+  "feature_memory": {
+    "is_rejoin": {
+      "name": "is_rejoin",
+      "usage_count": 75,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "days_absent_gap": {
+      "name": "days_absent_gap",
+      "usage_count": 64,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "gender": {
+      "name": "gender",
+      "usage_count": 44,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "age_years": {
+      "name": "age_years",
+      "usage_count": 59,
+      "importance_ewma": 0.00149961026032597,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "tenure_months": {
+      "name": "tenure_months",
+      "usage_count": 79,
+      "importance_ewma": 0.055998450338737876,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "is_city_migrant": {
+      "name": "is_city_migrant",
+      "usage_count": 60,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "is_migrant": {
+      "name": "is_migrant",
+      "usage_count": 75,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "distance_km": {
+      "name": "distance_km",
+      "usage_count": 75,
+      "importance_ewma": 0.0129744191836217,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "centre_name": {
+      "name": "centre_name",
+      "usage_count": 60,
+      "importance_ewma": 0.011634207243350361,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "centre_city": {
+      "name": "centre_city",
+      "usage_count": 75,
+      "importance_ewma": 0.006271168281365365,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "centre_state": {
+      "name": "centre_state",
+      "usage_count": 59,
+      "importance_ewma": 0.001741920776554885,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "district": {
+      "name": "district",
+      "usage_count": 79,
+      "importance_ewma": 0.00631690462138476,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "personal_state": {
+      "name": "personal_state",
+      "usage_count": 60,
+      "importance_ewma": 0.0015930487655954658,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "agency_name": {
+      "name": "agency_name",
+      "usage_count": 63,
+      "importance_ewma": 0.005459689724931661,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "Designation": {
+      "name": "Designation",
+      "usage_count": 64,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "department": {
+      "name": "department",
+      "usage_count": 75,
+      "importance_ewma": 0.0005205661513229295,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "centre_type": {
+      "name": "centre_type",
+      "usage_count": 64,
+      "importance_ewma": 0.0043142781521159895,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "centre_size": {
+      "name": "centre_size",
+      "usage_count": 91,
+      "importance_ewma": 0.006528590910943093,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "centre_avg_tenure": {
+      "name": "centre_avg_tenure",
+      "usage_count": 91,
+      "importance_ewma": 0.00457125921162996,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "centre_avg_attendance": {
+      "name": "centre_avg_attendance",
+      "usage_count": 91,
+      "importance_ewma": 0.006149667411240725,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "centre_historical_churn_rate": {
+      "name": "centre_historical_churn_rate",
+      "usage_count": 95,
+      "importance_ewma": 0.01915371008613066,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "centre_salary_dispersion": {
+      "name": "centre_salary_dispersion",
+      "usage_count": 59,
+      "importance_ewma": 0.006167157481383528,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "facility_active_hc": {
+      "name": "facility_active_hc",
+      "usage_count": 75,
+      "importance_ewma": 0.00029067685073176056,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "facility_exits_30d_cnt": {
+      "name": "facility_exits_30d_cnt",
+      "usage_count": 91,
+      "importance_ewma": 0.001082477787843112,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "facility_true_churn_30d": {
+      "name": "facility_true_churn_30d",
+      "usage_count": 91,
+      "importance_ewma": 0.004459742114505273,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "facility_abscond_rate_30d": {
+      "name": "facility_abscond_rate_30d",
+      "usage_count": 60,
+      "importance_ewma": 0.008859327651210672,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "facility_exits_180d_cnt": {
+      "name": "facility_exits_180d_cnt",
+      "usage_count": 75,
+      "importance_ewma": 0.0029823907463387162,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "facility_true_churn_180d": {
+      "name": "facility_true_churn_180d",
+      "usage_count": 79,
+      "importance_ewma": 0.025603653560379774,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "facility_abscond_rate_180d": {
+      "name": "facility_abscond_rate_180d",
+      "usage_count": 79,
+      "importance_ewma": 0.003259176165205078,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "facility_exits_1y_cnt": {
+      "name": "facility_exits_1y_cnt",
+      "usage_count": 59,
+      "importance_ewma": 0.005210745530847587,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "facility_true_churn_1y": {
+      "name": "facility_true_churn_1y",
+      "usage_count": 75,
+      "importance_ewma": 0.0030107010879530773,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "facility_abscond_rate_1y": {
+      "name": "facility_abscond_rate_1y",
+      "usage_count": 79,
+      "importance_ewma": 0.007108894661309163,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "manager_active_hc": {
+      "name": "manager_active_hc",
+      "usage_count": 75,
+      "importance_ewma": 0.002279609592060629,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "manager_exits_30d_cnt": {
+      "name": "manager_exits_30d_cnt",
+      "usage_count": 95,
+      "importance_ewma": 0.0029094111369536474,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "manager_true_churn_30d": {
+      "name": "manager_true_churn_30d",
+      "usage_count": 79,
+      "importance_ewma": 0.009580473565252505,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "manager_abscond_rate_30d": {
+      "name": "manager_abscond_rate_30d",
+      "usage_count": 75,
+      "importance_ewma": 0.006294038449048705,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "manager_exits_180d_cnt": {
+      "name": "manager_exits_180d_cnt",
+      "usage_count": 59,
+      "importance_ewma": 0.011117985017595311,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "manager_true_churn_180d": {
+      "name": "manager_true_churn_180d",
+      "usage_count": 59,
+      "importance_ewma": 0.0035107300919806576,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "manager_abscond_rate_180d": {
+      "name": "manager_abscond_rate_180d",
+      "usage_count": 28,
+      "importance_ewma": 0.0032078402699070086,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "manager_exits_1y_cnt": {
+      "name": "manager_exits_1y_cnt",
+      "usage_count": 76,
+      "importance_ewma": 0.00777388198890815,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "manager_true_churn_1y": {
+      "name": "manager_true_churn_1y",
+      "usage_count": 79,
+      "importance_ewma": 0.010294714495217976,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "manager_abscond_rate_1y": {
+      "name": "manager_abscond_rate_1y",
+      "usage_count": 48,
+      "importance_ewma": 0.004428237844279263,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "desig_active_hc": {
+      "name": "desig_active_hc",
+      "usage_count": 75,
+      "importance_ewma": 0.0016434670338861875,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "desig_exits_30d_cnt": {
+      "name": "desig_exits_30d_cnt",
+      "usage_count": 75,
+      "importance_ewma": 0.008434909357482286,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "desig_true_churn_30d": {
+      "name": "desig_true_churn_30d",
+      "usage_count": 59,
+      "importance_ewma": 0.008829624392073054,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "desig_abscond_rate_30d": {
+      "name": "desig_abscond_rate_30d",
+      "usage_count": 63,
+      "importance_ewma": 0.005658713236733304,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "desig_exits_180d_cnt": {
+      "name": "desig_exits_180d_cnt",
+      "usage_count": 60,
+      "importance_ewma": 0.0018042435375130843,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "desig_true_churn_180d": {
+      "name": "desig_true_churn_180d",
+      "usage_count": 44,
+      "importance_ewma": 0.004052106847892644,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "desig_abscond_rate_180d": {
+      "name": "desig_abscond_rate_180d",
+      "usage_count": 91,
+      "importance_ewma": 0.0037680899970120043,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "desig_exits_1y_cnt": {
+      "name": "desig_exits_1y_cnt",
+      "usage_count": 91,
+      "importance_ewma": 0.0058837877381997935,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "desig_true_churn_1y": {
+      "name": "desig_true_churn_1y",
+      "usage_count": 63,
+      "importance_ewma": 0.01174118272874601,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "desig_abscond_rate_1y": {
+      "name": "desig_abscond_rate_1y",
+      "usage_count": 79,
+      "importance_ewma": 0.0032156576446599246,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "agency_active_hc": {
+      "name": "agency_active_hc",
+      "usage_count": 60,
+      "importance_ewma": 0.0032820179514333444,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "agency_exits_30d_cnt": {
+      "name": "agency_exits_30d_cnt",
+      "usage_count": 75,
+      "importance_ewma": 0.0022948664873198702,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "agency_true_churn_30d": {
+      "name": "agency_true_churn_30d",
+      "usage_count": 95,
+      "importance_ewma": 0.014633318016174485,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "agency_abscond_rate_30d": {
+      "name": "agency_abscond_rate_30d",
+      "usage_count": 64,
+      "importance_ewma": 0.016259775229262793,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "agency_exits_180d_cnt": {
+      "name": "agency_exits_180d_cnt",
+      "usage_count": 91,
+      "importance_ewma": 0.0023519738478405706,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "agency_true_churn_180d": {
+      "name": "agency_true_churn_180d",
+      "usage_count": 75,
+      "importance_ewma": 0.0041821255041216004,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "agency_abscond_rate_180d": {
+      "name": "agency_abscond_rate_180d",
+      "usage_count": 91,
+      "importance_ewma": 0.0051283922788123056,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "agency_exits_1y_cnt": {
+      "name": "agency_exits_1y_cnt",
+      "usage_count": 75,
+      "importance_ewma": 0.004986352325590615,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "agency_true_churn_1y": {
+      "name": "agency_true_churn_1y",
+      "usage_count": 63,
+      "importance_ewma": 0.005331075797047698,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "agency_abscond_rate_1y": {
+      "name": "agency_abscond_rate_1y",
+      "usage_count": 63,
+      "importance_ewma": 0.0028642981666625934,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "peer_exodus_30d": {
+      "name": "peer_exodus_30d",
+      "usage_count": 79,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "peer_exodus_180d": {
+      "name": "peer_exodus_180d",
+      "usage_count": 79,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "peer_exodus_1y": {
+      "name": "peer_exodus_1y",
+      "usage_count": 47,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "actual_man_days_7d": {
+      "name": "actual_man_days_7d",
+      "usage_count": 51,
+      "importance_ewma": 0.1726884675212202,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "hours_worked_pct_7d": {
+      "name": "hours_worked_pct_7d",
+      "usage_count": 59,
+      "importance_ewma": 0.013045383050450419,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "att_volatility_7d": {
+      "name": "att_volatility_7d",
+      "usage_count": 79,
+      "importance_ewma": 0.03272926098122349,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "shift_volatility_7d": {
+      "name": "shift_volatility_7d",
+      "usage_count": 60,
+      "importance_ewma": 0.007047091489214155,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "unplanned_cnt_7d": {
+      "name": "unplanned_cnt_7d",
+      "usage_count": 91,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "lwp_cnt_7d": {
+      "name": "lwp_cnt_7d",
+      "usage_count": 83,
+      "importance_ewma": 0.07877106237880657,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "co_woff_cnt_7d": {
+      "name": "co_woff_cnt_7d",
+      "usage_count": 91,
+      "importance_ewma": 0.0006319797009831335,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "late_arrival_cnt_7d": {
+      "name": "late_arrival_cnt_7d",
+      "usage_count": 47,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "night_shifts_7d": {
+      "name": "night_shifts_7d",
+      "usage_count": 47,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "night_shifts_pct_7d": {
+      "name": "night_shifts_pct_7d",
+      "usage_count": 48,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "actual_man_days_30d": {
+      "name": "actual_man_days_30d",
+      "usage_count": 91,
+      "importance_ewma": 0.0031158787620882214,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "hours_worked_pct_30d": {
+      "name": "hours_worked_pct_30d",
+      "usage_count": 79,
+      "importance_ewma": 0.011876973355851023,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "att_volatility_30d": {
+      "name": "att_volatility_30d",
+      "usage_count": 59,
+      "importance_ewma": 0.01346258971487749,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "shift_volatility_30d": {
+      "name": "shift_volatility_30d",
+      "usage_count": 63,
+      "importance_ewma": 0.00981606807016879,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "unplanned_cnt_30d": {
+      "name": "unplanned_cnt_30d",
+      "usage_count": 75,
+      "importance_ewma": 0.0024036877413800657,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "lwp_cnt_30d": {
+      "name": "lwp_cnt_30d",
+      "usage_count": 75,
+      "importance_ewma": 0.01356545203023676,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "co_woff_cnt_30d": {
+      "name": "co_woff_cnt_30d",
+      "usage_count": 43,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "late_arrival_cnt_30d": {
+      "name": "late_arrival_cnt_30d",
+      "usage_count": 79,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "night_shifts_30d": {
+      "name": "night_shifts_30d",
+      "usage_count": 63,
+      "importance_ewma": 0.00017808957892591581,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "night_shifts_pct_30d": {
+      "name": "night_shifts_pct_30d",
+      "usage_count": 63,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "actual_man_days_90d": {
+      "name": "actual_man_days_90d",
+      "usage_count": 63,
+      "importance_ewma": 0.11782846400395597,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "hours_worked_pct_90d": {
+      "name": "hours_worked_pct_90d",
+      "usage_count": 76,
+      "importance_ewma": 0.0003142067595422875,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "att_volatility_90d": {
+      "name": "att_volatility_90d",
+      "usage_count": 64,
+      "importance_ewma": 0.015933103529206807,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "shift_volatility_90d": {
+      "name": "shift_volatility_90d",
+      "usage_count": 91,
+      "importance_ewma": 0.00984072420491807,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "unplanned_cnt_90d": {
+      "name": "unplanned_cnt_90d",
+      "usage_count": 59,
+      "importance_ewma": 0.0018012149274847671,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "lwp_cnt_90d": {
+      "name": "lwp_cnt_90d",
+      "usage_count": 91,
+      "importance_ewma": 0.0004220104579864785,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "co_woff_cnt_90d": {
+      "name": "co_woff_cnt_90d",
+      "usage_count": 75,
+      "importance_ewma": 0.0015789695307738207,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "late_arrival_cnt_90d": {
+      "name": "late_arrival_cnt_90d",
+      "usage_count": 63,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "night_shifts_90d": {
+      "name": "night_shifts_90d",
+      "usage_count": 75,
+      "importance_ewma": 0.0012850712412290305,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "night_shifts_pct_90d": {
+      "name": "night_shifts_pct_90d",
+      "usage_count": 63,
+      "importance_ewma": 0.0009566599929803231,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "actual_man_days_180d": {
+      "name": "actual_man_days_180d",
+      "usage_count": 80,
+      "importance_ewma": 0.06732016244781018,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "hours_worked_pct_180d": {
+      "name": "hours_worked_pct_180d",
+      "usage_count": 75,
+      "importance_ewma": 0.009683394021264655,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "att_volatility_180d": {
+      "name": "att_volatility_180d",
+      "usage_count": 63,
+      "importance_ewma": 0.013672753152710899,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "shift_volatility_180d": {
+      "name": "shift_volatility_180d",
+      "usage_count": 43,
+      "importance_ewma": 0.001252322841019193,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "unplanned_cnt_180d": {
+      "name": "unplanned_cnt_180d",
+      "usage_count": 59,
+      "importance_ewma": 0.004935473044881349,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "lwp_cnt_180d": {
+      "name": "lwp_cnt_180d",
+      "usage_count": 35,
+      "importance_ewma": 0.0010417052079557888,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "co_woff_cnt_180d": {
+      "name": "co_woff_cnt_180d",
+      "usage_count": 75,
+      "importance_ewma": 0.016130144621108466,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "late_arrival_cnt_180d": {
+      "name": "late_arrival_cnt_180d",
+      "usage_count": 63,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "night_shifts_180d": {
+      "name": "night_shifts_180d",
+      "usage_count": 59,
+      "importance_ewma": 0.0007406057978067448,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "night_shifts_pct_180d": {
+      "name": "night_shifts_pct_180d",
+      "usage_count": 63,
+      "importance_ewma": 0.0029097928382627782,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "early_exit_cnt_30d": {
+      "name": "early_exit_cnt_30d",
+      "usage_count": 44,
+      "importance_ewma": 0.0005306052699990814,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "half_day_cnt_30d": {
+      "name": "half_day_cnt_30d",
+      "usage_count": 59,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "days_since_off": {
+      "name": "days_since_off",
+      "usage_count": 63,
+      "importance_ewma": 0.005995455063794068,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "days_since_leave": {
+      "name": "days_since_leave",
+      "usage_count": 80,
+      "importance_ewma": 0.045616866758942026,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "days_since_lwp": {
+      "name": "days_since_lwp",
+      "usage_count": 48,
+      "importance_ewma": 0.16270747011215556,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "max_consecutive_days_worked_30d": {
+      "name": "max_consecutive_days_worked_30d",
+      "usage_count": 47,
+      "importance_ewma": 0.004029219970297806,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "payday_proximity_drop": {
+      "name": "payday_proximity_drop",
+      "usage_count": 63,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "employee_hrs_30d_vs_centre_avg_hrs": {
+      "name": "employee_hrs_30d_vs_centre_avg_hrs",
+      "usage_count": 79,
+      "importance_ewma": 0.01786795804487728,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "employee_hrs_30d_vs_manager_avg_hrs": {
+      "name": "employee_hrs_30d_vs_manager_avg_hrs",
+      "usage_count": 95,
+      "importance_ewma": 0.01681528654577693,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "attendance_sharp_drop": {
+      "name": "attendance_sharp_drop",
+      "usage_count": 63,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "hours_dropping_fast": {
+      "name": "hours_dropping_fast",
+      "usage_count": 47,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "unplanned_absence_acceleration": {
+      "name": "unplanned_absence_acceleration",
+      "usage_count": 63,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "unplanned_absence_spike": {
+      "name": "unplanned_absence_spike",
+      "usage_count": 64,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "shift_volatility_increasing": {
+      "name": "shift_volatility_increasing",
+      "usage_count": 48,
+      "importance_ewma": 0.0007772623332106944,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "attendance_vs_own_avg": {
+      "name": "attendance_vs_own_avg",
+      "usage_count": 47,
+      "importance_ewma": 0.011417998701222506,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "attendance_deviation_flag": {
+      "name": "attendance_deviation_flag",
+      "usage_count": 48,
+      "importance_ewma": 0.0021135330091398225,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "income_change_pct": {
+      "name": "income_change_pct",
+      "usage_count": 75,
+      "importance_ewma": 0.009494071566103712,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "income_change_3m_pct": {
+      "name": "income_change_3m_pct",
+      "usage_count": 48,
+      "importance_ewma": 0.0050071820953583365,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "income_trend_slope": {
+      "name": "income_trend_slope",
+      "usage_count": 48,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "lop_ratio": {
+      "name": "lop_ratio",
+      "usage_count": 75,
+      "importance_ewma": 0.0013629993378738692,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "lop_ratio_mom": {
+      "name": "lop_ratio_mom",
+      "usage_count": 48,
+      "importance_ewma": 0.004512670552244127,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "lop_ratio_3m": {
+      "name": "lop_ratio_3m",
+      "usage_count": 76,
+      "importance_ewma": 0.0032879511387037055,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "weekly_advance_pct": {
+      "name": "weekly_advance_pct",
+      "usage_count": 63,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "advance_frequency_high": {
+      "name": "advance_frequency_high",
+      "usage_count": 79,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "advance_months_6m": {
+      "name": "advance_months_6m",
+      "usage_count": 79,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "advance_months_consecutive": {
+      "name": "advance_months_consecutive",
+      "usage_count": 79,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "incentive_pct": {
+      "name": "incentive_pct",
+      "usage_count": 75,
+      "importance_ewma": 0.002451109247340031,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "wage_adequacy_ratio": {
+      "name": "wage_adequacy_ratio",
+      "usage_count": 75,
+      "importance_ewma": 0.003343045481092354,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "net_vs_centre_avg": {
+      "name": "net_vs_centre_avg",
+      "usage_count": 79,
+      "importance_ewma": 0.003720869783066967,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "net_vs_manager_avg": {
+      "name": "net_vs_manager_avg",
+      "usage_count": 20,
+      "importance_ewma": 0.010674839812561182,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "net_take_home_cv": {
+      "name": "net_take_home_cv",
+      "usage_count": 91,
+      "importance_ewma": 0.0027432148646686894,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "net_take_home_pay_range_pct": {
+      "name": "net_take_home_pay_range_pct",
+      "usage_count": 75,
+      "importance_ewma": 0.01318155491501636,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "retention_bonus_cv": {
+      "name": "retention_bonus_cv",
+      "usage_count": 91,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "shipment_incentive_cv": {
+      "name": "shipment_incentive_cv",
+      "usage_count": 79,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "attendance_bonus_cv": {
+      "name": "attendance_bonus_cv",
+      "usage_count": 76,
+      "importance_ewma": 0.00662843609345061,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "night_allowance_cv": {
+      "name": "night_allowance_cv",
+      "usage_count": 63,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "performance_incentive_cv": {
+      "name": "performance_incentive_cv",
+      "usage_count": 79,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "shipment_loss_cv": {
+      "name": "shipment_loss_cv",
+      "usage_count": 59,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "paid_days_cv": {
+      "name": "paid_days_cv",
+      "usage_count": 59,
+      "importance_ewma": 0.008719677236225808,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "income_declining": {
+      "name": "income_declining",
+      "usage_count": 75,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "lop_increasing": {
+      "name": "lop_increasing",
+      "usage_count": 75,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "lost_retention_bonus": {
+      "name": "lost_retention_bonus",
+      "usage_count": 60,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "bonus_loss_after_having": {
+      "name": "bonus_loss_after_having",
+      "usage_count": 47,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "salary_shock_negative": {
+      "name": "salary_shock_negative",
+      "usage_count": 91,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "shipment_loss_pct": {
+      "name": "shipment_loss_pct",
+      "usage_count": 91,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "shipment_loss_pct_mom": {
+      "name": "shipment_loss_pct_mom",
+      "usage_count": 79,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "leave_encashed_days": {
+      "name": "leave_encashed_days",
+      "usage_count": 91,
+      "importance_ewma": 0.0011772554135568711,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "leave_encashed_days_mom": {
+      "name": "leave_encashed_days_mom",
+      "usage_count": 75,
+      "importance_ewma": 0.0011484480128098858,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "income_percentile_centre": {
+      "name": "income_percentile_centre",
+      "usage_count": 91,
+      "importance_ewma": 0.013325950950509416,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "falling_behind_peers": {
+      "name": "falling_behind_peers",
+      "usage_count": 36,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "tenure_pay_mismatch": {
+      "name": "tenure_pay_mismatch",
+      "usage_count": 91,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "net_take_home": {
+      "name": "net_take_home",
+      "usage_count": 76,
+      "importance_ewma": 0.00359017036770603,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "is_festival_month": {
+      "name": "is_festival_month",
+      "usage_count": 63,
+      "importance_ewma": 0.006511740765467445,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "is_harvest_month": {
+      "name": "is_harvest_month",
+      "usage_count": 60,
+      "importance_ewma": 0.0015311607474001606,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "is_approx_ramadan": {
+      "name": "is_approx_ramadan",
+      "usage_count": 91,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "at_3month_milestone": {
+      "name": "at_3month_milestone",
+      "usage_count": 75,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "at_6month_milestone": {
+      "name": "at_6month_milestone",
+      "usage_count": 79,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "at_1year_milestone": {
+      "name": "at_1year_milestone",
+      "usage_count": 75,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "stopped_weekend_work": {
+      "name": "stopped_weekend_work",
+      "usage_count": 79,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "night_shift_spike": {
+      "name": "night_shift_spike",
+      "usage_count": 63,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "volatility_explosion": {
+      "name": "volatility_explosion",
+      "usage_count": 91,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "attendance_consecutive_decline": {
+      "name": "attendance_consecutive_decline",
+      "usage_count": 64,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "manager_change_during_high_churn": {
+      "name": "manager_change_during_high_churn",
+      "usage_count": 47,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "financial_desperation": {
+      "name": "financial_desperation",
+      "usage_count": 63,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "warning_sign_count": {
+      "name": "warning_sign_count",
+      "usage_count": 91,
+      "importance_ewma": 0.004802683740832102,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "multiple_warning_signs": {
+      "name": "multiple_warning_signs",
+      "usage_count": 47,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "changed_manager_30": {
+      "name": "changed_manager_30",
+      "usage_count": 63,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "changed_centre_30": {
+      "name": "changed_centre_30",
+      "usage_count": 79,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "changed_manager_60": {
+      "name": "changed_manager_60",
+      "usage_count": 91,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "manager_change_x_low_tenure": {
+      "name": "manager_change_x_low_tenure",
+      "usage_count": 79,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "avg_centre_mobile_allowance_pct": {
+      "name": "avg_centre_mobile_allowance_pct",
+      "usage_count": 75,
+      "importance_ewma": 0.005563423034434183,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "mobile_allowance_pct": {
+      "name": "mobile_allowance_pct",
+      "usage_count": 79,
+      "importance_ewma": 0.00040222748513548464,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "mobile_allowance_pct_mom": {
+      "name": "mobile_allowance_pct_mom",
+      "usage_count": 75,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "avg_centre_retention_bonus_pct": {
+      "name": "avg_centre_retention_bonus_pct",
+      "usage_count": 59,
+      "importance_ewma": 0.0010371243583479051,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "retention_bonus_pct": {
+      "name": "retention_bonus_pct",
+      "usage_count": 79,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "retention_bonus_pct_mom": {
+      "name": "retention_bonus_pct_mom",
+      "usage_count": 60,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "avg_centre_group_incentive_pct": {
+      "name": "avg_centre_group_incentive_pct",
+      "usage_count": 35,
+      "importance_ewma": 9.595224575253776e-05,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "group_incentive_pct": {
+      "name": "group_incentive_pct",
+      "usage_count": 47,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "group_incentive_pct_mom": {
+      "name": "group_incentive_pct_mom",
+      "usage_count": 64,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "avg_centre_attendance_bonus_pct": {
+      "name": "avg_centre_attendance_bonus_pct",
+      "usage_count": 75,
+      "importance_ewma": 0.0039000225252712587,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "attendance_bonus_pct": {
+      "name": "attendance_bonus_pct",
+      "usage_count": 75,
+      "importance_ewma": 5.509543245118378e-06,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "attendance_bonus_pct_mom": {
+      "name": "attendance_bonus_pct_mom",
+      "usage_count": 47,
+      "importance_ewma": 0.0024503496389337376,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "avg_centre_shipment_incentive_pct": {
+      "name": "avg_centre_shipment_incentive_pct",
+      "usage_count": 63,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "shipment_incentive_pct": {
+      "name": "shipment_incentive_pct",
+      "usage_count": 79,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "shipment_incentive_pct_mom": {
+      "name": "shipment_incentive_pct_mom",
+      "usage_count": 75,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "avg_centre_night_allowance_pct": {
+      "name": "avg_centre_night_allowance_pct",
+      "usage_count": 75,
+      "importance_ewma": 0.0016892094990606176,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "night_allowance_pct": {
+      "name": "night_allowance_pct",
+      "usage_count": 60,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "night_allowance_pct_mom": {
+      "name": "night_allowance_pct_mom",
+      "usage_count": 75,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "avg_centre_performance_incentive_pct": {
+      "name": "avg_centre_performance_incentive_pct",
+      "usage_count": 36,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "performance_incentive_pct": {
+      "name": "performance_incentive_pct",
+      "usage_count": 48,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "performance_incentive_pct_mom": {
+      "name": "performance_incentive_pct_mom",
+      "usage_count": 79,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "INDUSTRIAL_COMPETITION_INTENSITY": {
+      "name": "INDUSTRIAL_COMPETITION_INTENSITY",
+      "usage_count": 59,
+      "importance_ewma": 0.000877902940226015,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "LABOR_MARKET_DEPTH": {
+      "name": "LABOR_MARKET_DEPTH",
+      "usage_count": 91,
+      "importance_ewma": 0.011266629467644326,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "SEASONAL_LABOR_VOLATILITY": {
+      "name": "SEASONAL_LABOR_VOLATILITY",
+      "usage_count": 91,
+      "importance_ewma": 0.007340736220430719,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "SHIFT_COMMUTE_ACCESSIBILITY": {
+      "name": "SHIFT_COMMUTE_ACCESSIBILITY",
+      "usage_count": 44,
+      "importance_ewma": 0.0130559058849715,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "INDUSTRIAL_SAFETY_ENVIRONMENT": {
+      "name": "INDUSTRIAL_SAFETY_ENVIRONMENT",
+      "usage_count": 91,
+      "importance_ewma": 0.0003732105340239636,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "fm_b2c_load_avg_count": {
+      "name": "fm_b2c_load_avg_count",
+      "usage_count": 63,
+      "importance_ewma": 0.0074022097369196484,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "fm_b2c_load_avg_wt": {
+      "name": "fm_b2c_load_avg_wt",
+      "usage_count": 47,
+      "importance_ewma": 0.0015479876277141123,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "fm_b2b_load_avg_count": {
+      "name": "fm_b2b_load_avg_count",
+      "usage_count": 47,
+      "importance_ewma": 0.0038505108530921743,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "fm_heavy_load_avg_count": {
+      "name": "fm_heavy_load_avg_count",
+      "usage_count": 75,
+      "importance_ewma": 0.005010935990121864,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "fm_heavy_load_avg_wt": {
+      "name": "fm_heavy_load_avg_wt",
+      "usage_count": 75,
+      "importance_ewma": 0.008865346022903123,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "lh_b2b_heavy_bag_avg_count": {
+      "name": "lh_b2b_heavy_bag_avg_count",
+      "usage_count": 63,
+      "importance_ewma": 0.005430629954994249,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "lh_b2b_heavy_wbn_avg_count": {
+      "name": "lh_b2b_heavy_wbn_avg_count",
+      "usage_count": 63,
+      "importance_ewma": 0.0011744918607307234,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "lh_b2c_mix_shipments_avg_count": {
+      "name": "lh_b2c_mix_shipments_avg_count",
+      "usage_count": 63,
+      "importance_ewma": 0.010785474312394612,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "exit_cnt_30d": {
+      "name": "exit_cnt_30d",
+      "usage_count": 91,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "absconding_cnt_30d": {
+      "name": "absconding_cnt_30d",
+      "usage_count": 75,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "exit_cnt_90d": {
+      "name": "exit_cnt_90d",
+      "usage_count": 60,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "absconding_cnt_90d": {
+      "name": "absconding_cnt_90d",
+      "usage_count": 79,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "exit_cnt_180d": {
+      "name": "exit_cnt_180d",
+      "usage_count": 91,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "absconding_cnt_180d": {
+      "name": "absconding_cnt_180d",
+      "usage_count": 63,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "exit_cnt_1y": {
+      "name": "exit_cnt_1y",
+      "usage_count": 75,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "absconding_cnt_1y": {
+      "name": "absconding_cnt_1y",
+      "usage_count": 32,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "zone": {
+      "name": "zone",
+      "usage_count": 75,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "facility_category": {
+      "name": "facility_category",
+      "usage_count": 75,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "total_competitor_density": {
+      "name": "total_competitor_density",
+      "usage_count": 75,
+      "importance_ewma": 0.0010316943722058116,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "market_min_dist": {
+      "name": "market_min_dist",
+      "usage_count": 75,
+      "importance_ewma": 0.0007389692305306764,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "market_has_piece_rate_option": {
+      "name": "market_has_piece_rate_option",
+      "usage_count": 59,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "market_max_total_pay": {
+      "name": "market_max_total_pay",
+      "usage_count": 91,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "market_avg_total_pay": {
+      "name": "market_avg_total_pay",
+      "usage_count": 44,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "center_total_pay": {
+      "name": "center_total_pay",
+      "usage_count": 75,
+      "importance_ewma": 0.0026858479158647216,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "market_pay_delta_abs": {
+      "name": "market_pay_delta_abs",
+      "usage_count": 75,
+      "importance_ewma": 0.0007061870116010079,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "market_pay_delta_pct": {
+      "name": "market_pay_delta_pct",
+      "usage_count": 59,
+      "importance_ewma": 0.0011923329346886944,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "high_threat_competitors_5km": {
+      "name": "high_threat_competitors_5km",
+      "usage_count": 59,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "comp_personal_gap_abs": {
+      "name": "comp_personal_gap_abs",
+      "usage_count": 91,
+      "importance_ewma": 0.0018073844232539985,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "comp_personal_gap_pct": {
+      "name": "comp_personal_gap_pct",
+      "usage_count": 75,
+      "importance_ewma": 0.0061277449748986645,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    },
+    "group_std": {
+      "name": "group_std",
+      "usage_count": 64,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7987562464631904,
+      "last_batch_used": 16
+    },
+    "group_cv": {
+      "name": "group_cv",
+      "usage_count": 63,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.7959457916005198,
+      "last_batch_used": 16
+    }
+  }
+}

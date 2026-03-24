@@ -1,0 +1,164 @@
+{
+  "run_id": "061deda4-6102-415e-a6c3-a6574fc21de8",
+  "status": "complete",
+  "current_batch": 15,
+  "last_mae": 0.269,
+  "last_r2": 0.9266,
+  "target_type": "BINARY_CLASS",
+  "convergence_metric": "AUC",
+  "primary_metric": "AUC",
+  "secondary_metric": "1-F1",
+  "elapsed_s": 236.8,
+  "batch_history": [
+    {
+      "batch_num": 1,
+      "val_mae": 0.2745,
+      "val_r2": 0.9192,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_3",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent 1 consistently outperformed others by effectively utilizing a comprehensive feature set, achieving the best performance metrics in the volatile.late.balanced regime. This aligns with prior lessons emphasizing the importance of optimized feature selection, particularly highlighting critical features like Contract and Number of Referrals, while underused features such as Churn Reason and Churn Category showed potential for further exploration to enhance predictive performance."
+    },
+    {
+      "batch_num": 2,
+      "val_mae": 0.2745,
+      "val_r2": 0.9179,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_3",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent 1 consistently outperformed others by effectively utilizing a comprehensive feature set, particularly emphasizing critical features like Contract and Number of Referrals, while underused features such as Churn Reason and Churn Category showed potential for enhancing predictive performance. This aligns with prior lessons highlighting the importance of optimized feature selection in the volatile.late.balanced regime, reinforcing the need to explore underused features for improved outcomes."
+    },
+    {
+      "batch_num": 3,
+      "val_mae": 0.2574,
+      "val_r2": 0.9223,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_3",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent 1 consistently outperformed others by effectively utilizing a comprehensive feature set, particularly emphasizing critical features like Contract and Number of Referrals, while underused features such as Churn Reason and Churn Category showed potential for enhancing predictive performance. This aligns with prior lessons highlighting the importance of optimized feature selection in the volatile.late.balanced regime, reinforcing the need to explore underused features for improved outcomes."
+    },
+    {
+      "batch_num": 4,
+      "val_mae": 0.2637,
+      "val_r2": 0.9228,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_3",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent 1 consistently outperformed others by effectively leveraging a comprehensive feature set, particularly critical features like Contract and Number of Referrals, while underused features such as Churn Reason and Churn Category showed significant potential for enhancing predictive performance. This aligns with prior lessons emphasizing the importance of optimized feature selection in the volatile.late.balanced regime, reinforcing the need to explore underused features for improved outcomes."
+    },
+    {
+      "batch_num": 5,
+      "val_mae": 0.2673,
+      "val_r2": 0.9242,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_3",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent 1 consistently outperformed others by effectively utilizing a comprehensive feature set, particularly emphasizing critical features like Contract and Number of Referrals, while underused features such as Churn Reason and Churn Category showed significant potential for enhancing predictive performance. This aligns with prior lessons highlighting the importance of optimized feature selection in the volatile.late.balanced regime, reinforcing the need to explore underused features for improved outcomes."
+    },
+    {
+      "batch_num": 6,
+      "val_mae": 0.2637,
+      "val_r2": 0.9223,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_3",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent 1 consistently outperformed others by effectively utilizing a comprehensive feature set, particularly emphasizing critical features like Contract and Number of Referrals, while also highlighting the potential of underused features such as Churn Reason and Churn Category for enhancing predictive performance. This aligns with prior lessons emphasizing the importance of optimized feature selection in the volatile.late.balanced regime, reinforcing the need to explore underused features for improved outcomes."
+    },
+    {
+      "batch_num": 7,
+      "val_mae": 0.27,
+      "val_r2": 0.9224,
+      "best_agent": "agent_6",
+      "worst_agent": "agent_5",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent 6 outperformed others by effectively utilizing a balanced feature set of 37 features, while agent 1, despite having the most features (47), did not achieve the best performance, indicating that a comprehensive feature set does not always guarantee better outcomes. This aligns with prior lessons emphasizing the importance of optimized feature selection in the volatile late balanced regime, particularly highlighting the predictive power of underused features like Churn Reason and Churn Category, which showed significant importance despite their low trial counts."
+    },
+    {
+      "batch_num": 8,
+      "val_mae": 0.2589,
+      "val_r2": 0.9242,
+      "best_agent": "agent_6",
+      "worst_agent": "agent_3",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent 6 outperformed others by effectively utilizing a balanced feature set of 37 features, while agent 1, despite using the most features (47), did not achieve the best performance, reinforcing the importance of optimized feature selection in the volatile.late.balanced regime. This aligns with prior lessons highlighting the predictive power of underused features like Churn Reason and Churn Category, which showed significant importance despite their low trial counts, indicating a need for further exploration of these features for improved outcomes."
+    },
+    {
+      "batch_num": 9,
+      "val_mae": 0.2525,
+      "val_r2": 0.9247,
+      "best_agent": "agent_6",
+      "worst_agent": "agent_3",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent 6, utilizing a balanced feature set of 37 features, achieved the best performance in the volatile.late.balanced regime, reinforcing the importance of optimized feature selection. This aligns with prior lessons, particularly the significance of underused features like Churn Reason and Churn Category, which demonstrated high predictive power despite their low trial counts, suggesting further exploration is warranted for improved outcomes."
+    },
+    {
+      "batch_num": 10,
+      "val_mae": 0.2663,
+      "val_r2": 0.9249,
+      "best_agent": "agent_6",
+      "worst_agent": "agent_4",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent 6, with a balanced feature set of 37 features, achieved the best performance in the volatile.late.balanced regime, reinforcing the importance of optimized feature selection, particularly highlighting the predictive power of underused features like Churn Reason and Churn Category. This aligns with prior lessons that emphasized the significance of refining feature sets for improved predictive performance, while no successful changes in hyperparameters or derived features were observed, indicating stability in the current settings."
+    },
+    {
+      "batch_num": 11,
+      "val_mae": 0.2727,
+      "val_r2": 0.924,
+      "best_agent": "agent_6",
+      "worst_agent": "agent_3",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent 6, utilizing a balanced feature set of 37 features, consistently outperformed other agents in the volatile.late.balanced regime, reinforcing the importance of optimized feature selection. Notably, underused features like Churn Reason and Churn Category demonstrated significant predictive power, aligning with prior lessons that emphasized refining feature sets for improved outcomes, while no changes in hyperparameters or derived features were successful, indicating stability in the current settings."
+    },
+    {
+      "batch_num": 12,
+      "val_mae": 0.2653,
+      "val_r2": 0.9251,
+      "best_agent": "agent_6",
+      "worst_agent": "agent_3",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent 6, with a balanced feature set of 37 features, consistently outperformed others in the volatile.late.balanced regime, reinforcing the significance of optimized feature selection, particularly highlighting the predictive power of underused features like Churn Reason and Churn Category. This aligns with prior lessons indicating that refining feature sets is crucial for enhancing predictive performance, while attempts to modify hyperparameters or algorithms yielded no improvements, confirming the stability of the current configurations."
+    },
+    {
+      "batch_num": 13,
+      "val_mae": 0.269,
+      "val_r2": 0.9252,
+      "best_agent": "agent_6",
+      "worst_agent": "agent_3",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent_6, with a balanced feature set of 37 features, consistently outperformed others in the volatile.late.balanced regime, emphasizing the importance of optimized feature selection, particularly for underused features like Churn Reason and Churn Category. This aligns with prior lessons indicating that refining feature sets is crucial for enhancing predictive performance, while attempts to modify hyperparameters or algorithms yielded no improvements, confirming the stability of the current configurations."
+    },
+    {
+      "batch_num": 14,
+      "val_mae": 0.269,
+      "val_r2": 0.9257,
+      "best_agent": "agent_6",
+      "worst_agent": "agent_3",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent_6, utilizing a balanced feature set of 37 features, consistently outperformed other agents in the volatile.late.balanced regime, reinforcing the critical role of optimized feature selection, particularly for underused features like Churn Reason and Churn Category. This aligns with prior lessons, confirming that refining feature sets is essential for enhancing predictive performance, while attempts to adjust hyperparameters or algorithms did not yield improvements, indicating stability in the current configurations."
+    },
+    {
+      "batch_num": 15,
+      "val_mae": 0.269,
+      "val_r2": 0.9266,
+      "best_agent": "agent_6",
+      "worst_agent": "agent_3",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent_6, with a balanced feature set of 37 features, consistently outperformed other agents in the volatile.late.balanced regime, reinforcing the importance of optimized feature selection, particularly for underused features like Churn Reason and Churn Category. This aligns with prior lessons, confirming that refining feature sets is crucial for enhancing predictive performance, while attempts to adjust hyperparameters or algorithms remain ineffective, indicating stability in the current configurations."
+    }
+  ]
+}

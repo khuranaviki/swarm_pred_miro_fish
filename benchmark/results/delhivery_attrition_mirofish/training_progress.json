@@ -1,0 +1,164 @@
+{
+  "run_id": "e7e2bcb5-8a5f-4611-a7ef-c22af23bb0ad",
+  "status": "training",
+  "current_batch": 15,
+  "last_mae": 1.0,
+  "last_r2": 0.8045,
+  "target_type": "BINARY_CLASS",
+  "convergence_metric": "AUC",
+  "primary_metric": "AUC",
+  "secondary_metric": "1-F1",
+  "elapsed_s": 44974.1,
+  "batch_history": [
+    {
+      "batch_num": 1,
+      "val_mae": 1.0,
+      "val_r2": 0.7848,
+      "best_agent": "agent_1",
+      "worst_agent": "agent_3",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent_1, despite being classified as noise, performed best among the agents, highlighting the importance of feature selection in a volatile and imbalanced environment. This aligns with prior lessons emphasizing the optimization of feature sets, particularly underused features, while confirming that hyperparameter adjustments remain ineffective in enhancing predictive performance."
+    },
+    {
+      "batch_num": 2,
+      "val_mae": 1.0,
+      "val_r2": 0.7927,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_3",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent_2, utilizing a balanced feature set of 139 features, outperformed other agents in this volatile and imbalanced environment, reinforcing the importance of optimized feature selection. This aligns with prior lessons emphasizing the significance of refining feature sets, particularly highlighting underused features like net_vs_manager_avg and manager_abscond_rate_180d, while confirming that hyperparameter adjustments remain ineffective in improving predictive performance."
+    },
+    {
+      "batch_num": 3,
+      "val_mae": 1.0,
+      "val_r2": 0.7962,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_6",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "In Batch 3, the swarm learned that agent_2, with a balanced feature set of 139 features, consistently outperformed other agents in the volatile and imbalanced environment, reinforcing the importance of optimized feature selection. Adjustments to hyperparameters like `feature_fraction` and `num_leaves` improved model performance, aligning with prior lessons that emphasized feature refinement while confirming that hyperparameter tuning can enhance generalization in this data regime."
+    },
+    {
+      "batch_num": 4,
+      "val_mae": 1.0,
+      "val_r2": 0.7987,
+      "best_agent": "agent_4",
+      "worst_agent": "agent_6",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "In Batch 4, the swarm reinforced the importance of optimized feature selection, with agent_2 maintaining the best performance using a balanced feature set of 139 features, consistent with prior lessons emphasizing feature refinement in volatile and imbalanced data regimes. The adjustments to hyperparameters like `feature_fraction` and `num_leaves` continued to enhance model performance, while the reliance on top features such as `days_since_lwp` and `lwp_cnt_7d` highlighted the significance of specific predictors in driving accuracy, aligning with previous findings."
+    },
+    {
+      "batch_num": 5,
+      "val_mae": 1.0,
+      "val_r2": 0.8019,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_6",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "In Batch 5, the swarm reinforced the effectiveness of agent_2, which maintained its performance with a balanced feature set of 139 features, highlighting the importance of optimized feature selection in volatile and imbalanced environments. The reliance on top features such as `days_since_lwp` and `lwp_cnt_7d` aligns with prior lessons, confirming that specific predictors drive accuracy while underused features indicate potential areas for further exploration."
+    },
+    {
+      "batch_num": 6,
+      "val_mae": 1.0,
+      "val_r2": 0.8019,
+      "best_agent": "agent_4",
+      "worst_agent": "agent_6",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "In Batch 6, the swarm reinforced the effectiveness of agent_4, which outperformed others despite being classified as noise, indicating that certain hyperparameter adjustments can still yield competitive results in volatile, early, and imbalanced data regimes. The reliance on key features like `days_since_lwp` and `lwp_cnt_7d` aligns with prior lessons, emphasizing the importance of optimized feature selection and hyperparameter tuning in enhancing model performance under challenging conditions."
+    },
+    {
+      "batch_num": 7,
+      "val_mae": 1.0,
+      "val_r2": 0.8027,
+      "best_agent": "agent_4",
+      "worst_agent": "agent_6",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "In Batch 7, the swarm learned that agent_4, despite being classified as noise, consistently outperformed other agents, reinforcing the notion that hyperparameter adjustments can yield competitive results in volatile, early, and imbalanced data regimes. The reliance on key features such as `days_since_lwp` and `lwp_cnt_7d` aligns with prior lessons, highlighting the importance of optimized feature selection and hyperparameter tuning, while underused features indicate potential areas for further exploration."
+    },
+    {
+      "batch_num": 8,
+      "val_mae": 1.0,
+      "val_r2": 0.8034,
+      "best_agent": "agent_4",
+      "worst_agent": "agent_5",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "In Batch 8, the swarm reinforced the reliability of agent_4, which, despite being classified as noise, continued to outperform other agents, consistent with prior lessons emphasizing the effectiveness of hyperparameter tuning in volatile, early, and imbalanced data regimes. Key features such as `days_since_lwp` and `lwp_cnt_7d` remained crucial, while underused features like `net_vs_manager_avg` and `manager_abscond_rate_180d` suggest potential areas for further exploration to enhance model performance."
+    },
+    {
+      "batch_num": 9,
+      "val_mae": 1.0,
+      "val_r2": 0.8039,
+      "best_agent": "agent_4",
+      "worst_agent": "agent_5",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "In Batch 9, the swarm reinforced the reliability of agent_4, which continued to outperform other agents despite being classified as noise, aligning with prior lessons that emphasized hyperparameter tuning in volatile, early, and imbalanced data regimes. Key features such as `days_since_lwp` and `lwp_cnt_7d` remained crucial, while underused features like `net_vs_manager_avg` and `manager_abscond_rate_180d` indicate potential areas for further exploration to enhance model performance."
+    },
+    {
+      "batch_num": 10,
+      "val_mae": 1.0,
+      "val_r2": 0.8051,
+      "best_agent": "agent_4",
+      "worst_agent": "agent_5",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm reinforced the reliability of agent_4, which, despite being classified as noise, consistently outperformed other agents in the volatile and imbalanced data regime, aligning with prior lessons that emphasized hyperparameter tuning. Key features such as `days_since_lwp` and `lwp_cnt_7d` remained crucial, while underused features like `net_vs_manager_avg` and `manager_abscond_rate_180d` suggest potential areas for further exploration to enhance model performance."
+    },
+    {
+      "batch_num": 11,
+      "val_mae": 1.0,
+      "val_r2": 0.806,
+      "best_agent": "agent_4",
+      "worst_agent": "agent_6",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "In Batch 11, the swarm reinforced the reliability of agent_4, which, despite being classified as noise, continued to outperform other agents in the volatile and imbalanced data regime, consistent with prior lessons. Key features such as `days_since_lwp` and `lwp_cnt_7d` remained crucial, while underused features like `net_vs_manager_avg` and `manager_abscond_rate_180d` indicate opportunities for further exploration to enhance model performance."
+    },
+    {
+      "batch_num": 12,
+      "val_mae": 0.9862,
+      "val_r2": 0.8049,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_6",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "In Batch 12, the swarm reinforced the reliability of agent_2, which effectively utilized a reduced feature set to maintain performance in the volatile and imbalanced data regime, aligning with prior lessons that emphasized the importance of key features like `days_since_lwp` and `lwp_cnt_7d`. The adjustments in hyperparameters, particularly in bagging_fraction and num_leaves, contributed to improved generalization, while underused features such as `net_vs_manager_avg` and `manager_abscond_rate_180d` present opportunities for further exploration to enhance model performance."
+    },
+    {
+      "batch_num": 13,
+      "val_mae": 1.0,
+      "val_r2": 0.8051,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_6",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent_2, utilizing a reduced feature set, consistently outperformed others in the volatile, early, and imbalanced data regime, reinforcing the importance of key features like `days_since_lwp` and `lwp_cnt_7d`. This aligns with prior lessons emphasizing the effectiveness of focused feature selection and hyperparameter tuning, particularly in enhancing generalization through adjustments in bagging_fraction and num_leaves, while underused features present opportunities for further exploration."
+    },
+    {
+      "batch_num": 14,
+      "val_mae": 1.0,
+      "val_r2": 0.8034,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_6",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "In Batch 14, the swarm reinforced the reliability of agent_2, which effectively utilized a focused feature set, particularly emphasizing `days_since_lwp` and `lwp_cnt_7d`, to achieve superior performance in the volatile and imbalanced data regime. This aligns with prior lessons from Batches 12 and 13, highlighting the importance of key features and hyperparameter tuning for generalization, while also indicating opportunities for further exploration of underused features like `net_vs_manager_avg` and `manager_abscond_rate_180d`."
+    },
+    {
+      "batch_num": 15,
+      "val_mae": 1.0,
+      "val_r2": 0.8045,
+      "best_agent": "agent_2",
+      "worst_agent": "agent_6",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "In Batch 15, the swarm reinforced the reliability of agent_2, which effectively utilized a focused feature set, particularly `days_since_lwp` and `lwp_cnt_7d`, leading to improved performance in the volatile and imbalanced data regime. This aligns with prior lessons from Batch 14, emphasizing the importance of key features and hyperparameter tuning, while highlighting the need for further exploration of underused features like `net_vs_manager_avg` and `manager_abscond_rate_180d`."
+    }
+  ]
+}

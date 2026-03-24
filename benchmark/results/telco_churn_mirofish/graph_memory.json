@@ -1,0 +1,509 @@
+{
+  "directed": true,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "type": "agent",
+      "cluster_type": "NOISE",
+      "total_predictions": 21910,
+      "total_error": 0.0,
+      "avg_error": 0.0,
+      "prediction_count": 0,
+      "id": "agent_1"
+    },
+    {
+      "type": "context",
+      "bucket_label": "low.stable.weekday",
+      "episode_count": 131460,
+      "id": "ctx:low.stable.weekday"
+    },
+    {
+      "type": "feature",
+      "name": "Churn Category",
+      "id": "feat:Churn Category"
+    },
+    {
+      "type": "feature",
+      "name": "Churn Reason",
+      "id": "feat:Churn Reason"
+    },
+    {
+      "type": "feature",
+      "name": "Contract",
+      "id": "feat:Contract"
+    },
+    {
+      "type": "agent",
+      "cluster_type": "NOISE",
+      "total_predictions": 21910,
+      "total_error": 0.0,
+      "avg_error": 0.0,
+      "prediction_count": 0,
+      "id": "agent_2"
+    },
+    {
+      "type": "feature",
+      "name": "Churn Score",
+      "id": "feat:Churn Score"
+    },
+    {
+      "type": "feature",
+      "name": "Tenure in Months",
+      "id": "feat:Tenure in Months"
+    },
+    {
+      "type": "agent",
+      "cluster_type": "NOISE",
+      "total_predictions": 21910,
+      "total_error": 0.0,
+      "avg_error": 0.0,
+      "prediction_count": 0,
+      "id": "agent_3"
+    },
+    {
+      "type": "feature",
+      "name": "Number of Referrals",
+      "id": "feat:Number of Referrals"
+    },
+    {
+      "type": "agent",
+      "cluster_type": "NOISE",
+      "total_predictions": 21910,
+      "total_error": 0.0,
+      "avg_error": 0.0,
+      "prediction_count": 0,
+      "id": "agent_4"
+    },
+    {
+      "type": "agent",
+      "cluster_type": "NOISE",
+      "total_predictions": 21910,
+      "total_error": 0.0,
+      "avg_error": 0.0,
+      "prediction_count": 0,
+      "id": "agent_5"
+    },
+    {
+      "type": "agent",
+      "cluster_type": "NOISE",
+      "total_predictions": 21910,
+      "total_error": 0.0,
+      "avg_error": 0.0,
+      "prediction_count": 0,
+      "id": "agent_6"
+    },
+    {
+      "type": "feature",
+      "name": "Monthly Charge",
+      "id": "feat:Monthly Charge"
+    },
+    {
+      "type": "feature",
+      "name": "Number of Dependents",
+      "id": "feat:Number of Dependents"
+    },
+    {
+      "type": "feature",
+      "name": "Dependents",
+      "id": "feat:Dependents"
+    },
+    {
+      "type": "feature",
+      "name": "Internet Type",
+      "id": "feat:Internet Type"
+    },
+    {
+      "type": "feature",
+      "name": "Internet Service",
+      "id": "feat:Internet Service"
+    }
+  ],
+  "links": [
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 38317.21881991462,
+      "last_value": 3.0,
+      "source": "agent_1",
+      "target": "feat:Churn Category"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 7183.256475918111,
+      "last_value": 7.0,
+      "source": "agent_1",
+      "target": "feat:Churn Reason"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 9603.643773794174,
+      "last_value": 0.0,
+      "source": "agent_1",
+      "target": "feat:Contract"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 5076.497837301344,
+      "last_value": 0.0,
+      "source": "agent_1",
+      "target": "feat:Number of Referrals"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 3136.0523182675242,
+      "last_value": 19.9,
+      "source": "agent_1",
+      "target": "feat:Monthly Charge"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 54,
+      "source": "agent_1",
+      "target": "agent_3"
+    },
+    {
+      "relation": "AGREES_WITH",
+      "count": 2,
+      "source": "agent_1",
+      "target": "agent_4"
+    },
+    {
+      "relation": "AGREES_WITH",
+      "count": 2,
+      "source": "agent_1",
+      "target": "agent_5"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 1,
+      "source": "agent_1",
+      "target": "agent_2"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 1,
+      "source": "agent_1",
+      "target": "agent_6"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 4890.218093212812,
+      "last_value": 76.0,
+      "source": "agent_2",
+      "target": "feat:Churn Score"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 10485.101747632027,
+      "last_value": 0.0,
+      "source": "agent_2",
+      "target": "feat:Contract"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 2804.845027446747,
+      "last_value": 1.0,
+      "source": "agent_2",
+      "target": "feat:Tenure in Months"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 28099.272950717594,
+      "last_value": 7.0,
+      "source": "agent_2",
+      "target": "feat:Churn Reason"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 14394.631326640607,
+      "last_value": 3.0,
+      "source": "agent_2",
+      "target": "feat:Churn Category"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 2355.348012447357,
+      "last_value": 0.0,
+      "source": "agent_2",
+      "target": "feat:Number of Dependents"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 5448.360428702086,
+      "last_value": 0.0,
+      "source": "agent_2",
+      "target": "feat:Number of Referrals"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 3633.28357148543,
+      "last_value": 74.95,
+      "source": "agent_2",
+      "target": "feat:Monthly Charge"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 28,
+      "source": "agent_2",
+      "target": "agent_3"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 1,
+      "source": "agent_2",
+      "target": "agent_4"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 1,
+      "source": "agent_2",
+      "target": "agent_5"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 2,
+      "source": "agent_2",
+      "target": "agent_6"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 5147.400868030135,
+      "last_value": 76.0,
+      "source": "agent_3",
+      "target": "feat:Churn Score"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 9946.579142093658,
+      "last_value": 0.0,
+      "source": "agent_3",
+      "target": "feat:Contract"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 4859.851551920176,
+      "last_value": 0.0,
+      "source": "agent_3",
+      "target": "feat:Number of Referrals"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 36940.262664507085,
+      "last_value": 3.0,
+      "source": "agent_3",
+      "target": "feat:Churn Category"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 5219.544125489108,
+      "last_value": 7.0,
+      "source": "agent_3",
+      "target": "feat:Churn Reason"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 5703.350042104721,
+      "last_value": 1.0,
+      "source": "agent_3",
+      "target": "feat:Tenure in Months"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 2961.626229763031,
+      "last_value": 19.9,
+      "source": "agent_3",
+      "target": "feat:Monthly Charge"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 2570.6177196502686,
+      "last_value": 0.0,
+      "source": "agent_3",
+      "target": "feat:Dependents"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 60,
+      "source": "agent_3",
+      "target": "agent_6"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 3,
+      "source": "agent_3",
+      "target": "agent_4"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 3,
+      "source": "agent_3",
+      "target": "agent_5"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 4890.216847515812,
+      "last_value": 76.0,
+      "source": "agent_4",
+      "target": "feat:Churn Score"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 6731.906636714935,
+      "last_value": 26.0,
+      "source": "agent_4",
+      "target": "feat:Tenure in Months"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 5742.1276145502925,
+      "last_value": 0.0,
+      "source": "agent_4",
+      "target": "feat:Number of Referrals"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 28099.27190489764,
+      "last_value": 7.0,
+      "source": "agent_4",
+      "target": "feat:Churn Reason"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 14394.631326640607,
+      "last_value": 3.0,
+      "source": "agent_4",
+      "target": "feat:Churn Category"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 2728.4557723999023,
+      "last_value": 0.0,
+      "source": "agent_4",
+      "target": "feat:Number of Dependents"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 2277.3511810302734,
+      "last_value": 2.0,
+      "source": "agent_4",
+      "target": "feat:Internet Type"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 8728.796581983566,
+      "last_value": 0.0,
+      "source": "agent_4",
+      "target": "feat:Contract"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 5534.265766020864,
+      "last_value": 19.9,
+      "source": "agent_4",
+      "target": "feat:Monthly Charge"
+    },
+    {
+      "relation": "AGREES_WITH",
+      "count": 1142,
+      "source": "agent_4",
+      "target": "agent_5"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 1,
+      "source": "agent_4",
+      "target": "agent_6"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 44681.68379280134,
+      "last_value": 7.0,
+      "source": "agent_5",
+      "target": "feat:Churn Reason"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 8728.796581983566,
+      "last_value": 0.0,
+      "source": "agent_5",
+      "target": "feat:Contract"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 5742.1276145502925,
+      "last_value": 0.0,
+      "source": "agent_5",
+      "target": "feat:Number of Referrals"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 5524.484820723534,
+      "last_value": 26.0,
+      "source": "agent_5",
+      "target": "feat:Tenure in Months"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 1740.1208992004395,
+      "last_value": 1.0,
+      "source": "agent_5",
+      "target": "feat:Internet Service"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 5563.711926218122,
+      "last_value": 19.9,
+      "source": "agent_5",
+      "target": "feat:Monthly Charge"
+    },
+    {
+      "relation": "DISAGREES_WITH",
+      "count": 1,
+      "source": "agent_5",
+      "target": "agent_6"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 40646.627627029666,
+      "last_value": 7.0,
+      "source": "agent_6",
+      "target": "feat:Churn Reason"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 6496.604765816126,
+      "last_value": 3.0,
+      "source": "agent_6",
+      "target": "feat:Churn Category"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 640.6104506391591,
+      "last_value": 76.0,
+      "source": "agent_6",
+      "target": "feat:Churn Score"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 9465.975287437439,
+      "last_value": 0.0,
+      "source": "agent_6",
+      "target": "feat:Contract"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 5083.105643846095,
+      "last_value": 0.0,
+      "source": "agent_6",
+      "target": "feat:Number of Referrals"
+    },
+    {
+      "relation": "DRIVEN_BY",
+      "weight": 3178.5321210902184,
+      "last_value": 19.9,
+      "source": "agent_6",
+      "target": "feat:Monthly Charge"
+    }
+  ],
+  "_episode_count": 131460
+}

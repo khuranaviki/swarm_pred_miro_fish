@@ -1,0 +1,1040 @@
+{
+  "mutations": [
+    {
+      "batch_num": 1,
+      "agent_id": "agent_1",
+      "cluster_type": "STRUCTURAL",
+      "param_name": "num_leaves",
+      "old_value": 31.0,
+      "new_value": 23.0,
+      "base_r2": 0.756927575348628,
+      "trial_r2": 0.7601214574898785,
+      "accepted": false,
+      "regime": "volatile.late.balanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 1,
+      "agent_id": "agent_2",
+      "cluster_type": "VOLUME",
+      "param_name": "feature_fraction",
+      "old_value": 0.8,
+      "new_value": 0.76,
+      "base_r2": 0.49473684210526314,
+      "trial_r2": 0.49120557804768333,
+      "accepted": false,
+      "regime": "volatile.late.balanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 1,
+      "agent_id": "agent_3",
+      "cluster_type": "VOLUME",
+      "param_name": "transform:rank:Partner",
+      "old_value": 0.0,
+      "new_value": 1.0,
+      "base_r2": 0.7180161943319838,
+      "trial_r2": 0.7180161943319838,
+      "accepted": false,
+      "regime": "volatile.late.balanced",
+      "mutation_type": "transform"
+    },
+    {
+      "batch_num": 1,
+      "agent_id": "agent_5",
+      "cluster_type": "STRUCTURAL",
+      "param_name": "algorithm",
+      "old_value": 0.0,
+      "new_value": 3.0,
+      "base_r2": 0.5558029689608637,
+      "trial_r2": 0.5647773279352227,
+      "accepted": true,
+      "regime": "volatile.late.balanced",
+      "mutation_type": "algorithm"
+    },
+    {
+      "batch_num": 1,
+      "agent_id": "agent_6",
+      "cluster_type": "DEMAND",
+      "param_name": "bagging_fraction",
+      "old_value": 0.8,
+      "new_value": 0.88,
+      "base_r2": 0.6623031938821413,
+      "trial_r2": 0.6614260008996851,
+      "accepted": false,
+      "regime": "volatile.late.balanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 2,
+      "agent_id": "agent_1",
+      "cluster_type": "STRUCTURAL",
+      "param_name": "algorithm",
+      "old_value": 0.0,
+      "new_value": 3.0,
+      "base_r2": 0.7601214574898785,
+      "trial_r2": 0.6579847053531265,
+      "accepted": false,
+      "regime": "volatile.late.balanced",
+      "mutation_type": "algorithm"
+    },
+    {
+      "batch_num": 2,
+      "agent_id": "agent_2",
+      "cluster_type": "VOLUME",
+      "param_name": "transform:sqrt:Latitude",
+      "old_value": 0.0,
+      "new_value": 1.0,
+      "base_r2": 0.49120557804768333,
+      "trial_r2": 0.4882591093117409,
+      "accepted": false,
+      "regime": "volatile.late.balanced",
+      "mutation_type": "transform"
+    },
+    {
+      "batch_num": 2,
+      "agent_id": "agent_3",
+      "cluster_type": "VOLUME",
+      "param_name": "transform:sqrt:Number of Referrals",
+      "old_value": 0.0,
+      "new_value": 1.0,
+      "base_r2": 0.7180161943319838,
+      "trial_r2": 0.6550382366171841,
+      "accepted": false,
+      "regime": "volatile.late.balanced",
+      "mutation_type": "transform"
+    },
+    {
+      "batch_num": 2,
+      "agent_id": "agent_5",
+      "cluster_type": "STRUCTURAL",
+      "param_name": "transform:sqrt:Senior Citizen",
+      "old_value": 0.0,
+      "new_value": 1.0,
+      "base_r2": 0.5648672964462439,
+      "trial_r2": 0.5648672964462439,
+      "accepted": false,
+      "regime": "volatile.late.balanced",
+      "mutation_type": "transform"
+    },
+    {
+      "batch_num": 2,
+      "agent_id": "agent_6",
+      "cluster_type": "DEMAND",
+      "param_name": "bagging_fraction",
+      "old_value": 0.8,
+      "new_value": 0.73,
+      "base_r2": 0.6607287449392713,
+      "trial_r2": 0.6593342330184435,
+      "accepted": false,
+      "regime": "volatile.late.balanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 3,
+      "agent_id": "agent_1",
+      "cluster_type": "STRUCTURAL",
+      "param_name": "num_leaves",
+      "old_value": 31.0,
+      "new_value": 21.0,
+      "base_r2": 0.7608187134502924,
+      "trial_r2": 0.7604813315339631,
+      "accepted": false,
+      "regime": "volatile.late.balanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 4,
+      "agent_id": "agent_1",
+      "cluster_type": "STRUCTURAL",
+      "param_name": "algorithm",
+      "old_value": 0.0,
+      "new_value": 2.0,
+      "base_r2": 0.7604813315339631,
+      "trial_r2": 0.6755060728744939,
+      "accepted": false,
+      "regime": "volatile.late.balanced",
+      "mutation_type": "algorithm"
+    },
+    {
+      "batch_num": 4,
+      "agent_id": "agent_4",
+      "cluster_type": "VOLUME",
+      "param_name": "algorithm",
+      "old_value": 0.0,
+      "new_value": 3.0,
+      "base_r2": 0.7814439946018894,
+      "trial_r2": 0.7374943769680612,
+      "accepted": false,
+      "regime": "volatile.late.balanced",
+      "mutation_type": "algorithm"
+    },
+    {
+      "batch_num": 4,
+      "agent_id": "agent_6",
+      "cluster_type": "DEMAND",
+      "param_name": "algorithm",
+      "old_value": 0.0,
+      "new_value": 2.0,
+      "base_r2": 0.6634278002699056,
+      "trial_r2": 0.6639676113360323,
+      "accepted": false,
+      "regime": "volatile.late.balanced",
+      "mutation_type": "algorithm"
+    },
+    {
+      "batch_num": 5,
+      "agent_id": "agent_1",
+      "cluster_type": "STRUCTURAL",
+      "param_name": "num_leaves",
+      "old_value": 31.0,
+      "new_value": 21.0,
+      "base_r2": 0.7613810166441745,
+      "trial_r2": 0.7620557804768331,
+      "accepted": false,
+      "regime": "volatile.late.balanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 5,
+      "agent_id": "agent_2",
+      "cluster_type": "VOLUME",
+      "param_name": "learning_rate",
+      "old_value": 0.05,
+      "new_value": 0.0509,
+      "base_r2": 0.49019343229869544,
+      "trial_r2": 0.4983355825461088,
+      "accepted": true,
+      "regime": "volatile.late.balanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 5,
+      "agent_id": "agent_3",
+      "cluster_type": "VOLUME",
+      "param_name": "learning_rate",
+      "old_value": 0.05,
+      "new_value": 0.051,
+      "base_r2": 0.7180161943319838,
+      "trial_r2": 0.7180161943319838,
+      "accepted": false,
+      "regime": "volatile.late.balanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 5,
+      "agent_id": "agent_4",
+      "cluster_type": "VOLUME",
+      "param_name": "bagging_fraction",
+      "old_value": 0.8,
+      "new_value": 0.83,
+      "base_r2": 0.7810391363022942,
+      "trial_r2": 0.7832658569500675,
+      "accepted": false,
+      "regime": "volatile.late.balanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 6,
+      "agent_id": "agent_3",
+      "cluster_type": "VOLUME",
+      "param_name": "num_leaves",
+      "old_value": 31.0,
+      "new_value": 15.0,
+      "base_r2": 0.7180161943319838,
+      "trial_r2": 0.7180161943319838,
+      "accepted": false,
+      "regime": "volatile.late.balanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 6,
+      "agent_id": "agent_4",
+      "cluster_type": "VOLUME",
+      "param_name": "bagging_fraction",
+      "old_value": 0.8,
+      "new_value": 0.836,
+      "base_r2": 0.7804093567251462,
+      "trial_r2": 0.7813090418353577,
+      "accepted": false,
+      "regime": "volatile.late.balanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 6,
+      "agent_id": "agent_6",
+      "cluster_type": "DEMAND",
+      "param_name": "bagging_fraction",
+      "old_value": 0.8,
+      "new_value": 0.8,
+      "base_r2": 0.6638776428250113,
+      "trial_r2": 0.6642825011246064,
+      "accepted": false,
+      "regime": "volatile.late.balanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 7,
+      "agent_id": "agent_1",
+      "cluster_type": "STRUCTURAL",
+      "param_name": "num_leaves",
+      "old_value": 31.0,
+      "new_value": 19.0,
+      "base_r2": 0.7624156545209178,
+      "trial_r2": 0.7624156545209178,
+      "accepted": false,
+      "regime": "volatile.late.balanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 7,
+      "agent_id": "agent_2",
+      "cluster_type": "VOLUME",
+      "param_name": "feature_set:19feats",
+      "old_value": 19.0,
+      "new_value": 19.0,
+      "base_r2": 0.49842555105712993,
+      "trial_r2": 0.8792172739541161,
+      "accepted": true,
+      "regime": "volatile.late.balanced",
+      "mutation_type": "feature_set"
+    },
+    {
+      "batch_num": 8,
+      "agent_id": "agent_1",
+      "cluster_type": "STRUCTURAL",
+      "param_name": "num_leaves",
+      "old_value": 31.0,
+      "new_value": 19.0,
+      "base_r2": 0.7624156545209178,
+      "trial_r2": 0.7635852451641926,
+      "accepted": false,
+      "regime": "volatile.late.balanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 8,
+      "agent_id": "agent_2",
+      "cluster_type": "VOLUME",
+      "param_name": "feature_set:16feats",
+      "old_value": 19.0,
+      "new_value": 16.0,
+      "base_r2": 0.8916329284750337,
+      "trial_r2": 0.8757534862798021,
+      "accepted": false,
+      "regime": "volatile.late.balanced",
+      "mutation_type": "feature_set"
+    },
+    {
+      "batch_num": 9,
+      "agent_id": "agent_3",
+      "cluster_type": "VOLUME",
+      "param_name": "algorithm",
+      "old_value": 0.0,
+      "new_value": 2.0,
+      "base_r2": 0.7180161943319838,
+      "trial_r2": 0.7180161943319838,
+      "accepted": false,
+      "regime": "volatile.late.balanced",
+      "mutation_type": "algorithm"
+    },
+    {
+      "batch_num": 9,
+      "agent_id": "agent_4",
+      "cluster_type": "VOLUME",
+      "param_name": "bagging_fraction",
+      "old_value": 0.8,
+      "new_value": 0.8432,
+      "base_r2": 0.778025191183086,
+      "trial_r2": 0.7777103013945119,
+      "accepted": false,
+      "regime": "volatile.late.balanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 9,
+      "agent_id": "agent_5",
+      "cluster_type": "STRUCTURAL",
+      "param_name": "transform:reciprocal:Senior Citizen",
+      "old_value": 0.0,
+      "new_value": 1.0,
+      "base_r2": 0.5641925326135852,
+      "trial_r2": 0.5641925326135852,
+      "accepted": false,
+      "regime": "volatile.late.balanced",
+      "mutation_type": "transform"
+    },
+    {
+      "batch_num": 10,
+      "agent_id": "agent_1",
+      "cluster_type": "STRUCTURAL",
+      "param_name": "transform:log1p:Unlimited Data",
+      "old_value": 0.0,
+      "new_value": 1.0,
+      "base_r2": 0.7633603238866398,
+      "trial_r2": 0.7624156545209176,
+      "accepted": false,
+      "regime": "volatile.late.balanced",
+      "mutation_type": "transform"
+    },
+    {
+      "batch_num": 11,
+      "agent_id": "agent_1",
+      "cluster_type": "STRUCTURAL",
+      "param_name": "num_leaves",
+      "old_value": 31.0,
+      "new_value": 17.0,
+      "base_r2": 0.7639226270805218,
+      "trial_r2": 0.7642375168690958,
+      "accepted": false,
+      "regime": "volatile.late.balanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 11,
+      "agent_id": "agent_6",
+      "cluster_type": "DEMAND",
+      "param_name": "bagging_fraction",
+      "old_value": 0.8,
+      "new_value": 0.8,
+      "base_r2": 0.6640350877192982,
+      "trial_r2": 0.6644624381466486,
+      "accepted": false,
+      "regime": "volatile.late.balanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 12,
+      "agent_id": "agent_1",
+      "cluster_type": "STRUCTURAL",
+      "param_name": "num_leaves",
+      "old_value": 31.0,
+      "new_value": 15.0,
+      "base_r2": 0.7642375168690958,
+      "trial_r2": 0.7644624381466487,
+      "accepted": false,
+      "regime": "volatile.late.balanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 12,
+      "agent_id": "agent_3",
+      "cluster_type": "VOLUME",
+      "param_name": "algorithm",
+      "old_value": 0.0,
+      "new_value": 2.0,
+      "base_r2": 0.7180161943319838,
+      "trial_r2": 0.7180161943319838,
+      "accepted": false,
+      "regime": "volatile.late.balanced",
+      "mutation_type": "algorithm"
+    },
+    {
+      "batch_num": 12,
+      "agent_id": "agent_4",
+      "cluster_type": "VOLUME",
+      "param_name": "bagging_fraction",
+      "old_value": 0.8,
+      "new_value": 0.8432,
+      "base_r2": 0.778744939271255,
+      "trial_r2": 0.7778452541610437,
+      "accepted": false,
+      "regime": "volatile.late.balanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 13,
+      "agent_id": "agent_1",
+      "cluster_type": "STRUCTURAL",
+      "param_name": "num_leaves",
+      "old_value": 31.0,
+      "new_value": 15.0,
+      "base_r2": 0.7644624381466487,
+      "trial_r2": 0.7645524066576699,
+      "accepted": false,
+      "regime": "volatile.late.balanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 13,
+      "agent_id": "agent_2",
+      "cluster_type": "VOLUME",
+      "param_name": "feature_set:18feats",
+      "old_value": 19.0,
+      "new_value": 18.0,
+      "base_r2": 0.8954116059379218,
+      "trial_r2": 0.8823886639676114,
+      "accepted": false,
+      "regime": "volatile.late.balanced",
+      "mutation_type": "feature_set"
+    },
+    {
+      "batch_num": 13,
+      "agent_id": "agent_3",
+      "cluster_type": "VOLUME",
+      "param_name": "feature_set:16feats",
+      "old_value": 16.0,
+      "new_value": 16.0,
+      "base_r2": 0.7180161943319838,
+      "trial_r2": 0.8607512370670266,
+      "accepted": true,
+      "regime": "volatile.late.balanced",
+      "mutation_type": "feature_set"
+    },
+    {
+      "batch_num": 13,
+      "agent_id": "agent_6",
+      "cluster_type": "DEMAND",
+      "param_name": "feature_set:18feats",
+      "old_value": 18.0,
+      "new_value": 18.0,
+      "base_r2": 0.6644624381466486,
+      "trial_r2": 0.8818938371569951,
+      "accepted": true,
+      "regime": "volatile.late.balanced",
+      "mutation_type": "feature_set"
+    },
+    {
+      "batch_num": 14,
+      "agent_id": "agent_1",
+      "cluster_type": "STRUCTURAL",
+      "param_name": "num_leaves",
+      "old_value": 31.0,
+      "new_value": 15.0,
+      "base_r2": 0.7645524066576699,
+      "trial_r2": 0.7657219973009446,
+      "accepted": false,
+      "regime": "volatile.late.balanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 14,
+      "agent_id": "agent_2",
+      "cluster_type": "VOLUME",
+      "param_name": "feature_set:20feats",
+      "old_value": 19.0,
+      "new_value": 20.0,
+      "base_r2": 0.895591542959964,
+      "trial_r2": 0.8725820962663069,
+      "accepted": false,
+      "regime": "volatile.late.balanced",
+      "mutation_type": "feature_set"
+    },
+    {
+      "batch_num": 14,
+      "agent_id": "agent_6",
+      "cluster_type": "DEMAND",
+      "param_name": "transform:clip_iqr:Streaming Movies",
+      "old_value": 0.0,
+      "new_value": 1.0,
+      "base_r2": 0.8844804318488528,
+      "trial_r2": 0.8853801169590643,
+      "accepted": false,
+      "regime": "volatile.late.balanced",
+      "mutation_type": "transform"
+    },
+    {
+      "batch_num": 15,
+      "agent_id": "agent_1",
+      "cluster_type": "STRUCTURAL",
+      "param_name": "num_leaves",
+      "old_value": 31.0,
+      "new_value": 15.0,
+      "base_r2": 0.7657219973009446,
+      "trial_r2": 0.767004048582996,
+      "accepted": false,
+      "regime": "volatile.late.balanced",
+      "mutation_type": "hyperparam"
+    },
+    {
+      "batch_num": 15,
+      "agent_id": "agent_4",
+      "cluster_type": "VOLUME",
+      "param_name": "algorithm",
+      "old_value": 0.0,
+      "new_value": 3.0,
+      "base_r2": 0.781803868645974,
+      "trial_r2": 0.7374943769680612,
+      "accepted": false,
+      "regime": "volatile.late.balanced",
+      "mutation_type": "algorithm"
+    }
+  ],
+  "coord_mutations": [
+    {
+      "batch_num": 1,
+      "param_name": "restore_window",
+      "old_value": 3.0,
+      "new_value": 4.0,
+      "base_r2": 0.006449999999999997,
+      "trial_r2": 0.006449999999999997,
+      "accepted": false,
+      "regime": "volatile.late.balanced"
+    },
+    {
+      "batch_num": 2,
+      "param_name": "demote_window",
+      "old_value": 5.0,
+      "new_value": 5.0,
+      "base_r2": 0.005833333333333343,
+      "trial_r2": 0.005833333333333343,
+      "accepted": false,
+      "regime": "volatile.late.balanced"
+    },
+    {
+      "batch_num": 3,
+      "param_name": "restore_window",
+      "old_value": 3.0,
+      "new_value": 4.0,
+      "base_r2": 0.004166666666666675,
+      "trial_r2": 0.004166666666666675,
+      "accepted": false,
+      "regime": "volatile.late.balanced"
+    },
+    {
+      "batch_num": 4,
+      "param_name": "demote_window",
+      "old_value": 5.0,
+      "new_value": 5.0,
+      "base_r2": 0.0020999999999999955,
+      "trial_r2": 0.0020999999999999955,
+      "accepted": false,
+      "regime": "volatile.late.balanced"
+    },
+    {
+      "batch_num": 5,
+      "param_name": "benched_weight",
+      "old_value": 0.1,
+      "new_value": 0.116,
+      "base_r2": -0.00033333333333333365,
+      "trial_r2": -0.00033333333333333365,
+      "accepted": false,
+      "regime": "volatile.late.balanced"
+    },
+    {
+      "batch_num": 6,
+      "param_name": "restore_window",
+      "old_value": 3.0,
+      "new_value": 4.0,
+      "base_r2": -0.0029166666666666694,
+      "trial_r2": -0.0029166666666666694,
+      "accepted": false,
+      "regime": "volatile.late.balanced"
+    },
+    {
+      "batch_num": 7,
+      "param_name": "benched_weight",
+      "old_value": 0.1,
+      "new_value": 0.103,
+      "base_r2": -0.06285,
+      "trial_r2": -0.06285,
+      "accepted": false,
+      "regime": "volatile.late.balanced"
+    },
+    {
+      "batch_num": 8,
+      "param_name": "demote_r2_threshold",
+      "old_value": -0.8,
+      "new_value": -0.3,
+      "base_r2": 0.049816666666666676,
+      "trial_r2": 0.049816666666666676,
+      "accepted": false,
+      "regime": "volatile.late.balanced"
+    },
+    {
+      "batch_num": 9,
+      "param_name": "benched_weight",
+      "old_value": 0.1,
+      "new_value": 0.097,
+      "base_r2": 0.049283333333333325,
+      "trial_r2": 0.049283333333333325,
+      "accepted": false,
+      "regime": "volatile.late.balanced"
+    },
+    {
+      "batch_num": 10,
+      "param_name": "demote_r2_threshold",
+      "old_value": -0.8,
+      "new_value": -0.3,
+      "base_r2": 0.04795000000000001,
+      "trial_r2": 0.04795000000000001,
+      "accepted": false,
+      "regime": "volatile.late.balanced"
+    },
+    {
+      "batch_num": 11,
+      "param_name": "restore_r2_threshold",
+      "old_value": 0.1,
+      "new_value": 0.101,
+      "base_r2": 0.04636666666666667,
+      "trial_r2": 0.04636666666666667,
+      "accepted": false,
+      "regime": "volatile.late.balanced"
+    },
+    {
+      "batch_num": 12,
+      "param_name": "benched_weight",
+      "old_value": 0.1,
+      "new_value": 0.114,
+      "base_r2": 0.044933333333333346,
+      "trial_r2": 0.044933333333333346,
+      "accepted": false,
+      "regime": "volatile.late.balanced"
+    },
+    {
+      "batch_num": 13,
+      "param_name": "restore_r2_threshold",
+      "old_value": 0.1,
+      "new_value": 0.111,
+      "base_r2": -0.07996666666666667,
+      "trial_r2": -0.07996666666666667,
+      "accepted": false,
+      "regime": "volatile.late.balanced"
+    },
+    {
+      "batch_num": 14,
+      "param_name": "restore_window",
+      "old_value": 3.0,
+      "new_value": 4.0,
+      "base_r2": 0.13686666666666666,
+      "trial_r2": 0.13686666666666666,
+      "accepted": false,
+      "regime": "volatile.late.balanced"
+    },
+    {
+      "batch_num": 15,
+      "param_name": "demote_window",
+      "old_value": 5.0,
+      "new_value": 4.0,
+      "base_r2": 0.1378,
+      "trial_r2": 0.1378,
+      "accepted": false,
+      "regime": "volatile.late.balanced"
+    }
+  ],
+  "near_misses": [
+    {
+      "batch_num": 6,
+      "agent_id": "agent_4",
+      "cluster_type": "VOLUME",
+      "param_name": "bagging_fraction",
+      "old_value": 0.8,
+      "new_value": 0.836,
+      "delta_r2": 0.0008996851102114345,
+      "regime": "volatile.late.balanced",
+      "retry_count": 2
+    },
+    {
+      "batch_num": 11,
+      "agent_id": "agent_6",
+      "cluster_type": "DEMAND",
+      "param_name": "bagging_fraction",
+      "old_value": 0.8,
+      "new_value": 0.8,
+      "delta_r2": 0.00042735042735042583,
+      "regime": "volatile.late.balanced",
+      "retry_count": 0
+    },
+    {
+      "batch_num": 15,
+      "agent_id": "agent_1",
+      "cluster_type": "STRUCTURAL",
+      "param_name": "num_leaves",
+      "old_value": 31.0,
+      "new_value": 15.0,
+      "delta_r2": 0.0012820512820513885,
+      "regime": "volatile.late.balanced",
+      "retry_count": 0
+    }
+  ],
+  "mutation_directives": {
+    "HYPERPARAM": "num_leaves",
+    "ALGORITHM": "algorithm",
+    "TRANSFORM": "transform:rank:partner",
+    "STRUCTURAL": "algorithm",
+    "VOLUME": "feature_set"
+  },
+  "feature_directives": {
+    "agent_2": [
+      "Number of Referrals",
+      "Tenure in Months",
+      "Avg Monthly GB Download",
+      "Monthly Charge",
+      "Internet Type",
+      "Total Charges",
+      "Total Long Distance Charges",
+      "Total Revenue"
+    ],
+    "agent_3": [
+      "Number of Referrals",
+      "Tenure in Months",
+      "Avg Monthly GB Download",
+      "Monthly Charge",
+      "Internet Type",
+      "Total Charges",
+      "Total Long Distance Charges",
+      "Total Revenue"
+    ],
+    "agent_4": [
+      "Tenure in Months",
+      "Total Charges",
+      "Total Long Distance Charges",
+      "Total Revenue",
+      "Monthly Charge",
+      "Internet Type"
+    ],
+    "agent_5": [
+      "Age",
+      "Senior Citizen",
+      "Number of Referrals",
+      "Tenure in Months",
+      "Avg Monthly GB Download",
+      "Monthly Charge"
+    ],
+    "agent_6": [
+      "Number of Referrals",
+      "Tenure in Months",
+      "Avg Monthly GB Download",
+      "Monthly Charge",
+      "Internet Type",
+      "Total Long Distance Charges",
+      "Total Charges",
+      "Total Revenue"
+    ]
+  },
+  "playbook": [
+    "The accepted mutation for agent_5 involved an algorithm switch that improved the model's predictive power, likely due to better handling of the data's volatility and late-stage patterns. The rejected hyperparameter changes for agents 1, 2, and 6 indicate that adjustments to parameters like num_leaves and feature_fraction did not yield significant improvements, and in some cases, negatively impacted performance, suggesting that the current settings are more suited to the data regime. No new derived features or coordinator-level changes were accepted, indicating that the existing feature set and ensemble configuration are optimal for this volatile environment.\n\nDIRECTIVE: HYPERPARAM:num_leaves, ALGORITHM:algorithm, TRANSFORM:transform:rank:Partner",
+    "The accepted mutations improved the agents' performance primarily through strategic algorithm changes and slight hyperparameter adjustments. Agent 5's switch to a more effective algorithm (from 0 to 3) yielded a notable increase in R\u00b2, while Agent 2's minor increase in learning rate enhanced its predictive capability. No coordinator-level mutations or derived features were accepted, indicating that the current ensemble structure remains optimal under the existing conditions.\n\nDIRECTIVE: STRUCTURAL:algorithm, VOLUME:learning_rate",
+    "The accepted mutations improved the agents' performance primarily through strategic algorithm changes and hyperparameter fine-tuning. Agent 5's switch to a more effective algorithm (from 0 to 3) yielded a modest increase in R\u00b2, while Agent 2's slight adjustment in the learning rate and the retention of a robust feature set (19 features) led to a significant improvement in predictive accuracy. No coordinator threshold mutations or derived features were accepted, indicating that the current ensemble structure remains effective without further adjustments.\n\nDIRECTIVE: VOLUME:learning_rate, VOLUME:feature_set, STRUCTURAL:algorithm",
+    "The accepted mutations primarily improved R\u00b2 through strategic algorithm changes and hyperparameter adjustments. Agent 5's switch to a new algorithm (0\u21923) yielded a modest increase in performance, indicating that the new algorithm better captures the underlying data patterns in the volatile regime. Agent 2's hyperparameter tweak to the learning rate (0.05\u21920.0509) provided a slight improvement, while the feature set remained unchanged but still contributed significantly to the overall model performance, suggesting that the existing features are well-optimized for this data regime. \n\nDIRECTIVE: VOLUME:learning_rate, STRUCTURAL:algorithm, VOLUME:feature_set",
+    "The accepted mutations primarily improved R\u00b2 through strategic adjustments in hyperparameters and feature sets. Agent 2's hyperparameter change in the learning rate and the feature set expansion to 19 features significantly enhanced its predictive capability, while agent 6's addition of an 18-feature set also contributed positively. The algorithm switch in agent 5 provided a modest improvement, indicating that structural changes can yield benefits in volatile environments. No coordinator-level changes or derived features were accepted, suggesting that the current ensemble structure remains effective.\n\nDIRECTIVE: VOLUME:learning_rate, VOLUME:feature_set, STRUCTURAL:algorithm"
+  ],
+  "type_counts": {
+    "hyperparam": {
+      "attempts": 22,
+      "accepted": 1
+    },
+    "transform": {
+      "attempts": 7,
+      "accepted": 0
+    },
+    "algorithm": {
+      "attempts": 8,
+      "accepted": 1
+    },
+    "derived_feature": {
+      "attempts": 0,
+      "accepted": 0
+    },
+    "feature_set": {
+      "attempts": 6,
+      "accepted": 3
+    }
+  },
+  "accepted_derived_features": [],
+  "feature_memory": {
+    "Internet Service": {
+      "name": "Internet Service",
+      "usage_count": 19,
+      "importance_ewma": 0.0390417140813891,
+      "best_r2_when_used": 0.8853801169590643,
+      "last_batch_used": 15
+    },
+    "Internet Type": {
+      "name": "Internet Type",
+      "usage_count": 27,
+      "importance_ewma": 0.1418501537891604,
+      "best_r2_when_used": 0.8975258659469186,
+      "last_batch_used": 15
+    },
+    "Monthly Charge": {
+      "name": "Monthly Charge",
+      "usage_count": 27,
+      "importance_ewma": 0.1480770971798579,
+      "best_r2_when_used": 0.8975258659469186,
+      "last_batch_used": 15
+    },
+    "Unlimited Data": {
+      "name": "Unlimited Data",
+      "usage_count": 15,
+      "importance_ewma": 0.009827089448962512,
+      "best_r2_when_used": 0.7657219973009446,
+      "last_batch_used": 15
+    },
+    "Lat Long": {
+      "name": "Lat Long",
+      "usage_count": 7,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.5000674763832659,
+      "last_batch_used": 7
+    },
+    "Latitude": {
+      "name": "Latitude",
+      "usage_count": 15,
+      "importance_ewma": 0.09091983306980408,
+      "best_r2_when_used": 0.8975258659469186,
+      "last_batch_used": 15
+    },
+    "Longitude": {
+      "name": "Longitude",
+      "usage_count": 7,
+      "importance_ewma": 0.21727649635392965,
+      "best_r2_when_used": 0.5000674763832659,
+      "last_batch_used": 7
+    },
+    "Zip Code": {
+      "name": "Zip Code",
+      "usage_count": 7,
+      "importance_ewma": 0.17039486324872063,
+      "best_r2_when_used": 0.5000674763832659,
+      "last_batch_used": 7
+    },
+    "Married": {
+      "name": "Married",
+      "usage_count": 23,
+      "importance_ewma": 0.005262283940627088,
+      "best_r2_when_used": 0.8975258659469186,
+      "last_batch_used": 15
+    },
+    "Number of Referrals": {
+      "name": "Number of Referrals",
+      "usage_count": 25,
+      "importance_ewma": 0.35113619697005966,
+      "best_r2_when_used": 0.8975258659469186,
+      "last_batch_used": 15
+    },
+    "Partner": {
+      "name": "Partner",
+      "usage_count": 25,
+      "importance_ewma": 0.0015816058973028729,
+      "best_r2_when_used": 0.8975258659469186,
+      "last_batch_used": 15
+    },
+    "Referred a Friend": {
+      "name": "Referred a Friend",
+      "usage_count": 15,
+      "importance_ewma": 0.0,
+      "best_r2_when_used": 0.8662168241115609,
+      "last_batch_used": 15
+    },
+    "Tenure in Months": {
+      "name": "Tenure in Months",
+      "usage_count": 27,
+      "importance_ewma": 0.2846803666463454,
+      "best_r2_when_used": 0.8975258659469186,
+      "last_batch_used": 15
+    },
+    "Total Charges": {
+      "name": "Total Charges",
+      "usage_count": 27,
+      "importance_ewma": 0.10988918471702358,
+      "best_r2_when_used": 0.8975258659469186,
+      "last_batch_used": 15
+    },
+    "Total Long Distance Charges": {
+      "name": "Total Long Distance Charges",
+      "usage_count": 19,
+      "importance_ewma": 0.11320090327822582,
+      "best_r2_when_used": 0.8853801169590643,
+      "last_batch_used": 15
+    },
+    "Total Revenue": {
+      "name": "Total Revenue",
+      "usage_count": 15,
+      "importance_ewma": 0.0958286590171199,
+      "best_r2_when_used": 0.7829284750337382,
+      "last_batch_used": 15
+    },
+    "Age": {
+      "name": "Age",
+      "usage_count": 11,
+      "importance_ewma": 0.050820001409271204,
+      "best_r2_when_used": 0.8975258659469186,
+      "last_batch_used": 15
+    },
+    "Senior Citizen": {
+      "name": "Senior Citizen",
+      "usage_count": 9,
+      "importance_ewma": 0.0017591734520762295,
+      "best_r2_when_used": 0.8975258659469186,
+      "last_batch_used": 15
+    },
+    "Avg Monthly GB Download": {
+      "name": "Avg Monthly GB Download",
+      "usage_count": 25,
+      "importance_ewma": 0.13433166989294013,
+      "best_r2_when_used": 0.8975258659469186,
+      "last_batch_used": 15
+    },
+    "Under 30": {
+      "name": "Under 30",
+      "usage_count": 13,
+      "importance_ewma": 0.001952266555982204,
+      "best_r2_when_used": 0.6644624381466486,
+      "last_batch_used": 13
+    },
+    "Streaming Movies": {
+      "name": "Streaming Movies",
+      "usage_count": 12,
+      "importance_ewma": 0.000794772374247848,
+      "best_r2_when_used": 0.8975258659469186,
+      "last_batch_used": 15
+    },
+    "Streaming Music": {
+      "name": "Streaming Music",
+      "usage_count": 12,
+      "importance_ewma": 0.0032421830658841827,
+      "best_r2_when_used": 0.8975258659469186,
+      "last_batch_used": 15
+    },
+    "Streaming TV": {
+      "name": "Streaming TV",
+      "usage_count": 12,
+      "importance_ewma": 0.0035035600064604122,
+      "best_r2_when_used": 0.8975258659469186,
+      "last_batch_used": 15
+    },
+    "Device Protection Plan": {
+      "name": "Device Protection Plan",
+      "usage_count": 12,
+      "importance_ewma": 0.002836801209689423,
+      "best_r2_when_used": 0.8975258659469186,
+      "last_batch_used": 15
+    },
+    "Online Backup": {
+      "name": "Online Backup",
+      "usage_count": 12,
+      "importance_ewma": 0.005855439276334754,
+      "best_r2_when_used": 0.8975258659469186,
+      "last_batch_used": 15
+    },
+    "Online Security": {
+      "name": "Online Security",
+      "usage_count": 8,
+      "importance_ewma": 0.027424466883623606,
+      "best_r2_when_used": 0.8975258659469186,
+      "last_batch_used": 15
+    },
+    "Paperless Billing": {
+      "name": "Paperless Billing",
+      "usage_count": 10,
+      "importance_ewma": 0.033483154918103795,
+      "best_r2_when_used": 0.8975258659469186,
+      "last_batch_used": 15
+    },
+    "Payment Method": {
+      "name": "Payment Method",
+      "usage_count": 10,
+      "importance_ewma": 0.01622265160407884,
+      "best_r2_when_used": 0.8975258659469186,
+      "last_batch_used": 15
+    },
+    "Premium Tech Support": {
+      "name": "Premium Tech Support",
+      "usage_count": 2,
+      "importance_ewma": 0.01678271370463024,
+      "best_r2_when_used": 0.8853801169590643,
+      "last_batch_used": 15
+    }
+  }
+}

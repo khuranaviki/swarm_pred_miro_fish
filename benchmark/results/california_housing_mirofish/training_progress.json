@@ -1,0 +1,164 @@
+{
+  "run_id": "047cb047-4d3d-43f4-8065-0c177438a8b8",
+  "status": "complete",
+  "current_batch": 15,
+  "last_mae": 0.3098,
+  "last_r2": 0.8278,
+  "target_type": "REGRESSION",
+  "convergence_metric": "R\u00b2",
+  "primary_metric": "R\u00b2",
+  "secondary_metric": "MAE",
+  "elapsed_s": 2262.0,
+  "batch_history": [
+    {
+      "batch_num": 1,
+      "val_mae": 0.3707,
+      "val_r2": 0.7758,
+      "best_agent": "agent_5",
+      "worst_agent": "agent_2",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "In this batch, the swarm learned that agent_5 emerged as the most reliable performer with an R\u00b2 of 0.7676, leveraging a diverse feature set, particularly emphasizing MedInc, Longitude, and AveOccup. This aligns with prior lessons highlighting the importance of feature diversity, while underused features like Latitude and HouseAge indicate potential areas for further exploration and improvement among agents."
+    },
+    {
+      "batch_num": 2,
+      "val_mae": 0.3581,
+      "val_r2": 0.7869,
+      "best_agent": "agent_5",
+      "worst_agent": "agent_2",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "In this batch, the swarm learned that agent_5 remains the most reliable performer with an R\u00b2 of 0.7800, effectively utilizing a diverse feature set, particularly emphasizing MedInc, Longitude, and AveOccup, which aligns with prior lessons on the importance of feature diversity. Additionally, underused features like Latitude and HouseAge indicate potential areas for further exploration, consistent with previous findings that highlight the need for leveraging a broader range of features in volatile mid-regression regimes."
+    },
+    {
+      "batch_num": 3,
+      "val_mae": 0.3506,
+      "val_r2": 0.7931,
+      "best_agent": "agent_5",
+      "worst_agent": "agent_2",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "In Batch 3, the swarm confirmed that agent_5 remains the most reliable performer with an R\u00b2 of 0.7885, leveraging a diverse feature set, particularly MedInc, Longitude, and AveOccup, while also highlighting the importance of optimizing feature selection and coordinator parameters for improved predictive accuracy in volatile conditions. This aligns with prior lessons emphasizing feature diversity and the potential of underused features like Latitude and HouseAge, suggesting further exploration could enhance model performance."
+    },
+    {
+      "batch_num": 4,
+      "val_mae": 0.3492,
+      "val_r2": 0.7941,
+      "best_agent": "agent_5",
+      "worst_agent": "agent_2",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent_5 remains the most reliable performer with an R\u00b2 of 0.7886, leveraging a diverse feature set, particularly MedInc, Longitude, and AveOccup, under volatile conditions. This aligns with prior lessons emphasizing the importance of optimizing feature selection and coordinator parameters, while also highlighting the potential of underused features like Latitude and HouseAge for further performance enhancement."
+    },
+    {
+      "batch_num": 5,
+      "val_mae": 0.3471,
+      "val_r2": 0.7963,
+      "best_agent": "agent_5",
+      "worst_agent": "agent_2",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent_5 continues to be the most reliable performer with an R\u00b2 of 0.7921, leveraging a diverse feature set, particularly MedInc, Longitude, and AveOccup, under volatile conditions. This reinforces prior lessons emphasizing the importance of feature diversity and the potential of underused features like Latitude and HouseAge for enhancing model performance."
+    },
+    {
+      "batch_num": 6,
+      "val_mae": 0.3442,
+      "val_r2": 0.7989,
+      "best_agent": "agent_5",
+      "worst_agent": "agent_2",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent_5 remains the most reliable performer with an R\u00b2 of 0.7952, leveraging a diverse feature set, particularly MedInc, Longitude, and AveOccup, under volatile conditions. This aligns with prior lessons emphasizing the importance of feature diversity and the potential of underused features like Latitude and HouseAge for enhancing model performance, while also highlighting the effectiveness of hyperparameter adjustments and coordinator optimizations in improving ensemble performance."
+    },
+    {
+      "batch_num": 7,
+      "val_mae": 0.3435,
+      "val_r2": 0.7992,
+      "best_agent": "agent_5",
+      "worst_agent": "agent_2",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent_5 continues to be the most reliable performer under volatile conditions, achieving an R\u00b2 of 0.7956 by effectively utilizing a diverse feature set, particularly MedInc, Longitude, and AveOccup. This aligns with prior lessons emphasizing the importance of feature diversity and the potential of underused features like Latitude and HouseAge, while also confirming the effectiveness of hyperparameter adjustments and coordinator optimizations in enhancing ensemble performance."
+    },
+    {
+      "batch_num": 8,
+      "val_mae": 0.3425,
+      "val_r2": 0.8005,
+      "best_agent": "agent_5",
+      "worst_agent": "agent_2",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent_5 remains the most reliable performer under volatile conditions, achieving an R\u00b2 of 0.7978 by leveraging a diverse feature set, particularly MedInc, Longitude, and AveOccup. This aligns with prior lessons emphasizing the importance of feature diversity and the potential of underused features like Latitude and HouseAge, while confirming the effectiveness of hyperparameter adjustments and coordinator optimizations in enhancing ensemble performance."
+    },
+    {
+      "batch_num": 9,
+      "val_mae": 0.3317,
+      "val_r2": 0.8095,
+      "best_agent": "agent_4",
+      "worst_agent": "agent_2",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent_4 emerged as the most reliable performer in volatile late regression conditions, achieving an R\u00b2 of 0.8024 by effectively utilizing a diverse feature set, particularly MedInc, Longitude, and AveOccup, while also benefiting from temporal data enhancements. This aligns with prior lessons emphasizing the importance of feature diversity and the potential of underused features, confirming that fine-tuning coordinator parameters can optimize ensemble performance."
+    },
+    {
+      "batch_num": 10,
+      "val_mae": 0.3099,
+      "val_r2": 0.8277,
+      "best_agent": "agent_4",
+      "worst_agent": "agent_2",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent_4 remained the most reliable performer in volatile late regression conditions, achieving an R\u00b2 of 0.8021 by effectively utilizing a diverse feature set, particularly MedInc, Longitude, and AveOccup, which aligns with prior lessons emphasizing the importance of feature diversity. Additionally, the performance of agents was consistent with earlier findings, highlighting the value of temporal data enhancements and the need to explore underused features like AveBedrms and HouseAge to further improve predictive power."
+    },
+    {
+      "batch_num": 11,
+      "val_mae": 0.3094,
+      "val_r2": 0.8272,
+      "best_agent": "agent_4",
+      "worst_agent": "agent_2",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent_4 continued to be the most reliable performer in volatile late regression conditions, achieving an R\u00b2 of 0.8023 by leveraging a diverse feature set, particularly MedInc, Longitude, and AveOccup, consistent with prior lessons. The importance of underused features like AveBedrms and HouseAge remains evident, suggesting further exploration could enhance predictive power in this regime."
+    },
+    {
+      "batch_num": 12,
+      "val_mae": 0.309,
+      "val_r2": 0.8267,
+      "best_agent": "agent_4",
+      "worst_agent": "agent_2",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent_4 remains the most reliable performer in volatile late regression conditions, achieving an R\u00b2 of 0.8024 by effectively utilizing a diverse feature set, particularly MedInc, Longitude, and AveOccup, consistent with prior lessons. The continued significance of underused features like AveBedrms and HouseAge suggests that further exploration of these features could enhance predictive power in this regime."
+    },
+    {
+      "batch_num": 13,
+      "val_mae": 0.3098,
+      "val_r2": 0.8278,
+      "best_agent": "agent_4",
+      "worst_agent": "agent_2",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm learned that agent_4 remains the most reliable performer in volatile late regression conditions, achieving an R\u00b2 of 0.8021 by effectively utilizing a diverse feature set, particularly MedInc, Longitude, and AveOccup. This aligns with prior lessons, emphasizing the importance of optimizing feature sets and suggests further exploration of underused features like AveBedrms and HouseAge could enhance predictive power in this regime."
+    },
+    {
+      "batch_num": 14,
+      "val_mae": 0.3094,
+      "val_r2": 0.8275,
+      "best_agent": "agent_4",
+      "worst_agent": "agent_2",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm reinforced that agent_4 remains the most reliable performer in volatile late regression conditions, achieving an R\u00b2 of 0.8023 by effectively leveraging a diverse feature set, particularly MedInc, Longitude, and AveOccup. This aligns with prior lessons, highlighting the importance of optimizing feature sets and suggesting that further exploration of underused features like AveBedrms and HouseAge could enhance predictive power in this regime."
+    },
+    {
+      "batch_num": 15,
+      "val_mae": 0.3088,
+      "val_r2": 0.8272,
+      "best_agent": "agent_4",
+      "worst_agent": "agent_2",
+      "n_active": 6,
+      "n_benched": 0,
+      "lesson": "The swarm reinforced that agent_4 remains the most reliable performer in volatile late regression conditions, achieving an R\u00b2 of 0.8024 by effectively utilizing a diverse feature set, particularly MedInc, Longitude, and AveOccup. This aligns with prior lessons, emphasizing the importance of optimizing feature sets and suggests that further exploration of underused features like AveBedrms and HouseAge could enhance predictive power in this regime."
+    }
+  ]
+}
